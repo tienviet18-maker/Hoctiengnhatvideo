@@ -1808,3 +1808,9 @@ Còn mở (cần nội dung, không phải lỗi code):
 - **Chấm điểm nói** (`SpeakCheck`, Web Speech API ja-JP, miễn phí): điểm 0–100 so cả mặt chữ lẫn cách đọc, sao + lời khen, tô xanh/đỏ từng chữ của câu gốc (không hiện nguyên văn máy nghe để giữ luật furigana). Có ở Shadowing của video và nút "Nói thử" từng câu trong truyện.
 - Phần trang chủ (bìa banner, lịch sử) đã được #151 làm trước; bản này bỏ phần trùng, giữ bản của #151.
 - Chữ mới dịch đủ 12 ngôn ngữ. Test mới `tests/learn.test.ts` + test gộp từ đã biết. `npm run verify` xanh. Chụp kiểm 390 px: đọc truyện (tô màu, nút Đã biết), 8 lượt game, Ôn tập có cảnh gốc, video (Shadowing, Chơi).
+
+## 2026-11-30 — Gọn tab Ôn tập
+
+- Việt chê tab Ôn tập kéo dài. Đổi thứ tự: thẻ ôn hôm nay lên đầu, mục tiêu hôm nay thành một hàng nhỏ.
+- Bộ thẻ có sẵn: chip theo nhóm (Công sở, Ngữ pháp, Kính ngữ), mỗi nhóm là hàng thẻ nhỏ cuộn ngang với thanh tiến độ và nút +10; bộ hợp cấp người học đứng đầu ("Gợi ý cho bạn"), bộ đã thêm hết xuống cuối.
+- Từ đã lưu: chỉ hiện 3 từ mới nhất, "Xem tất cả" mở cả danh sách kèm ô tìm.

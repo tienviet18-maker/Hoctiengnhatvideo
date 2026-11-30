@@ -67,6 +67,15 @@ export default function LibraryPage() {
   const [gradedIds, setGradedIds] = useState<string[]>([]);
   const { knownTotal } = useWordStatus();
   const [flipped, setFlipped] = useState(false);
+  const [allSaved, setAllSaved] = useState(false);
+  const [q, setQ] = useState("");
+  // Từ đã lưu: mặc định chỉ 3 từ mới nhất; "Xem tất cả" mở cả danh sách kèm ô tìm
+  const savedShown = useMemo(() => {
+    const newest = [...deck].reverse();
+    if (!allSaved) return newest.slice(0, 3);
+    const k = q.trim().toLowerCase();
+    return k ? newest.filter((c) => c.word.includes(k) || c.reading.includes(k) || Object.values(c.meanings).some((m) => m?.toLowerCase().includes(k))) : newest;
+  }, [deck, allSaved, q]);
   const [now, setNow] = useState(0);
   // Câu ví dụ + giọng đọc cho từ tự lưu từ truyện/video (public/decks/extras.json), tải khi cần
   const [extras, setExtras] = useState<Record<string, Extra> | null>(null);
@@ -167,32 +176,7 @@ export default function LibraryPage() {
         </span>
       </header>
 
-      <h2 style={{ fontSize: 16, fontWeight: 700, margin: "20px 0 12px" }}>{ui.library.todayGoal}</h2>
-      <div style={{ display: "flex", gap: 10 }}>
-        {goalItems.map((g) => (
-          <div key={g.label} className="card" style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 6, padding: "14px 6px" }}>
-            <div style={{ position: "relative" }}>
-              <Ring pct={g.value / g.goal} />
-              <span style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 14, color: "var(--navy)" }}>
-                {g.value}/{g.goal}
-              </span>
-            </div>
-            <span style={{ fontSize: 12, color: "var(--muted)", textAlign: "center" }}>{g.label}</span>
-          </div>
-        ))}
-      </div>
-
-      {knownTotal > 0 && (
-        <div className="card" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 12, padding: "12px 14px" }}>
-          <span aria-hidden style={{ fontSize: 26 }}>🌱</span>
-          <span style={{ flex: 1, minWidth: 0 }}>
-            <span style={{ display: "block", fontSize: 15, fontWeight: 800, color: "var(--navy)" }}>{ui.learn.knownTotal.replace("{n}", String(knownTotal))}</span>
-            <span style={{ display: "block", fontSize: 12, color: "var(--muted)", marginTop: 2 }}>{ui.learn.knownTotalHint}</span>
-          </span>
-        </div>
-      )}
-
-      <h2 style={{ fontSize: 16, fontWeight: 700, margin: "22px 0 12px" }}>
+      <h2 style={{ fontSize: 16, fontWeight: 700, margin: "18px 0 10px" }}>
         {ui.library.reviewToday} · {dueTotal} {ui.library.dueCards}
       </h2>
       {current ? (
@@ -270,19 +254,57 @@ export default function LibraryPage() {
         </div>
       )}
 
+      <h2 style={{ fontSize: 16, fontWeight: 700, margin: "22px 0 0" }}>{ui.library.todayGoal}</h2>
+      <div className="card" style={{ marginTop: 12, display: "flex", padding: "10px 6px" }}>
+        {goalItems.map((g) => (
+          <div key={g.label} style={{ flex: 1, display: "flex", alignItems: "center", gap: 8, justifyContent: "center", minWidth: 0 }}>
+            <span style={{ position: "relative", flexShrink: 0 }}>
+              <Ring pct={g.value / g.goal} size={40} stroke={5} />
+              <span style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 11, color: "var(--navy)" }}>
+                {g.value}/{g.goal}
+              </span>
+            </span>
+            <span style={{ fontSize: 11.5, color: "var(--muted)", lineHeight: 1.25 }}>{g.label}</span>
+          </div>
+        ))}
+      </div>
+      {knownTotal > 0 && (
+        <div className="card" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 12, padding: "12px 14px" }}>
+          <span aria-hidden style={{ fontSize: 26 }}>🌱</span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: "block", fontSize: 15, fontWeight: 800, color: "var(--navy)" }}>{ui.learn.knownTotal.replace("{n}", String(knownTotal))}</span>
+            <span style={{ display: "block", fontSize: 12, color: "var(--muted)", marginTop: 2 }}>{ui.learn.knownTotalHint}</span>
+          </span>
+        </div>
+      )}
+
       <DeckShelf deck={deck} />
 
       <h2 style={{ fontSize: 16, fontWeight: 700, margin: "22px 0 8px" }}>
         {ui.library.savedWords} ({deck.length})
       </h2>
       {deck.length === 0 && <p style={{ fontSize: 13.5, color: "var(--muted)", lineHeight: 1.5 }}>{ui.library.savedEmpty}</p>}
-      {deck.map((c) => (
+      {allSaved && deck.length > 3 && (
+        <input
+          type="search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={ui.library.searchSaved}
+          style={{ width: "100%", height: 40, borderRadius: 10, border: "1px solid var(--border)", padding: "0 12px", fontSize: 14, fontFamily: "inherit", background: "#fff", margin: "4px 0 6px" }}
+        />
+      )}
+      {savedShown.map((c) => (
         <div key={c.id} style={{ display: "flex", gap: 10, alignItems: "baseline", padding: "10px 0", borderBottom: "1px solid var(--border)" }}>
           <span lang="ja" className="jp" style={{ fontWeight: 700, fontSize: 16 }}><Furigana segments={c.wordFuri ?? alignWord(c.word, c.reading)} /></span>
           {!hasKanji(c.word) && c.reading !== c.word && <span className="jp" style={{ fontSize: 12, color: "var(--muted)" }}>{c.reading}</span>}
           <span style={{ fontSize: 14, color: "var(--muted)", marginLeft: "auto", textAlign: "right" }}>{pickText(c.meanings, lang)}</span>
         </div>
       ))}
+      {deck.length > 3 && (
+        <button type="button" className="link-btn" onClick={() => { setAllSaved((v) => !v); setQ(""); }} style={{ marginTop: 10, fontSize: 14, fontWeight: 700 }}>
+          {allSaved ? ui.library.collapse : `${ui.library.seeAll} (${deck.length}) →`}
+        </button>
+      )}
     </div>
   );
 }
