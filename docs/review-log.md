@@ -871,6 +871,14 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Dòng mẫu câu (P) chỉ ghi nghĩa, không chép lại tiếng Nhật.
 - Sau đợt này: 63 gói có si. Còn lại: Botchan 2–6, Budori 2–4, Furusato, Rakugo, Osaka 02–08, Kumonoito 2, các gói chumon-1/2 mới và những gói world- tiếp theo.
 
+## Tiếng Sinhala đợt 20: 18 gói Triết lý sống mới — 30/11/2026 (nhánh `claude/si-stories-21`)
+
+- Thêm sidecar `content/translations/si/` cho 18 gói kệ Triết lý sống mới: life-coffee-1..3, life-ekikyo-1..2, life-hana-1..3, life-shiki-1..4, life-tane-1..3, life-yume-1..3.
+- Mỗi gói: tiêu đề, từng câu (T), chú giải (G, giữ tiếng Nhật), từ vựng (V, đúng khoá tiếng Anh), mẫu câu (P) và đáp án (Q). `apply.mjs si` báo 0 lỗi cho cả 18 gói.
+- Sửa một ký tự hỏng (U+FFFD) trong life-shiki-1 T14.
+- Tên riêng giữ nhất quán trong từng series (Shiki: ජිං කෙ, චින් වූයැං, හාන් ෂින්, ෂියැං යූ, ලියු බැං; Tane: කෙන්ටා, සතෝ, මිසාකි, සකුරා; Yume: අකාරි, මිචිකෝ, ගෙන්-සාන්).
+- Claude tự rà soát, không có người duyệt.
+
 ## Tiếng Sinhala đợt 19: 4 gói Đắc nhân tâm — 27/11/2026 (nhánh `claude/si-stories-20`)
 
 - Thêm sidecar tiếng Sinhala cho `life-dacnhan-1..4` (truyện quán ramen của Yōta, cảm hứng từ «Đắc nhân tâm»).
