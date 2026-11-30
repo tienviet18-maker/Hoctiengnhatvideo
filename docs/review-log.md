@@ -1304,3 +1304,18 @@ Nhánh `claude/famous-books-8`. Trọn bộ 3 tập N3, là bộ đầu tiên c�
 - Giọng: Aoede kể; Shota Neural2-C 1.05/+1; chị Thùy Neural2-B 1.0/−1; Yamaguchi Neural2-C 1.08/+4 (QC chỉ nhận Aoede, Neural2-B, Neural2-C); trưởng phòng Neural2-C 0.95/−4; mẹ Neural2-B 0.92/−5.
 - Bài học: 〜ごとに / AじゃなくてB / 〜にとって; 〜たびに / 〜ておく / 〜ませんか; 〜ようになる / 〜ため(に) / 〜かもしれない.
 - Muse: id `life-jikan-*` thuộc khối books.
+
+## Mục "Sách nổi tiếng" — đợt 9: 坂の上の知恵 (cảm hứng từ «Minh triết trong đời sống») — 30/11/2026
+
+Nhánh `claude/famous-books-9`. Trọn bộ 3 tập N3, kệ `book-spirit` (bìa ghi 生きるヒント), chủ đề self-help, `register.mjs --block=books`.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-chie-1 | 湖の底 | Yui, 23 tuổi, làm thiết kế ở Kobe, đầu óc lúc nào cũng ồn ào. Ông Ravi (tiệm gia vị người Ấn ở dốc Kitano) khuấy vại nước: tâm như nước, thôi khuấy thì tự lặng. Năm phút ngồi im mỗi sáng; ngày thứ mười cô nghe thấy tiếng chim, sửa thiết kế nhanh gấp đôi. | 46 | 4:19 | miễn phí |
+| life-chie-2 | 思いの種 | Yui hay nói "どうせ". Ông Ravi: suy nghĩ → lời nói → hành động → thói quen → tính cách; lời nói là hạt giống. Quy tắc mới: đổi "どうせ" thành "まず". Cô nộp bài thi thiết kế nội bộ và được giải nhì. | 46 | 4:21 | VIP |
+| life-chie-3 | 手をはなす | Yui bị cuốn vào lượt "thích" trên mạng. Truyện dân gian bẫy khỉ: không chịu buông hạt nên bị bắt. Cô tắt hiển thị số lượt thích và vẽ cho chính mình. Ông Ravi về Ấn Độ, gửi lại chậu húng quế; tháng ba, hạt giống của Yui nảy mầm. | 46 | 4:18 | VIP |
+
+- Bản quyền: sách còn bản quyền. Đây là truyện gốc, chỉ mượn những ý phổ quát (tâm tĩnh, sức mạnh của lời nói, buông bỏ). Câu "suy nghĩ thành lời nói…" là ngạn ngữ phổ biến; truyện bẫy khỉ là truyện dân gian.
+- Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ.
+- Giọng: Aoede kể; Yui Neural2-B 1.03/+2; ông Ravi Neural2-C 0.86/−6; chị Mori Neural2-B 1.0/−2.
+- Muse: id `life-chie-*` thuộc khối books.

@@ -16510,6 +16510,138 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "src": "/audio/life-jikan-3/chapter.mp3",
    "durationSec": 280.73
   }
+ },
+ {
+  "id": "life-chie-1",
+  "titles": {
+   "vi": "Đáy hồ",
+   "en": "The Bottom of the Lake",
+   "zh-Hans": "湖底",
+   "zh-Hant": "湖底",
+   "ko": "호수의 바닥",
+   "tl": "Ang Ilalim ng Lawa",
+   "ne": "तालको पीँध",
+   "id": "Dasar Danau",
+   "pt": "O Fundo do Lago",
+   "my": "ကန်ရဲ့ အောက်ခြေ",
+   "th": "ก้นทะเลสาบ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 1
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-1/chapter.mp3",
+   "durationSec": 258.7
+  }
+ },
+ {
+  "id": "life-chie-2",
+  "titles": {
+   "vi": "Hạt giống của suy nghĩ",
+   "en": "Seeds of Thought",
+   "zh-Hans": "思想的种子",
+   "zh-Hant": "思想的種子",
+   "ko": "생각의 씨앗",
+   "tl": "Mga Binhi ng Isip",
+   "ne": "विचारका बीउ",
+   "id": "Benih Pikiran",
+   "pt": "Sementes do Pensamento",
+   "my": "အတွေးရဲ့ မျိုးစေ့",
+   "th": "เมล็ดพันธุ์แห่งความคิด"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 2
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-2/chapter.mp3",
+   "durationSec": 261.07
+  }
+ },
+ {
+  "id": "life-chie-3",
+  "titles": {
+   "vi": "Buông tay",
+   "en": "Letting Go",
+   "zh-Hans": "放手",
+   "zh-Hant": "放手",
+   "ko": "손을 놓다",
+   "tl": "Ang Pagbitaw",
+   "ne": "हात छाड्नु",
+   "id": "Melepaskan",
+   "pt": "Soltar a Mão",
+   "my": "လက်လွှတ်ခြင်း",
+   "th": "ปล่อยมือ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 3
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-3/chapter.mp3",
+   "durationSec": 257.86
+  }
  }
 ];
 
