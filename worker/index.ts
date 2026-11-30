@@ -8,8 +8,11 @@
  * - /_locked/*: không bao giờ trả thẳng.
  * - /__/auth/*, /__/firebase/*: chuyển tiếp trang đăng nhập của Firebase về cùng tên miền app (giống ViBJT),
  *   để đăng nhập Google chạy được trên iOS Safari và trình duyệt chặn cookie bên thứ ba.
+ * - /read/<id>, /drive/<id> của truyện ẩn (content/hidden-stories.json): trang đã bị bỏ khỏi out/ để giữ dưới
+ *   giới hạn 20.000 tệp; chuyển 301 sang bản thay, hoặc về /books nếu truyện không có bản thay.
  * Còn lại: file tĩnh.
  */
+import { HIDDEN_STORIES } from "./hidden.generated.ts";
 import { verifyIdTokenOnline } from "./firebase-id-token.ts";
 
 interface D1Like {
@@ -96,6 +99,17 @@ export async function segmentFile(req: Request, env: Env, url: URL): Promise<Res
   return res;
 }
 
+/** Link cũ tới truyện ẩn: đổi id sang bản thay (giữ phần đuôi .txt/prefetch), hoặc về /books. */
+export function hiddenRedirect(url: URL): Response | null {
+  const m = /^\/(read|drive)\/([^/.]+)((?:\.html|\.txt|\/.*)?)$/.exec(url.pathname);
+  if (!m || !Object.hasOwn(HIDDEN_STORIES, m[2])) return null;
+  const to = HIDDEN_STORIES[m[2]];
+  const page = m[3] === "" || m[3] === "/" || m[3] === ".html";
+  if (to) return Response.redirect(`${url.origin}/${m[1]}/${to}${page ? "" : m[3]}${url.search}`, 301);
+  if (page) return Response.redirect(`${url.origin}/books`, 301);
+  return new Response("Not found", { status: 404 });
+}
+
 const worker = {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -108,6 +122,8 @@ const worker = {
       return lockedContent(req, env, m[1], m[2]);
     }
     if (path.startsWith("/api/")) return json({ error: "not_found" }, 404);
+    const moved = hiddenRedirect(url);
+    if (moved) return moved;
     if (path.includes("/__next.") && (path.includes("$") || path.includes("%24"))) return segmentFile(req, env, url);
     return env.ASSETS.fetch(req);
   },
