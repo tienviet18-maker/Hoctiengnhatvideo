@@ -1798,3 +1798,13 @@ Còn mở (cần nội dung, không phải lỗi code):
 - `src/components/InstallApp.tsx`: nút dưới đầu trang chủ. Chrome/Edge/Android: bấm là hiện hộp cài của trình duyệt (beforeinstallprompt). iPhone/iPad: mở hướng dẫn 3 bước (Chia sẻ → Thêm vào MH chính → Thêm). Tự ẩn khi đã cài (display-mode standalone) hoặc trình duyệt không hỗ trợ.
 - Không thêm service worker: Chrome hiện không bắt buộc SW để cài, và tránh rủi ro cache nội dung VIP / bản cũ sau mỗi lần deploy.
 - Chuỗi mới dịch đủ 12 ngôn ngữ (`install.*`). `npm run verify` xanh; chụp kiểm khổ iPhone 14: nút hiện, hướng dẫn mở đúng.
+
+## 2026-11-30 — Claude: tăng giá trị học (cảnh gốc, từ đã biết, mini game, chấm điểm nói)
+
+- Việt duyệt 4 hướng (bỏ huy hiệu/mục tiêu). Giữ đúng định vị giải trí; mọi chữ Nhật mới đều có furigana.
+- **Cảnh gốc**: lưu từ từ truyện/video giờ chép kèm câu gặp từ (`DeckCard.scene`, `src/lib/learn.ts`). Thẻ ôn hiện câu đó có furigana + bản dịch, từ được tô; truyện phát đúng đoạn audio của câu, video mở đúng giây trên YouTube (`ScenePlay`). Từ đã lưu trước đây được bổ sung cảnh khi lưu lại.
+- **Từ đã biết**: nút "Đã biết" trong bảng từ (`vimai-video:known:v1`, đồng bộ tài khoản, gộp theo bản ghi mới hơn kể cả bỏ dấu). Từ trong phụ đề/truyện tô vàng = đang học, gạch xanh = đã biết; thẻ ôn khoảng ≥21 ngày tự tính là đã biết. Thanh "Đã biết x/y từ của bài này" ở đầu truyện và phụ đề; tab Ôn tập hiện tổng số từ đã biết.
+- **Thử thách 1 phút** (`QuickGame`): 8 lượt trộn 4 kiểu (nghe chọn nghĩa, điền từ, ghép từ–nghĩa, xếp lại câu), đồng hồ từng lượt, thưởng nhanh, combo ×1.5→×3, âm báo + rung, pháo giấy, kỷ lục từng bài, cuối lượt lưu từ sai vào thẻ ôn kèm cảnh gốc. Truyện: thẻ mời cuối chương và tab Bài học (phủ toàn màn); video: chế độ "Chơi" (hàng chế độ cuộn ngang). Bài VIP khi chưa có VIP: thẻ mời mở paywall.
+- **Chấm điểm nói** (`SpeakCheck`, Web Speech API ja-JP, miễn phí): điểm 0–100 so cả mặt chữ lẫn cách đọc, sao + lời khen, tô xanh/đỏ từng chữ của câu gốc (không hiện nguyên văn máy nghe để giữ luật furigana). Có ở Shadowing của video và nút "Nói thử" từng câu trong truyện.
+- Phần trang chủ (bìa banner, lịch sử) đã được #151 làm trước; bản này bỏ phần trùng, giữ bản của #151.
+- Chữ mới dịch đủ 12 ngôn ngữ. Test mới `tests/learn.test.ts` + test gộp từ đã biết. `npm run verify` xanh. Chụp kiểm 390 px: đọc truyện (tô màu, nút Đã biết), 8 lượt game, Ôn tập có cảnh gốc, video (Shadowing, Chơi).

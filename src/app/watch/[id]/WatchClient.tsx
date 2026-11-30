@@ -15,6 +15,11 @@ import { VIDEO_INDEX, formatDuration } from "../../../lib/catalog.generated";
 import { clipWindow } from "../../../lib/clip";
 import { FREE_VIDEO_LINES } from "../../../lib/access";
 import { useFullContent } from "../../../lib/full-content";
+import { useWordStatus } from "../../../lib/use-learn";
+import { coverage, slimTranslations, type Scene } from "../../../lib/learn";
+import SpeakCheck from "../../../components/SpeakCheck";
+import QuickGame, { canPlay, GameInvite, type GameLine } from "../../../components/QuickGame";
+import CoverageBar from "../../../components/CoverageBar";
 
 interface YTPlayer {
   getCurrentTime(): number;
@@ -37,7 +42,7 @@ declare global {
   }
 }
 
-type Mode = "subtitles" | "dictation" | "shadowing" | "queue";
+type Mode = "subtitles" | "dictation" | "shadowing" | "game" | "queue";
 
 function normalize(s: string): string {
   return s.replace(/[\s。、！？・「」『』.,!?…ー―]/g, "").toLowerCase();
@@ -74,6 +79,11 @@ export default function WatchClient({
   const [mode, setMode] = useState<Mode>("subtitles");
   const [activeIdx, setActiveIdx] = useState(0);
   const [popup, setPopup] = useState<VocabItem | null>(null);
+  // Câu chứa từ đang mở: lưu làm "cảnh gốc" của thẻ ôn
+  const [popupLine, setPopupLine] = useState(0);
+  const { status } = useWordStatus();
+  const gameStopRef = useRef(0);
+  const [gameKey, setGameKey] = useState(0);
   const [rate, setRate] = useState(1);
   const [loopLine, setLoopLine] = useState(false);
   const [perLine, setPerLine] = useState(false);
@@ -222,6 +232,11 @@ export default function WatchClient({
           return;
         }
       }
+      if (mode === "game" && gameStopRef.current && state === 1 && t >= gameStopRef.current) {
+        gameStopRef.current = 0;
+        p.pauseVideo();
+        return;
+      }
       if (mode === "dictation") {
         const dl = lines[dictIdx];
         if (dl && state === 1 && t >= dl.end && t < dl.end + 1 && pausedLineRef.current !== -2 - dictIdx) {
@@ -307,6 +322,26 @@ export default function WatchClient({
   const activeLine = lines[activeIdx];
   const dictLine = lines[dictIdx];
 
+  const openWord = (i: number) => (v: VocabItem) => {
+    setPopupLine(i);
+    setPopup(v);
+  };
+  const sceneOf = (i: number): Scene | undefined => {
+    const l = lines[i];
+    if (!l || !video) return undefined;
+    return { kind: "video", id: video.id, i, ja: l.ja, f: l.furigana, t: slimTranslations(l.translations, lang), yt: video.youtubeId, s: l.start, e: l.end };
+  };
+  const visibleLines = preview ? lines.slice(0, FREE_VIDEO_LINES) : lines;
+  const allVocab = visibleLines.flatMap((l) => l.vocab);
+  const cover = coverage(allVocab, status);
+  const gameLines: GameLine[] = visibleLines.map((l) => ({ ja: l.ja, f: l.furigana, t: l.translations, vocab: l.vocab }));
+  const playGameLine = (i: number) => {
+    const l = lines[i];
+    if (!l) return;
+    gameStopRef.current = l.end;
+    seekPlay(l.start);
+  };
+
   return (
     <div className="on-dark" style={{ background: "var(--stage)", minHeight: "100dvh", color: "var(--text)", display: "flex", flexDirection: "column" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "14px 16px 8px", color: "#F1F5F9" }}>
@@ -322,21 +357,22 @@ export default function WatchClient({
       </div>
 
       {video && (
-        <div style={{ display: "flex", gap: 8, padding: "14px 16px 4px" }}>
+        <div style={{ display: "flex", gap: 8, padding: "14px 16px 4px", overflowX: "auto", scrollbarWidth: "none" }}>
           {(
             [
               ["subtitles", ui.player.modeSubtitles],
               ["dictation", ui.player.modeDictation],
               ["shadowing", ui.player.modeShadowing],
+              ["game", ui.game.modeGame],
               ["queue", ui.player.modeQueue],
             ] as [Mode, string][]
           ).map(([m, label]) => (
             <button
               key={m}
               type="button"
-              onClick={() => (preview && (m === "dictation" || m === "shadowing") ? setPaywall(true) : setMode(m))}
+              onClick={() => (preview && (m === "dictation" || m === "shadowing" || m === "game") ? setPaywall(true) : setMode(m))}
               style={{
-                flex: 1, textAlign: "center", fontSize: 13, fontWeight: 600, padding: "9px 0",
+                flex: "1 0 auto", textAlign: "center", fontSize: 13, fontWeight: 600, padding: "9px 12px", whiteSpace: "nowrap",
                 borderRadius: 10, cursor: "pointer", fontFamily: "inherit",
                 border: "1px solid var(--stage-border)",
                 background: mode === m ? "var(--navy)" : "transparent",
@@ -403,6 +439,7 @@ export default function WatchClient({
 
       {video && mode === "subtitles" && (
         <div style={{ flex: 1, overflowY: "auto", padding: "8px 16px 16px" }}>
+          <CoverageBar {...cover} dark />
           <div style={{ display: "flex", gap: 10, marginBottom: 10 }}>
             <button
               type="button"
@@ -435,7 +472,7 @@ export default function WatchClient({
               }}
             >
               <div className="jp" style={{ fontSize: 19, lineHeight: 2.15, fontWeight: 500, color: i === activeIdx ? "#fff" : "#CBD5E1" }}>
-                <Furigana segments={line.furigana} vocab={line.vocab} onWord={setPopup} />
+                <Furigana segments={line.furigana} vocab={line.vocab} onWord={openWord(i)} status={status} />
               </div>
               {showRomaji && <div style={{ fontSize: 12, color: "var(--muted)" }}>{line.romaji}</div>}
               {showTrans && (
@@ -475,9 +512,14 @@ export default function WatchClient({
           <div style={{ fontSize: 11, color: "var(--muted)", textAlign: "center", padding: "6px 0 2px" }}>
             {ui.player.tapWordHint}
           </div>
+          {canPlay(gameLines) && (
+            <div style={{ marginTop: 12 }}>
+              <GameInvite id={video.id} locked={preview} dark onPlay={() => (preview ? setPaywall(true) : setMode("game"))} />
+            </div>
+          )}
           {popup && (
             <div style={{ position: "sticky", bottom: 8 }}>
-              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} onClose={() => setPopup(null)} dark />
+              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} scene={sceneOf(popupLine)} onClose={() => setPopup(null)} dark />
             </div>
           )}
         </div>
@@ -548,14 +590,14 @@ export default function WatchClient({
                 {dictResult ? ui.dictation.correct : ui.dictation.incorrect}
               </div>
               <div className="jp" style={{ fontSize: 16, marginTop: 5, lineHeight: 2 }}>
-                <Furigana segments={dictLine.furigana} vocab={dictLine.vocab} onWord={setPopup} />
+                <Furigana segments={dictLine.furigana} vocab={dictLine.vocab} onWord={openWord(dictIdx)} status={status} />
               </div>
               <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 2 }}>{pickText(dictLine.translations, lang)}</div>
             </div>
           )}
           {popup && (
             <div style={{ marginTop: 12 }}>
-              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} onClose={() => setPopup(null)} dark />
+              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} scene={sceneOf(popupLine)} onClose={() => setPopup(null)} dark />
             </div>
           )}
           <div style={{ display: "flex", gap: 10, marginTop: 16 }}>
@@ -578,12 +620,12 @@ export default function WatchClient({
       {video && mode === "shadowing" && activeLine && (
         <div style={{ flex: 1, padding: "14px 16px 18px", color: "#F1F5F9" }}>
           <div className="jp" style={{ fontSize: 20, lineHeight: 2.15, fontWeight: 500, background: "var(--stage2)", border: "1px solid var(--stage-border)", borderRadius: 12, padding: "12px 14px" }}>
-            <Furigana segments={activeLine.furigana} vocab={activeLine.vocab} onWord={setPopup} />
+            <Furigana segments={activeLine.furigana} vocab={activeLine.vocab} onWord={openWord(activeIdx)} status={status} />
           </div>
           <div style={{ fontSize: 14, color: "#A8B6C8", marginTop: 8 }}>{pickText(activeLine.translations, lang)}</div>
           {popup && (
             <div style={{ marginTop: 12 }}>
-              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} onClose={() => setPopup(null)} dark />
+              <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={video.id} scene={sceneOf(popupLine)} onClose={() => setPopup(null)} dark />
             </div>
           )}
           <div style={{ display: "flex", gap: 10, marginTop: 18 }}>
@@ -597,7 +639,20 @@ export default function WatchClient({
           {recordUrl && (
             <audio src={recordUrl} controls style={{ width: "100%", marginTop: 14 }} />
           )}
+          <SpeakCheck ja={activeLine.ja} furigana={activeLine.furigana} dark />
+          <div style={{ display: "flex", gap: 10, marginTop: 14 }}>
+            <button type="button" disabled={activeIdx <= 0} onClick={() => lines[activeIdx - 1] && seekPlay(lines[activeIdx - 1].start)} style={{ flex: 1, padding: "10px 0", borderRadius: 10, border: "1px solid var(--stage-border)", background: "transparent", color: activeIdx <= 0 ? "var(--stage-border)" : "#CBD5E1", fontWeight: 700, fontSize: 13, cursor: "pointer", fontFamily: "inherit" }}>
+              ← {ui.player.prevLine}
+            </button>
+            <button type="button" disabled={activeIdx >= lines.length - 1} onClick={() => lines[activeIdx + 1] && seekPlay(lines[activeIdx + 1].start)} style={{ flex: 1, padding: "10px 0", borderRadius: 10, border: "1px solid var(--stage-border)", background: "transparent", color: activeIdx >= lines.length - 1 ? "var(--stage-border)" : "#CBD5E1", fontWeight: 700, fontSize: 13, cursor: "pointer", fontFamily: "inherit" }}>
+              {ui.player.nextLine} →
+            </button>
+          </div>
         </div>
+      )}
+
+      {video && mode === "game" && !preview && (
+        <QuickGame key={gameKey} id={video.id} lines={gameLines} playLine={playGameLine} sceneOf={(i) => sceneOf(i)!} onClose={() => { setMode("subtitles"); setGameKey((k) => k + 1); }} />
       )}
       {paywall && <Paywall onClose={() => setPaywall(false)} />}
     </div>

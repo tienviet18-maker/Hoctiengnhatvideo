@@ -6,6 +6,7 @@ import type {
   Translations,
   VocabItem,
 } from "./content-schema";
+import type { Scene } from "./learn";
 
 /** Sự kiện báo cho các useSyncExternalStore biết dữ liệu local đã đổi (cùng tab). */
 export const STORE_EVENT = "vimai-store";
@@ -113,6 +114,8 @@ export interface DeckCard {
   keigoFuri?: Partial<Record<"plain" | "teinei" | "sonkei" | "kenjou", FuriganaSegment[]>>;
   form?: string;
   formFuri?: FuriganaSegment[];
+  /** Cảnh gốc: câu video/truyện nơi gặp từ, để khi ôn phát lại đúng câu đó */
+  scene?: Scene;
 }
 
 /** Một thẻ trong file public/decks/<deck>.json (do scripts/decks/build-decks.mjs sinh). */
@@ -172,9 +175,15 @@ export function refreshPremadeCards(cards: PremadeCard[]): number {
 }
 
 /** Lưu 1 từ vào bộ thẻ. Trả về false nếu từ đã có. */
-export function addToDeck(v: VocabItem, sourceId?: string): boolean {
+export function addToDeck(v: VocabItem, sourceId?: string, scene?: Scene): boolean {
   const deck = loadDeck();
-  if (deck.some((c) => c.word === v.word && c.reading === v.reading)) {
+  const have = deck.find((c) => c.word === v.word && c.reading === v.reading);
+  if (have) {
+    // Từ đã lưu trước khi có cảnh gốc: bổ sung cảnh, giữ tiến độ ôn
+    if (scene && !have.scene) {
+      have.scene = scene;
+      saveDeck(deck);
+    }
     return false;
   }
   deck.push({
@@ -188,6 +197,7 @@ export function addToDeck(v: VocabItem, sourceId?: string): boolean {
     interval: 0,
     ease: 2.5,
     reps: 0,
+    ...(scene ? { scene } : {}),
   });
   saveDeck(deck);
   return true;
@@ -392,4 +402,50 @@ export function removeFromQueue(id: string): void {
   const next = loadQueue().filter((x) => x !== id);
   window.localStorage.setItem(QUEUE_KEY, JSON.stringify(next));
   notifyStore();
+}
+
+/* ---------- Từ đã biết (người dùng tự đánh dấu) ---------- */
+
+export const KNOWN_KEY = "vimai-video:known:v1";
+
+export function loadKnown(): Record<string, number> {
+  if (typeof window === "undefined") return {};
+  try {
+    return JSON.parse(window.localStorage.getItem(KNOWN_KEY) ?? "{}");
+  } catch {
+    return {};
+  }
+}
+
+/** Đánh dấu / bỏ đánh dấu "đã biết". Bỏ dấu lưu số âm (−thời điểm), không xoá, để đồng bộ giữa máy không hồi sinh dấu cũ. */
+export function setKnown(key: string, on: boolean): void {
+  if (typeof window === "undefined") return;
+  const all = loadKnown();
+  all[key] = on ? Date.now() : -Date.now();
+  window.localStorage.setItem(KNOWN_KEY, JSON.stringify(all));
+  notifyStore();
+}
+
+/* ---------- Điểm cao mini game ---------- */
+
+export const GAMES_KEY = "vimai-video:games:v1";
+
+export function loadGameBest(): Record<string, number> {
+  if (typeof window === "undefined") return {};
+  try {
+    return JSON.parse(window.localStorage.getItem(GAMES_KEY) ?? "{}");
+  } catch {
+    return {};
+  }
+}
+
+/** Ghi điểm của một lượt; trả về true nếu là kỷ lục mới. */
+export function saveGameScore(id: string, score: number): boolean {
+  if (typeof window === "undefined") return false;
+  const all = loadGameBest();
+  if ((all[id] ?? 0) >= score) return false;
+  all[id] = score;
+  window.localStorage.setItem(GAMES_KEY, JSON.stringify(all));
+  notifyStore();
+  return true;
 }
