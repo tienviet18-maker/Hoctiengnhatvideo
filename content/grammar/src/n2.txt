@@ -1689,3 +1689,211 @@ vi.n: Nói thẳng với người bề trên có thể nghe như ban ơn; thay b
 en.n: Said directly to a superior it can sound condescending; use お〜しましょうか instead: お持ちしましょうか.
 ex: お客様に駅までの道を教えてさしあげた。 | Tôi chỉ đường ra ga cho khách. | I showed the customer the way to the station.
 ex: 祖父に新聞を読んでさしあげるのが、毎朝の習慣だ。 | Đọc báo cho ông là thói quen mỗi sáng của tôi. | Reading the paper to my grandfather is my morning routine.
+
+## shitagatte-conj | N2 | したがって (liên từ)
+conn: したがって、〜 (đầu câu)
+alias: 従って / よって
+match: ^したがって|。したがって
+vi: do đó, vì vậy (văn viết)
+en: therefore; consequently
+vi.e: Dẫn ra kết luận logic từ câu trước: 雨天の場合は中止です。したがって、明日は家で待機してください (trời mưa thì hủy, do đó mai xin chờ ở nhà).
+en.e: Draws a logical conclusion from the previous sentence: 雨天の場合は中止です。したがって、明日は家で待機してください (it's cancelled if it rains; therefore, please wait at home tomorrow).
+vi.n: Khác にしたがって (theo, N3). Văn nói dùng だから.
+en.n: Not the same as にしたがって (in accordance with, N3). In speech, だから.
+ex: 彼は二十歳だ。したがって、お酒を飲むことができる。 | Anh ấy hai mươi tuổi. Do đó được phép uống rượu. | He's twenty. Therefore, he's allowed to drink.
+ex: 参加者が少なかった。したがって、計画は延期された。 | Người tham gia ít. Vì vậy kế hoạch bị hoãn. | There were few participants, so the plan was postponed.
+
+## tokoroga | N2 | ところが
+conn: ところが、〜 (đầu câu)
+alias: 〜たところが
+match: ところが、
+vi: thế nhưng, vậy mà (trái dự đoán)
+en: however; but (unexpectedly)
+vi.e: Kết quả trái hẳn với điều đã nghĩ: 晴れると思っていた。ところが、急に雨が降り出した (tưởng trời nắng, vậy mà bỗng mưa).
+en.e: The outcome is the opposite of what you thought: 晴れると思っていた。ところが、急に雨が降り出した (I thought it'd be sunny; but suddenly it started to rain).
+vi.n: Vế sau là sự thật đã xảy ra, không dùng cho ý chí hay lời mời. Khác しかし ở sự bất ngờ.
+en.n: The second part is a fact, not a wish or invitation. Unlike しかし, it stresses surprise.
+ex: すぐ終わると思った。ところが、三時間もかかった。 | Tưởng xong ngay, vậy mà mất cả ba tiếng. | I thought it'd be quick. But it took three whole hours.
+ex: 店に行った。ところが、その日は休みだった。 | Tôi đến quán, thế nhưng hôm đó quán nghỉ. | I went to the shop, only to find it was closed that day.
+
+## sokode | N2 | そこで
+conn: そこで、〜 (đầu câu)
+alias: そこで (ở đó)
+match: そこで、
+vi: vì thế nên (mới quyết định)
+en: so; that's why (we decided)
+vi.e: Từ tình huống trước, người ta quyết định một hành động: 道がわからなかった。そこで、交番で聞いた (không biết đường, vì thế tôi hỏi ở đồn cảnh sát).
+en.e: The situation leads someone to decide on an action: 道がわからなかった。そこで、交番で聞いた (I didn't know the way, so I asked at the police box).
+vi.n: Vế sau là hành động có chủ ý. Khác それで (kết quả tự nhiên).
+en.n: The second part is a deliberate action. Unlike それで (a natural result).
+ex: 一人では無理だった。そこで、友だちに手伝ってもらった。 | Một mình thì không xuể. Vì thế tôi nhờ bạn giúp. | I couldn't manage alone, so I got a friend to help.
+ex: 客が減ってきた。そこで、店は新しいメニューを始めた。 | Khách giảm dần. Vì thế quán ra thực đơn mới. | Customers were dropping off, so the shop launched a new menu.
+
+## suruto | N2 | すると
+conn: すると、〜 (đầu câu)
+alias: 〜と、(phát hiện)
+match: すると、
+vi: thế là, liền đó; vậy thì
+en: then; whereupon; so (that means)
+vi.e: (1) Ngay sau đó điều gì xảy ra: ボタンを押した。すると、ドアが開いた (tôi nhấn nút, thế là cửa mở). (2) Suy ra: すると、犯人は彼ですね (vậy thì thủ phạm là anh ta nhỉ).
+en.e: (1) Right after, something happened: ボタンを押した。すると、ドアが開いた (I pressed the button, and the door opened). (2) Drawing an inference: すると、犯人は彼ですね (so that means he's the culprit).
+vi.n: Rất hay gặp trong truyện kể.
+en.n: Very common in storytelling.
+ex: 箱を開けた。すると、中から白い煙が出てきた。 | Mở hộp ra, liền đó khói trắng bốc lên. | He opened the box, whereupon white smoke poured out.
+ex: すると、明日は会社に来られないということですか。 | Vậy là mai anh không đến công ty được à? | So that means you can't come into work tomorrow?
+
+## nao | N2 | なお
+conn: なお、〜 (đầu câu)
+alias: なお (càng thêm)
+match: なお、
+vi: ngoài ra, xin lưu ý thêm
+en: furthermore; please note
+vi.e: Thêm thông tin bổ sung sau nội dung chính, hay gặp trong thông báo: 会は七時からです。なお、駐車場はありません (buổi họp từ bảy giờ. Xin lưu ý: không có bãi đỗ xe).
+en.e: Adds a supplementary note after the main point, common in notices: 会は七時からです。なお、駐車場はありません (the event starts at seven. Please note there is no parking).
+vi.n: Phó từ なお còn nghĩa "càng thêm": なお一層 (càng thêm).
+en.n: As an adverb, なお also means "still more": なお一層.
+ex: 申し込みは今月末までです。なお、定員になり次第締め切ります。 | Hạn đăng ký đến cuối tháng. Ngoài ra, đủ số lượng sẽ đóng sớm. | Applications close at the end of the month. Note that we'll close early once places are full.
+ex: 料金は千円です。なお、子どもは無料です。 | Phí là một nghìn yên. Ngoài ra trẻ em miễn phí. | The fee is 1,000 yen. Children go free.
+
+## tadashi | N2 | ただし
+conn: ただし、〜 (đầu câu)
+alias: ただし書き
+match: ただし、
+vi: tuy nhiên, có điều (điều kiện kèm theo)
+en: however; provided that
+vi.e: Thêm điều kiện hay ngoại lệ cho câu trước: 入場は無料です。ただし、予約が必要です (vào cửa miễn phí, có điều phải đặt trước).
+en.e: Adds a condition or exception: 入場は無料です。ただし、予約が必要です (entry is free; however, you need to book).
+vi.n: Khác しかし: ただし giới hạn điều vừa nói.
+en.n: Unlike しかし, ただし narrows what was just said.
+ex: 明日は休みです。ただし、雨の場合は出勤してください。 | Mai được nghỉ. Có điều nếu mưa thì xin đi làm. | Tomorrow's a day off. However, if it rains, please come in.
+ex: 何を食べてもいいよ。ただし、甘い物は一つだけね。 | Ăn gì cũng được. Có điều đồ ngọt chỉ một món thôi nhé. | You can eat anything. But only one sweet, OK?
+
+## mottomo | N2 | もっとも
+conn: もっとも、〜 (đầu câu) / もっともだ
+alias: もっともな + N
+match: もっとも
+vi: nhưng mà nói thì; (là) hợp lý
+en: mind you; admittedly / reasonable
+vi.e: (1) Liên từ: bổ sung điều chỉnh: 明日は暇だ。もっとも、午後だけだが (mai rảnh, nói thì nói vậy chứ chỉ buổi chiều). (2) Tính từ: hợp lý: 彼が怒るのももっともだ (anh ấy giận cũng phải).
+en.e: (1) Conjunction: adds a qualification: 明日は暇だ。もっとも、午後だけだが (I'm free tomorrow, mind you, only in the afternoon). (2) Adjective: reasonable: 彼が怒るのももっともだ (it's only natural he's angry).
+vi.n: Khác 最も (nhất), cùng cách đọc.
+en.n: Not to be confused with 最も (most), which is read the same.
+ex: 日本語はできます。もっとも、敬語はまだ苦手ですが。 | Tôi biết tiếng Nhật. Nói thì vậy chứ kính ngữ vẫn còn yếu. | I can speak Japanese. Admittedly, I'm still weak at honorifics.
+ex: あなたの意見はもっともだと思います。 | Tôi thấy ý kiến của anh là hợp lý. | I think your opinion is perfectly reasonable.
+
+## chinamini | N2 | ちなみに
+conn: ちなみに、〜 (đầu câu)
+alias: ちなみに言うと
+match: ちなみに
+vi: nhân tiện, tiện đây
+en: by the way; incidentally
+vi.e: Thêm thông tin liên quan nhưng phụ: この店のケーキは人気だ。ちなみに、一番人気はチーズケーキだ (bánh ở quán này được ưa chuộng, nhân tiện, bán chạy nhất là bánh phô mai).
+en.e: Adds a related side note: この店のケーキは人気だ。ちなみに、一番人気はチーズケーキだ (the cakes here are popular; incidentally, the top seller is cheesecake).
+vi.n: Thông tin bổ sung có liên quan; không dùng để đổi hẳn đề tài (dùng ところで).
+en.n: For related extras; to change the subject entirely, use ところで.
+ex: 私は大阪出身です。ちなみに、妻は京都の人です。 | Tôi người Osaka. Nhân tiện, vợ tôi là người Kyoto. | I'm from Osaka. By the way, my wife's from Kyoto.
+ex: 試験は来週です。ちなみに、範囲は第五課までです。 | Tuần sau thi. Tiện đây, phạm vi đến bài năm. | The test is next week. Incidentally, it covers up to lesson five.
+
+## sunawachi | N2 | すなわち
+conn: A、すなわち B
+alias: 即ち / つまり(văn nói)
+match: すなわち
+vi: tức là, nghĩa là
+en: that is; namely
+vi.e: Diễn đạt lại bằng từ khác cho rõ: 日本の首都、すなわち東京 (thủ đô Nhật Bản, tức là Tokyo).
+en.e: Restates something in other words for clarity: 日本の首都、すなわち東京 (the capital of Japan, namely Tokyo).
+vi.n: Văn viết, trang trọng hơn つまり.
+en.n: Written style, more formal than つまり.
+ex: 彼は母の兄、すなわち私のおじだ。 | Ông ấy là anh của mẹ, tức là bác tôi. | He's my mother's elder brother, that is, my uncle.
+ex: 練習を休むことは、すなわち負けを認めることだ。 | Bỏ tập tức là chấp nhận thua. | Skipping practice means, in effect, admitting defeat.
+
+## you-suru-ni | N2 | 要するに
+conn: 要するに、〜 (đầu câu)
+alias: 要は
+match: 要するに|要は
+vi: tóm lại, nói gọn là
+en: in short; basically
+vi.e: Tóm gọn ý chính sau lời giải thích dài: 要するに、お金が足りないということだ (tóm lại là không đủ tiền).
+en.e: Sums up the main point after a long explanation: 要するに、お金が足りないということだ (in short, there isn't enough money).
+vi.n: Văn nói lẫn viết. 要は = điều cốt yếu là.
+en.n: Spoken and written. 要は = the point is.
+ex: 要するに、君は行きたくないんだね。 | Tóm lại là cậu không muốn đi chứ gì. | So basically, you don't want to go.
+ex: 要は、毎日続けることが大事なんです。 | Điều cốt yếu là duy trì mỗi ngày. | The key thing is to keep at it every day.
+
+## mushiro | N2 | むしろ
+conn: A より(も) むしろ B
+alias: 〜というより、むしろ
+match: むしろ
+vi: đúng hơn là, thà … còn hơn
+en: rather; if anything
+vi.e: So hai thứ, chọn cái thứ hai là đúng hơn: 彼は先生というより、むしろ友だちだ (anh ấy là bạn thì đúng hơn là thầy). 休むより、むしろ働いていたい.
+en.e: Comparing two, the second is more accurate: 彼は先生というより、むしろ友だちだ (he's more a friend than a teacher). 休むより、むしろ働いていたい.
+vi.n: Hay đi với より hoặc というより (N3).
+en.n: Often with より or というより (N3).
+ex: 今日は暑いというより、むしろ蒸し暑い。 | Hôm nay đúng hơn là oi bức chứ không phải nóng. | Today isn't so much hot as muggy.
+ex: 失敗したことは、むしろいい経験になった。 | Thất bại hóa ra lại là kinh nghiệm tốt. | If anything, the failure turned into a good experience.
+
+## iwaba | N2 | いわば
+conn: いわば + N
+alias: 言わば
+match: いわば|言わば
+vi: có thể nói là, nói nôm na là
+en: so to speak; as it were
+vi.e: Dùng một ví dụ để diễn đạt cho dễ hình dung: 彼は、いわば会社の顔だ (anh ấy có thể nói là bộ mặt của công ty).
+en.e: Uses a comparison to make a point vivid: 彼は、いわば会社の顔だ (he's the face of the company, so to speak).
+vi.n: Hay đi với 〜のようなものだ.
+en.n: Often with 〜のようなものだ.
+ex: この町は、いわば日本の小さなヨーロッパだ。 | Thị trấn này có thể nói là châu Âu thu nhỏ của Nhật. | This town is, as it were, a little Europe in Japan.
+ex: 本は、いわば心の栄養のようなものだ。 | Sách nói nôm na như chất dinh dưỡng cho tâm hồn. | Books are food for the soul, so to speak.
+
+## sore-nishitemo | N2 | それにしても
+conn: それにしても、〜 (đầu câu)
+alias: 〜にしても(N3)
+match: それにしても
+vi: dù vậy thì cũng, công nhận là
+en: even so; still, (really)
+vi.e: Chấp nhận lý do nhưng vẫn thấy quá mức: 雪だから遅れるのはわかる。それにしても遅い (tuyết nên trễ thì hiểu, nhưng dù vậy cũng muộn quá). Cũng để cảm thán: それにしても暑いね.
+en.e: Accepts the reason but still finds it too much: 雪だから遅れるのはわかる。それにしても遅い (I get that the snow causes delays; even so, this is late). Also an exclamation: それにしても暑いね.
+vi.n: Văn nói, hay để chuyển ý cảm thán.
+en.n: Spoken; often used to shift into an exclamation.
+ex: 安いとは聞いていたが、それにしても安すぎる。 | Có nghe là rẻ nhưng dù vậy cũng rẻ quá. | I'd heard it was cheap, but even so, this is too cheap.
+ex: それにしても、彼はどこへ行ったんだろう。 | Mà công nhận, anh ấy đi đâu nhỉ. | Still, where on earth did he go?
+
+## samonaito | N2 | さもないと / さもなければ
+conn: 命令・依頼。さもないと、〜
+alias: さもなくば / でないと
+match: さもな(いと|ければ|くば)
+vi: nếu không thì
+en: otherwise; or else
+vi.e: Nếu không làm việc vừa nói thì hậu quả xấu: 早く出なさい。さもないと遅刻するよ (đi nhanh lên, nếu không thì trễ đấy).
+en.e: If you don't do what was just said, something bad follows: 早く出なさい。さもないと遅刻するよ (leave now, or else you'll be late).
+vi.n: Câu trước thường là mệnh lệnh hay lời khuyên. Văn nói: でないと.
+en.n: The previous sentence is usually a command or advice. Spoken: でないと.
+ex: 薬を飲みなさい。さもないと治らないよ。 | Uống thuốc đi, nếu không thì không khỏi đâu. | Take your medicine, or else you won't get better.
+ex: 急ごう。さもなければ、終電に乗り遅れる。 | Nhanh lên, không thì lỡ chuyến tàu cuối. | Let's hurry, otherwise we'll miss the last train.
+
+## nazenara | N2 | なぜなら〜からだ
+conn: なぜなら(ば)、〜からだ
+alias: なぜかというと / というのは
+match: なぜなら
+vi: bởi vì, lý do là
+en: because; the reason is
+vi.e: Nêu lý do cho câu trước một cách rõ ràng, thường kết bằng からだ: 私は反対だ。なぜなら、危険すぎるからだ (tôi phản đối, bởi vì quá nguy hiểm).
+en.e: States the reason for the previous sentence, usually ending in からだ: 私は反対だ。なぜなら、危険すぎるからだ (I'm against it, because it's too dangerous).
+vi.n: Văn viết, lập luận. Văn nói thường dùng だって hoặc というのは.
+en.n: Written argument style. In speech, だって or というのは.
+ex: 明日は行けない。なぜなら、大事な試験があるからだ。 | Mai tôi không đi được, bởi vì có kỳ thi quan trọng. | I can't go tomorrow, because I have an important exam.
+ex: 彼を信じている。なぜなら、一度も約束を破ったことがないからだ。 | Tôi tin anh ấy, vì anh ấy chưa từng thất hứa. | I trust him, because he has never once broken a promise.
+
+## mashite | N2 | まして(や)
+conn: A でさえ〜。まして B は〜
+alias: ましてや
+match: まして(や)?
+vi: huống chi, nói gì đến
+en: let alone; much less
+vi.e: Cái A còn thế thì B càng hiển nhiên: 大人でも難しい。まして子どもには無理だ (người lớn còn khó, huống chi trẻ con).
+en.e: If A is so, B is all the more so: 大人でも難しい。まして子どもには無理だ (it's hard even for adults, let alone children).
+vi.n: Thường đi với でさえ, でも ở vế trước.
+en.n: Often paired with でさえ or でも in the first part.
+ex: ひらがなも読めない。ましてや漢字なんて読めるはずがない。 | Hiragana còn chưa đọc được, huống chi kanji. | I can't even read hiragana, let alone kanji.
+ex: 歩くのもつらいのに、まして走るなんてできない。 | Đi bộ còn khổ, nói gì đến chạy. | Walking is hard enough; running is out of the question.
