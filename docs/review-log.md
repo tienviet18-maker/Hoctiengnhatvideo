@@ -1841,6 +1841,12 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Dịch đủ 12 ngôn ngữ, cả 12 đều 424/424 mẫu. zh-Hant chuyển từ zh-Hans bằng bảng ký tự + cụm từ ngữ cảnh và chọn từ Đài Loan (計程車, 網路, 資訊…), rồi tự rà.
 - `npm run verify` xanh.
 
+## 2026-11-30 — Claude: giữ bản dựng dưới giới hạn 20.000 tệp của Cloudflare
+
+- Deploy 81d8a6a (Sổ ngữ pháp N4 + N3) bị Cloudflare từ chối: 20.360 tệp, gói Workers miễn phí tối đa 20.000 tệp mỗi phiên bản (lỗi 10304). Web vẫn chạy bản cũ.
+- `scripts/prune-out.mjs` (postbuild, sau gen-locked): bỏ out/audio/<id>/ của 183 truyện đã ẩn trong `content/hidden-stories.json` (1.649 tệp, đều đã có bản v2 thay). Link cũ vẫn mở được chữ, chỉ không còn audio. Đếm tổng tệp trong out/, dừng build nếu quá 19.500 để lỗi lộ ra ngay lúc build.
+- Sau khi bỏ: 18.711 tệp. Chỉ còn dư khoảng 800 tệp tới ngưỡng an toàn, nên Sổ ngữ pháp N2/N1 (~2.000 tệp) sẽ vượt. Việc tiếp theo bắt buộc: chuyển public/audio (~6.000 tệp còn lại) sang R2, hoặc nâng gói Workers Paid (Việt quyết định vì tốn tiền).
+
 ## 2026-12-01 — Sổ ngữ pháp N2 (đợt 4)
 
 - Thêm 231 mẫu N2 (`content/grammar/src/n2.txt`), tổng sổ 655 mẫu (N5 80, N4 153, N3 191, N2 231). Phủ đủ nhóm nguyên nhân–kết quả (あまり/だけに/ばかりに/上は/ことだし), nhượng bộ (ものの/とはいえ/というのに/たところで/にしろ), điều kiện (ものなら/ようものなら/ないことには/ない限り), thời điểm và trình tự (次第/際に/に際して/にあたって/に先立って/た上で/末に/あげく/てからというもの/を境に), song song (つつ/つつある/がてら/か〜ないかのうちに), trợ từ ghép N2 (に反して/に加えて/に伴って/に応じて/に沿って/に基づいて/をめぐって/にかけては/にかかわらず/を問わず/もかまわず/にこたえて/にわたって/に至るまで/を抜きにして/はともかく/はさておき/を除いて/のもとで/に向けて/を前に/につけ/にしたら/からすると/からして/ところを見ると/ときたら/といったら/における/にて), khả năng–bắt buộc (かねる/かねない/がたい/づらい/得る/っこない/ようがない/ざるを得ない/てならない/ほかない/ねばならない/ようにも〜ない), khẳng định–phủ định (にほかならない/にすぎない/に相違ない/ものがある/ことか/というものだ/というものではない), văn viết và kính ngữ (である/ず、/ており/ぬ/お〜願う/お〜いただく/お〜申し上げる/てさしあげる), liên từ (したがって/ところが/そこで/すると/なお/ただし/もっとも/ちなみに/すなわち/要するに/むしろ/いわば/さもないと/なぜなら/まして/さて/あるいは/かつ/ついては/しかも/つまり) và phó từ N2 (いったい/いかにも/まさに/よほど/とうてい/必ずしも/さぞ/おそらく/どうやら/案の定/いまだに/ようやく/ついに/いよいよ/次第に/なんとか/うっかり/わざわざ/あえて/あいにく/一応/とりあえず/どうしても/めったに/さっぱり/一向に/もはや/たちまち/果たして/案外/せいぜい/少なくとも/一概に/あくまで/今さら/いざ/なおさら/かつて/いずれ/いったん/いかに/どうか/何とも).
