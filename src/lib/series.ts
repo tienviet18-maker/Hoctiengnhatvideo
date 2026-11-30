@@ -19,6 +19,10 @@ export const SERIES: SeriesDef[] = [
   { key: "shimajiro" },
   { key: "takanotsume" },
   { key: "toei" },
+  { key: "cooking3min" },
+  { key: "yukari" },
+  { key: "annnews" },
+  { key: "maibaru" },
 ];
 
 export function seriesOf(videoId: string): string | null {

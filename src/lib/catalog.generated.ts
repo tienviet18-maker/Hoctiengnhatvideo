@@ -2013,6 +2013,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 63,
   "clipStart": 0,
   "clipEnd": 188
+ },
+ {
+  "id": "cooking3min-chawanmushi-with-ginkgo-sauce",
+  "youtubeId": "_aAMU7zZFXo",
+  "titles": {
+   "vi": "Nấu ăn 3 phút: Trứng hấp sốt bạch quả",
+   "en": "3-Minute Cooking: Chawanmushi with ginkgo sauce",
+   "zh-Hans": "三分钟料理：茶碗蒸配银杏芡汁",
+   "zh-Hant": "三分鐘料理：茶碗蒸配銀杏芡汁",
+   "ko": "3분 쿠킹: 은행 소스 자완무시",
+   "tl": "3-Minutong Luto: Chawanmushi na may ginkgo",
+   "ne": "३ मिनेट खाना: जिन्को सस चावानमुशी",
+   "id": "Masak 3 Menit: Chawanmushi saus ginkgo",
+   "pt": "Culinária 3 min: Chawanmushi com ginkgo",
+   "my": "၃ မိနစ် ချက်ပြုတ်: ဂင်ကိုဆော့စ် ချဝမ်မူရှီ",
+   "th": "ทำอาหาร 3 นาที: ไข่ตุ๋นซอสแปะก๊วย"
+  },
+  "level": "N3",
+  "category": "cooking",
+  "durationSec": 389,
+  "free": false,
+  "lineCount": 141,
+  "clipStart": 0,
+  "clipEnd": 389
  }
 ];
 
