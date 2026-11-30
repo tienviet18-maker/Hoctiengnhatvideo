@@ -1823,3 +1823,12 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Chữ Nhật chen trong lời giải thích cũng có furigana (`jf`).
 - Lối vào: thẻ trên Trang chủ, tab Ôn tập, và link "Sổ ngữ pháp" trong thẻ Bài học của truyện (`src/lib/grammar-links.json`).
 - Nội dung N5 đã dịch đủ 12 ngôn ngữ (content/grammar/tr/). Còn lại: N4 → N1.
+
+## 2026-12-01 — Sổ ngữ pháp N4 (đợt 2)
+
+- Thêm 153 mẫu N4 (`content/grammar/src/n4.txt`), tổng sổ 233 mẫu. Rà phủ đủ: thể khả năng/bị động/sai khiến/bị động sai khiến, cho–nhận (あげる/くれる/もらう + kính/khiêm), điều kiện (ば/たら/なら/と), ý chí/dự định, よう/そう/らしい/みたい, ことにする/なる, ようにする/なる, kính ngữ và khiêm nhường cơ bản, trợ từ cuối câu, các mẫu nối câu thường gặp trong truyện và video.
+- Mỗi mẫu: cách nối, bí danh (để link từ thẻ Bài học khớp nhiều cách viết), giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (153 file mới, 0 thiếu).
+- Dịch đủ 12 ngôn ngữ (vi, en, ko, id, pt, tl, th, zh-Hans, zh-Hant, ne, my, si); chữ Nhật trong lời giải thích giữ nguyên để hiện furigana.
+- `build.mjs`: thêm alias/patternKeys; `src/lib/grammar-keys.ts` + `LessonPanel.tsx` link điểm ngữ pháp của bài sang trang mẫu khớp.
+- Điểm ngữ pháp trong bài chưa có trang (sẽ vào N3): わけがない, と言われている, だって, なんて, おかげで/せいで, ば〜ほど, っけ, てみせる, だらけ, にしては, んじゃなかった, きれない.
+- `npm run verify` xanh. Chưa chụp kiểm cỡ điện thoại ở bản này (công cụ chụp bị chặn trong phiên); trang dùng lại khung của N5 đã kiểm.
