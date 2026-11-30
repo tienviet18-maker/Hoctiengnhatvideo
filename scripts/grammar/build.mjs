@@ -55,6 +55,8 @@ for (const f of readdirSync(srcDir).filter((x) => x.endsWith(".txt")).sort()) {
     }
   });
 }
+// Đọc file theo tên (n3 < n4 < n5) nhưng hiển thị và nối link từ dễ đến khó: N5 trước, N1 sau.
+entries.sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level));
 const ids = new Set();
 for (const e of entries) {
   if (ids.has(e.id)) errors.push(`${e.at}: trùng id ${e.id}`);
