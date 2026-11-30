@@ -1410,3 +1410,21 @@ Nhánh `claude/famous-books-10`. Trọn bộ 3 tập N3, kệ `book-health` (bì
 - Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ (sách Việt, không có bản dịch chính thức).
 - Giọng: Aoede 0.92 kể; Kaito Neural2-C 1.03; bà Lan Neural2-B 0.86/−5; anh Ishii Neural2-C 0.98/−3.
 - Muse: id `life-yojo-*` thuộc khối books.
+
+## Văn học Nhật v2 — đợt 10: おじいさんのランプ (Niimi Nankichi) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch10`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| lamp-1 | おじいさんのランプ (1): Ánh sáng về làng | N3 | 65 | 2.014 | 6,6 phút | miễn phí |
+| lamp-2 | おじいさんのランプ (2): Đêm bên bờ ao | N3 | 66 | 1.994 | 6,5 phút | VIP |
+
+- Nguồn: Niimi Nankichi (mất 1943; truyện in 1942). Ở Nhật đã là public domain từ 1994, trước mốc 1996 của URAA, nên cũng là public domain ở Mỹ. Claude viết lại bằng tiếng Nhật N3, giữ khung truyện ông kể cháu nghe:
+  - Tập 1: cậu bé mồ côi Minosuke thấy đèn dầu ở thị trấn Ōno, mua giá sỉ, cho tiệm bánh kẹo mượn miễn phí để cả làng thấy, rồi học chữ dưới ánh đèn của mình.
+  - Tập 2: điện về làng, ý định đốt nhà trưởng làng, hòn đá lửa "cổ lỗ" giúp cậu tỉnh ngộ, đêm treo đèn lên cây bên ao rồi ném đá làm vỡ từng cây, mở hiệu sách, và lời dặn của ông.
+- Thay gói cũ `ojiisan-no-lamp` (N4, 12 câu), ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; おじいさん Neural2-C 0.95/−6; 東一 Neural2-B 1.08/+8; 巳之助 Neural2-C 1.02/+2; ランプ屋 Neural2-C 1.05/−3; 村人 Neural2-C 1.0/−1; だがし屋 Neural2-B 0.95/−5.
+- Bài học: 〜たり〜たりする / 〜からには / 〜てならない / 〜ようになる; 〜さえ〜ば / 〜たとたん / 〜ないで / 〜てはいけない. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `lamp1` (cậu bé cầm đèn trên đường đêm về làng) và `lamp2` (cây treo đầy đèn bên ao). Font Zen Maru Gothic.
+- Ghi chú độ khó: kho từ JLPT xếp ランプ ở N1, nên đã thay bớt bằng 明かり/それ để giữ harder ≤12%.

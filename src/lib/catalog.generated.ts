@@ -4611,7 +4611,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 12,
-  "cover": "/covers/ojiisan-no-lamp.webp"
+  "cover": "/covers/ojiisan-no-lamp.webp",
+  "hidden": true,
+  "replacedBy": "lamp-1"
  },
  {
   "id": "buying-a-train-pass",
@@ -12721,6 +12723,68 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/yodaka-1/chapter.mp3",
    "durationSec": 493.704
+  }
+ },
+ {
+  "id": "lamp-1",
+  "titles": {
+   "vi": "Cây đèn của ông (1): Ánh sáng về làng",
+   "en": "Grandpa's Lamp (1): Light Comes to the Village",
+   "zh-Hans": "爷爷的油灯（1）：光来到村子",
+   "zh-Hant": "爺爺的油燈（1）：光來到村子",
+   "ko": "할아버지의 램프 (1): 마을에 온 불빛",
+   "tl": "Ang Lampara ni Lolo (1): Dumating ang Liwanag sa Nayon",
+   "ne": "हजुरबुबाको बत्ती (१): गाउँमा उज्यालो",
+   "id": "Lampu Kakek (1): Cahaya Datang ke Desa",
+   "pt": "A Lamparina do Vovô (1): A Luz Chega à Aldeia",
+   "my": "အဘိုးရဲ့ မီးအိမ် (၁): ရွာထဲ အလင်းရောက်လာ",
+   "th": "ตะเกียงของคุณปู่ (1): แสงสว่างมาถึงหมู่บ้าน"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 65,
+  "cover": "/covers/lamp-1.webp",
+  "series": {
+   "id": "lamp",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/lamp-1/chapter.mp3",
+   "durationSec": 397.632
+  }
+ },
+ {
+  "id": "lamp-2",
+  "titles": {
+   "vi": "Cây đèn của ông (2): Đêm bên bờ ao",
+   "en": "Grandpa's Lamp (2): The Night by the Pond",
+   "zh-Hans": "爷爷的油灯（2）：池边之夜",
+   "zh-Hant": "爺爺的油燈（2）：池邊之夜",
+   "ko": "할아버지의 램프 (2): 연못가의 밤",
+   "tl": "Ang Lampara ni Lolo (2): Ang Gabi sa Tabi ng Lawa",
+   "ne": "हजुरबुबाको बत्ती (२): पोखरीछेउको रात",
+   "id": "Lampu Kakek (2): Malam di Tepi Kolam",
+   "pt": "A Lamparina do Vovô (2): A Noite à Beira do Lago",
+   "my": "အဘိုးရဲ့ မီးအိမ် (၂): ကန်စပ်က ည",
+   "th": "ตะเกียงของคุณปู่ (2): ค่ำคืนริมสระน้ำ"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": false,
+  "sentenceCount": 66,
+  "cover": "/covers/lamp-2.webp",
+  "series": {
+   "id": "lamp",
+   "index": 2
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/lamp-2/chapter.mp3",
+   "durationSec": 389.16
   }
  },
  {
