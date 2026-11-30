@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { useLang } from "./LangProvider";
-import { isInAppBrowser, resetPassword, signInEmail, signInGoogle, type AuthError } from "../lib/account";
+import { isInAppBrowser, resetPassword, signInApple, signInEmail, signInGoogle, type AuthError } from "../lib/account";
 import { FIREBASE_ENABLED } from "../lib/firebase-config";
 
 const sheet: React.CSSProperties = {
@@ -45,6 +45,11 @@ export default function AccountSheet({ onClose, onDone }: { onClose: () => void;
     setBusy(true);
     setMsg(null);
     finish(await signInGoogle());
+  };
+  const apple = async () => {
+    setBusy(true);
+    setMsg(null);
+    finish(await signInApple());
   };
   const submit = async (ev: React.FormEvent) => {
     ev.preventDefault();
@@ -104,6 +109,21 @@ export default function AccountSheet({ onClose, onDone }: { onClose: () => void;
                 <path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z" />
               </svg>
               {a.google}
+            </button>
+            <button
+              type="button"
+              onClick={apple}
+              disabled={busy}
+              style={{
+                marginTop: 10, width: "100%", height: 48, borderRadius: 12, border: "1px solid #000", background: "#000",
+                display: "flex", alignItems: "center", justifyContent: "center", gap: 10, fontSize: 15, fontWeight: 700,
+                fontFamily: "inherit", cursor: "pointer", color: "#fff",
+              }}
+            >
+              <svg width="17" height="20" viewBox="0 0 17 20" aria-hidden fill="#fff">
+                <path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z" />
+              </svg>
+              {a.apple}
             </button>
             <div style={{ textAlign: "center", fontSize: 12, color: "var(--muted)", margin: "14px 0 2px" }}>{a.or}</div>
             <form onSubmit={submit}>

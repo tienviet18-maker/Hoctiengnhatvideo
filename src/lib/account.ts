@@ -147,6 +147,26 @@ export function signInGoogle(): Promise<AuthError | null> {
   });
 }
 
+/**
+ * Đăng nhập bằng Apple (App Store bắt buộc khi đã có Google, quy tắc 4.8). Trên web dùng
+ * Services ID của Apple cấu hình trong Firebase; trên bản iPhone sau này dùng đăng nhập Apple gốc
+ * với cùng project Firebase, nên VIP mua trên web vẫn theo tài khoản Apple đó.
+ */
+export function signInApple(): Promise<AuthError | null> {
+  return run(async (auth) => {
+    const { OAuthProvider, signInWithPopup, signInWithRedirect } = await import("firebase/auth");
+    const provider = new OAuthProvider("apple.com");
+    provider.addScope("email");
+    provider.addScope("name");
+    try {
+      await signInWithPopup(auth, provider);
+    } catch (e) {
+      if (String((e as { code?: string })?.code).includes("popup-blocked")) await signInWithRedirect(auth, provider);
+      else throw e;
+    }
+  });
+}
+
 export function signInEmail(email: string, password: string, create: boolean): Promise<AuthError | null> {
   return run(async (auth) => {
     const { signInWithEmailAndPassword, createUserWithEmailAndPassword } = await import("firebase/auth");

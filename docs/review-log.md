@@ -1758,3 +1758,9 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - `src/lib/vimai.ts`: 10 app (ViCare, ViMai Menkyo, ViBJT, ViJPT, MaiMai, ViMai Kids, Tokutei Kaigo, Tokutei Taxi, Tokutei Transport, ViMai Seibi), mỗi app có link tới trang web riêng (*.vimai.jp, đã kiểm 200) và logo thật chép từ vimai.jp/images/products/*.v2.webp vào `public/vimai/` (120 px, ~5 KB/ảnh). Thêm link "Xem tất cả app ViMai" → vimai.jp/products.
 - Tách ViBJT / ViJPT thành 2 thẻ; mô tả 8 app mới + nhãn "Xem tất cả" dịch đủ 12 ngôn ngữ.
 - `npm run verify` xanh (67 video VIP, 277 chương VIP). Chụp kiểm tab Tôi 390 px: 10 logo hiện đủ, 11 link đúng.
+
+## 2026-11-30 — Claude: sửa đăng nhập Google, thêm đăng nhập Apple
+
+- Việt thử trên iPhone: Google báo `Lỗi 400: redirect_uri_mismatch`. Nguyên nhân: app dùng tên miền của chính nó làm `authDomain` (Worker chuyển tiếp `/__/auth`), nhưng OAuth client chỉ có `miraigo-vimai.firebaseapp.com`. Đã thêm `https://miraigo.vimai.jp/__/auth/handler` + bản workers.dev và JavaScript origin tương ứng trong Google Cloud. Kiểm: handler giờ tới màn chọn tài khoản Google.
+- Thêm "Tiếp tục với Apple" (nút đen theo hướng dẫn của Apple) dưới nút Google, `signInApple()` trong `src/lib/account.ts` (popup, tự chuyển redirect khi popup bị chặn), chuỗi `account.apple` đủ 12 ngôn ngữ.
+- Apple Developer: App ID `jp.vimai.miraigo` (Sign In with Apple), Services ID `jp.vimai.miraigo.web` với 3 tên miền + return URL. Firebase: bật Apple với Services ID đó. Ghi chú cho bản iPhone ở `docs/deploy.md`.
