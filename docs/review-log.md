@@ -1491,3 +1491,24 @@ Nhánh `claude/maichan-v2-batch4`. Khối đăng ký "làm lại Mai-chan + văn
 - Glossary maichan thêm 20 từ N5.
 - Romaji/furigana: sửa 来られる (こられる, trước đó tách sai thành きた) và thêm phrases ほね, とうがらし, つの, げんかん, ねまき, そうじ, つくえ, しゅくだい, はこ.
 - Bìa: motif `mai15`–`mai18`.
+
+## Mai-chan v2 — đợt 5: tập 19–22 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch5`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-19 | Chú gấu trúc buồn ngủ (ねむいパンダ) | 40 | 671 | 2,4 phút | mai-chan-ep21-zoo |
+| maichan-20 | Chú khủng long cháy đen (まっ黒きょうりゅう) | 40 | 725 | 2,5 phút | mai-chan-ep22-baking-cookies |
+| maichan-21 | Bông tulip trồng ngược (さかさまのチューリップ) | 40 | 761 | 2,7 phút | mai-chan-ep23-tulip-bulbs |
+| maichan-22 | Giã bánh mochi (ぺったん、もちつき) | 40 | 722 | 2,6 phút | mai-chan-ep24-mochi-pounding |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 19: gấu trúc ngủ suốt. Gió thổi bay mũ của Bin vào núi khỉ, một chú khỉ đội luôn. Sư tử chỉ ngáp. Lúc về, gấu trúc mới dậy nhìn Mai.
+  - 20: làm bánh quy với Yuki. Bột bay trắng mặt, Bin nặn khủng long trông như củ khoai và nướng cháy đen. Bố ăn chiếc cháy: 「ビンが作ったから、いちばんおいしいよ。」
+  - 21: Bin tưởng củ tulip là "hành tây em bé", mẹ suýt cắt. Bin trồng ngược đầu nên hoa nở muộn một tháng: 「いちばん、がんばった花だよ。」
+  - 22: hội giã mochi ở công viên. Bố giã mạnh làm cối rung. Mochi giống bánh giầy, bà cụ Yamada nói: 「二つの国の、きょうだいね。」
+- Độ khó N5: dùng kanji 寝る/起きる/洗う/持つ (đều N5) thay cho kana, vì kana ねる/おきる bị tra nhầm thành từ N3. Ghi chú: "もち" trong danh sách JLPT là N2, nên tập 22 giảm số lần nhắc.
+- Glossary maichan thêm 10 từ. Phrases sửa romaji/furigana: きつね色 (đọc いろ), 雪の下 (tránh đọc thành tên cây), 一つ口, きね, ふくろ, こな, たまご, おべんとう.
+- Bìa: motif `mai19`–`mai22`.
