@@ -75,6 +75,7 @@ for k, ol in enumerate(old):
     used.add(k)
 lines.sort(key=lambda l: l["i"])
 for l in lines: l.pop("_merged", None)
+raw["clips"] = [list(range(len(raw["lines"])))]; raw["episode"] = True  # luôn trọn tập
 json.dump(raw, open(os.path.join(HERE, "raw", f"{vid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 titles = packs[0]["titles"] if packs else {}
 ap = os.path.join(HERE, "raw", f"{vid}.ann.json")
