@@ -1751,3 +1751,9 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - `src/components/LanguagePicker.tsx` (mới): `HeaderLanguage` (nút + danh sách thả xuống, đóng khi bấm ra ngoài hoặc Esc) và `LanguageOptions` (đủ 12 ngôn ngữ từ `LANGUAGE_CODES`). Tab Tôi dùng lại `LanguageOptions` thay cho danh sách viết riêng.
 - Đầu trang chủ tự thu gọn khi thiếu chỗ (đo thật, vì tên ngôn ngữ và chữ "Đăng nhập" dài ngắn tuỳ ngôn ngữ): bậc 1 nút chỉ hiện mã (VI, EN, 简…) và chuỗi ngày chỉ hiện số; bậc 2 ẩn chữ MiraiGo, giữ logo. Đã chụp kiểm 360/375/414/430 px và máy tính 1280 px, các ngôn ngữ vi/en/id/my/pt, có và không có chuỗi ngày: không tràn ngang, chọn ngôn ngữ đổi ngay.
 - Test + lint xanh. Build trong sandbox không tải được font Google; build + deploy chạy trên iMac.
+
+## 2026-11-30 — Claude: sửa đăng nhập Google, thêm đăng nhập Apple
+
+- Việt thử trên iPhone: Google báo `Lỗi 400: redirect_uri_mismatch`. Nguyên nhân: app dùng tên miền của chính nó làm `authDomain` (Worker chuyển tiếp `/__/auth`), nhưng OAuth client chỉ có `miraigo-vimai.firebaseapp.com`. Đã thêm `https://miraigo.vimai.jp/__/auth/handler` + bản workers.dev và JavaScript origin tương ứng trong Google Cloud. Kiểm: handler giờ tới màn chọn tài khoản Google.
+- Thêm "Tiếp tục với Apple" (nút đen theo hướng dẫn của Apple) dưới nút Google, `signInApple()` trong `src/lib/account.ts` (popup, tự chuyển redirect khi popup bị chặn), chuỗi `account.apple` đủ 12 ngôn ngữ.
+- Apple Developer: App ID `jp.vimai.miraigo` (Sign In with Apple), Services ID `jp.vimai.miraigo.web` với 3 tên miền + return URL. Firebase: bật Apple với Services ID đó. Ghi chú cho bản iPhone ở `docs/deploy.md`.
