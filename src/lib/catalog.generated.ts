@@ -8346,7 +8346,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep54-grandma-visits.webp"
+  "cover": "/covers/mai-chan-ep54-grandma-visits.webp",
+  "hidden": true,
+  "replacedBy": "maichan-51"
  },
  {
   "id": "the-hanko-seal",
@@ -8385,7 +8387,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep55-school-lunch.webp"
+  "cover": "/covers/mai-chan-ep55-school-lunch.webp",
+  "hidden": true,
+  "replacedBy": "maichan-52"
  },
  {
   "id": "mai-chan-ep56-class-pet",
@@ -8398,7 +8402,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep56-class-pet.webp"
+  "cover": "/covers/mai-chan-ep56-class-pet.webp",
+  "hidden": true,
+  "replacedBy": "maichan-53"
  },
  {
   "id": "the-pharmacy",
@@ -8437,7 +8443,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep57-piano-recital.webp"
+  "cover": "/covers/mai-chan-ep57-piano-recital.webp",
+  "hidden": true,
+  "replacedBy": "maichan-54"
  },
  {
   "id": "mai-chan-ep58-time-capsule",
@@ -14219,6 +14227,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-50/chapter.mp3",
    "durationSec": 155.064
+  }
+ },
+ {
+  "id": "maichan-51",
+  "titles": {
+   "vi": "Mai-chan (51): Bà ơi, sang chơi!",
+   "en": "Mai-chan (51): Grandma Comes to Visit!",
+   "zh-Hans": "小麦（51）：外婆来玩啦！",
+   "zh-Hant": "小麥（51）：外婆來玩啦！",
+   "ko": "마이짱 (51): 할머니가 오셨어요!",
+   "tl": "Mai-chan (51): Dumalaw si Lola!",
+   "ne": "माई-चान (५१): हजुरआमा आउनुभयो!",
+   "id": "Mai-chan (51): Nenek Datang Berkunjung!",
+   "pt": "Mai-chan (51): A Vovó Veio Visitar!",
+   "my": "မိုင်ချန် (၅၁): အဖွား လာလည်တယ်!",
+   "th": "ไมจัง (51): คุณยายมาเยี่ยม!"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-51.webp",
+  "series": {
+   "id": "maichan",
+   "index": 51
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-51/chapter.mp3",
+   "durationSec": 165.744
+  }
+ },
+ {
+  "id": "maichan-52",
+  "titles": {
+   "vi": "Mai-chan (52): Bin và ớt chuông",
+   "en": "Mai-chan (52): Bin and the Green Pepper",
+   "zh-Hans": "小麦（52）：小斌和青椒",
+   "zh-Hant": "小麥（52）：小斌和青椒",
+   "ko": "마이짱 (52): 빈과 피망",
+   "tl": "Mai-chan (52): Si Bin at ang Bell Pepper",
+   "ne": "माई-चान (५२): बिन र भेडे खुर्सानी",
+   "id": "Mai-chan (52): Bin dan Paprika",
+   "pt": "Mai-chan (52): O Bin e o Pimentão",
+   "my": "မိုင်ချန် (၅၂): ဘင်နဲ့ ငရုတ်ပွ",
+   "th": "ไมจัง (52): บินกับพริกหยวก"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-52.webp",
+  "series": {
+   "id": "maichan",
+   "index": 52
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-52/chapter.mp3",
+   "durationSec": 167.208
+  }
+ },
+ {
+  "id": "maichan-53",
+  "titles": {
+   "vi": "Mai-chan (53): Thỏ Shiro trong giày bố",
+   "en": "Mai-chan (53): Shiro in Dad's Shoe",
+   "zh-Hans": "小麦（53）：爸爸鞋子里的小白",
+   "zh-Hant": "小麥（53）：爸爸鞋子裡的小白",
+   "ko": "마이짱 (53): 아빠 신발 속 시로",
+   "tl": "Mai-chan (53): Si Shiro sa Sapatos ni Tatay",
+   "ne": "माई-चान (५३): बुबाको जुत्तामा सिरो",
+   "id": "Mai-chan (53): Shiro di Sepatu Ayah",
+   "pt": "Mai-chan (53): O Shiro no Sapato do Papai",
+   "my": "မိုင်ချန် (၅၃): အဖေ့ဖိနပ်ထဲက ရှီရို",
+   "th": "ไมจัง (53): ชิโระในรองเท้าพ่อ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-53.webp",
+  "series": {
+   "id": "maichan",
+   "index": 53
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-53/chapter.mp3",
+   "durationSec": 170.832
+  }
+ },
+ {
+  "id": "maichan-54",
+  "titles": {
+   "vi": "Mai-chan (54): Buổi biểu diễn piano",
+   "en": "Mai-chan (54): The Piano Recital",
+   "zh-Hans": "小麦（54）：钢琴演奏会",
+   "zh-Hant": "小麥（54）：鋼琴演奏會",
+   "ko": "마이짱 (54): 피아노 발표회",
+   "tl": "Mai-chan (54): Ang Piano Recital",
+   "ne": "माई-चान (५४): पियानो प्रस्तुति",
+   "id": "Mai-chan (54): Pertunjukan Piano",
+   "pt": "Mai-chan (54): A Apresentação de Piano",
+   "my": "မိုင်ချန် (၅၄): စန္ဒယား တင်ဆက်ပွဲ",
+   "th": "ไมจัง (54): การแสดงเปียโน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-54.webp",
+  "series": {
+   "id": "maichan",
+   "index": 54
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-54/chapter.mp3",
+   "durationSec": 163.224
   }
  },
  {
