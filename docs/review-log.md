@@ -871,6 +871,12 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Dòng mẫu câu (P) chỉ ghi nghĩa, không chép lại tiếng Nhật.
 - Sau đợt này: 63 gói có si. Còn lại: Botchan 2–6, Budori 2–4, Furusato, Rakugo, Osaka 02–08, Kumonoito 2, các gói chumon-1/2 mới và những gói world- tiếp theo.
 
+## Tiếng Sinhala đợt 21: sách «Mỗi ngày tiết kiệm một giờ» + «Cái mũi» v2 — 30/11/2026 (nhánh `claude/si-stories-22`)
+
+- Thêm sidecar `content/translations/si/` cho 4 gói mới lên main: life-jikan-1..3 (一日一時間) và hana-1 (鼻, Akutagawa, bản v2 thay hana-the-nose).
+- Mỗi gói đủ TITLE/T/G/V/P/Q; `apply.mjs si` báo 0 lỗi. Tên riêng: ෂෝටා, ටුයි (jikan); ශෙන්චි නයිගු (hana).
+- Claude tự rà soát, không có người duyệt.
+
 ## Tiếng Sinhala đợt 20: 18 gói Triết lý sống mới — 30/11/2026 (nhánh `claude/si-stories-21`)
 
 - Thêm sidecar `content/translations/si/` cho 18 gói kệ Triết lý sống mới: life-coffee-1..3, life-ekikyo-1..2, life-hana-1..3, life-shiki-1..4, life-tane-1..3, life-yume-1..3.
