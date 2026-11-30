@@ -1822,4 +1822,4 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Dựng: `scripts/grammar/build.mjs` (chạy trong prebuild; `--check` trong qc; `--audio` sinh `public/grammar/audio/`). Cảnh thật chỉ lấy từ nội dung miễn phí, không lộ câu VIP.
 - Chữ Nhật chen trong lời giải thích cũng có furigana (`jf`).
 - Lối vào: thẻ trên Trang chủ, tab Ôn tập, và link "Sổ ngữ pháp" trong thẻ Bài học của truyện (`src/lib/grammar-links.json`).
-- Còn lại: dịch nội dung N5 sang 10 ngôn ngữ còn lại (hiện dùng tiếng Anh thay thế), rồi N4 → N1.
+- Nội dung N5 đã dịch đủ 12 ngôn ngữ (content/grammar/tr/). Còn lại: N4 → N1.
