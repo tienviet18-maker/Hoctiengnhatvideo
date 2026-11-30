@@ -1395,3 +1395,18 @@ Nhánh `claude/bungaku-v2-batch9`. Khối đăng ký "làm lại Mai-chan + văn
 - Bài học: 〜てたまらない / 〜までに / 〜ても〜ても / まるで〜ように; 5 câu hỏi, vị trí đáp án được xoay.
 - Bìa: motif `yodaka` (trời đêm, dải Ngân Hà, chòm Cassiopeia hình chữ W, ngôi sao xanh rực và chim cú muỗi bay vút lên). Font Zen Maru Gothic.
 - Sửa kèm: xóa 3 dòng bị lặp ở cuối mục đợt 8.
+## Mục "Sách nổi tiếng" — đợt 10: からだの暦 (cảm hứng từ «Sổ tay dưỡng sinh») — 30/11/2026
+
+Nhánh `claude/famous-books-10`. Trọn bộ 3 tập N3, kệ `book-health` (bìa ghi からだの本), chủ đề self-help, `register.mjs --block=books`.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-yojo-1 | 朝の体操 | Kaito, lập trình viên game 27 tuổi ở Tokyo, thức khuya, ăn qua loa, người lúc nào cũng nặng. Ở công viên gặp bà Lan, 80 tuổi, người Hà Nội, tập thể dục buổi sáng: thở ra dài gấp đôi hít vào, đi bộ, dậy sớm, nước ấm buổi sáng. Một tháng sau đàn anh Ishii cũng đến. | 46 | 4:36 | miễn phí |
+| life-yojo-2 | 腹八分目 | Kaito ngủ gật sau bữa trưa vì ăn nhanh, ăn nhiều. Bữa cơm ở nhà bà Lan: nhai 30 lần, dừng ở "no tám phần", ăn rau đúng mùa (旬). Kaito tự nấu canh miso củ cải; hai anh em gọi phần thường và cả chiều không ngủ gật. | 46 | 4:19 | VIP |
+| life-yojo-3 | 夜の足湯 | Tháng 12 bận rộn, Kaito mất ngủ vì điện thoại. Bà Lan: ngâm chân nước gừng, tắt điện thoại một tiếng trước khi ngủ; Ishii định chạy 10 km mỗi sáng thì được nhắc "vừa phải" (ほどほど). Sáng 31/12, Kaito nói điều thay đổi lớn nhất là biết nghe tiếng nói của cơ thể: cơ thể có cuốn lịch riêng. | 46 | 4:22 | VIP |
+
+- Bản quyền: sách còn bản quyền. Đây là truyện gốc, chỉ mượn ý phổ quát về dưỡng sinh. Có nhắc 『養生訓』 (Kaibara Ekiken, 1713, công cộng) ở mức khái quát; "腹八分目" là thành ngữ Nhật.
+- Sức khoẻ: chỉ ở mức văn hoá và thói quen đời sống, không hứa chữa bệnh, không dùng từ y khoa.
+- Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ (sách Việt, không có bản dịch chính thức).
+- Giọng: Aoede 0.92 kể; Kaito Neural2-C 1.03; bà Lan Neural2-B 0.86/−5; anh Ishii Neural2-C 0.98/−3.
+- Muse: id `life-yojo-*` thuộc khối books.
