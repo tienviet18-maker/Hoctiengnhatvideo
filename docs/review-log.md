@@ -1447,3 +1447,25 @@ Nhánh `claude/bungaku-v2-batch11`. Khối đăng ký "làm lại Mai-chan + vă
 - Bìa: motif `rashomon1` (cổng trong mưa chiều, người hầu ngồi bậc đá, quạ) và `rashomon2` (lầu tối, bà lão tóc bạc cầm đuốc thông, xác chết, bóng người ở đầu thang). Font Shippori Mincho B1.
 - Nội dung có xác chết và cảnh cướp áo: giữ nhẹ tay, không tả máu me; ねじたおした đổi thành おさえつけた.
 - Kiểm tra đọc/romaji: sửa 行き所 (いきどころ), 悪 (あく), からには, 心から, 見てくれるであろ qua `phrases`.
+
+## Mai-chan v2 — đợt 3: tập 11–14 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch3`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc, nhân vật theo `content/mai-chan-series-bible.md`.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-11 | Chiếc lá đỏ nhất (いちばん赤い葉) | 40 | 789 | 2,7 phút | mai-chan-ep09-autumn-leaves |
+| maichan-12 | Quả cầu của Linh (リンちゃんのダーカウ) | 40 | 779 | 2,7 phút | mai-chan-ep10-new-friend |
+| maichan-13 | Gọi video cho bà (おばあちゃんの画面) | 40 | 770 | 2,7 phút | mai-chan-ep12-calling-grandma |
+| maichan-14 | Mì udon cà ri ngôi sao (星のカレーうどん) | 40 | 744 | 2,5 phút | mai-chan-ep14-cooking-curry |
+
+- Cả 4 tập đều N5 và VIP (tập 01–04 đã miễn phí). Bốn tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 11: cả nhà ngắm lá phong. Bin nhặt đầy túi hạt sồi "cho sóc", gió thổi bay chiếc lá đỏ nhất rồi hóa ra nó nằm trên đầu Bin. Có khoai nướng, ép lá gửi bà: 「おばあちゃん、秋を、送ります。」
+  - 12: Linh từ Đà Nẵng chuyển đến, rụt rè. Mai nhớ lại năm đầu của mình. Đá cầu Việt Nam làm cả lớp mê, cầu của Yuki rơi trúng đầu cô giáo.
+  - 13: gọi video cho bà. Lệch giờ Nhật/Việt, màn hình toàn miệng Bin, gà gáy, bà khóc vì vui khi nghe Mai hát. Màn hình đứng hình, cuối cùng khoanh tròn ngày nghỉ hè.
+  - 14: nấu cà ri. Hành tây "đánh bại" cả hai chị em, cà rốt hình ngôi sao cho bố, quên bấm nồi cơm nên thành udon cà ri: 「しっぱいしても、おいしいね。」
+- Nhân vật mới: リン (Neural2-B 0.98/+4) và おばあちゃん ở Việt Nam (Neural2-B 0.9/−7). Các giọng khác giữ như cũ.
+- Bài học: 4 điểm ngữ pháp và 5 câu hỏi mỗi tập, vị trí đáp án được xoay.
+- Bìa: motif `mai11`–`mai14`. Glossary maichan thêm 27 từ N5.
+- Romaji: thêm phrases cho はっぱ, なみだ, なかないよ; thêm tên ゆき ở tập 12 để viết hoa Yukichan.

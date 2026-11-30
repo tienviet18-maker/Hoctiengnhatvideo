@@ -7067,7 +7067,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep09-autumn-leaves.webp"
+  "cover": "/covers/mai-chan-ep09-autumn-leaves.webp",
+  "hidden": true,
+  "replacedBy": "maichan-11"
  },
  {
   "id": "mai-chan-ep10-new-friend",
@@ -7080,7 +7082,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep10-new-friend.webp"
+  "cover": "/covers/mai-chan-ep10-new-friend.webp",
+  "hidden": true,
+  "replacedBy": "maichan-12"
  },
  {
   "id": "the-driving-school",
@@ -7135,7 +7139,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep12-calling-grandma.webp"
+  "cover": "/covers/mai-chan-ep12-calling-grandma.webp",
+  "hidden": true,
+  "replacedBy": "maichan-13"
  },
  {
   "id": "rapunzel",
@@ -7192,7 +7198,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep14-cooking-curry.webp"
+  "cover": "/covers/mai-chan-ep14-cooking-curry.webp",
+  "hidden": true,
+  "replacedBy": "maichan-14"
  },
  {
   "id": "sleeping-beauty",
@@ -12849,6 +12857,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/rashomon-2/chapter.mp3",
    "durationSec": 445.968
+  }
+ },
+ {
+  "id": "maichan-11",
+  "titles": {
+   "vi": "Mai-chan (11): Chiếc lá đỏ nhất",
+   "en": "Mai-chan (11): The Reddest Leaf",
+   "zh-Hans": "小麦（11）：最红的叶子",
+   "zh-Hant": "小麥（11）：最紅的葉子",
+   "ko": "마이짱 (11): 가장 빨간 잎",
+   "tl": "Mai-chan (11): Ang Pinakapulang Dahon",
+   "ne": "माई-चान (११): सबैभन्दा रातो पात",
+   "id": "Mai-chan (11): Daun Paling Merah",
+   "pt": "Mai-chan (11): A Folha Mais Vermelha",
+   "my": "မိုင်ချန် (၁၁): အနီဆုံး သစ်ရွက်",
+   "th": "ไมจัง (11): ใบไม้ที่แดงที่สุด"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-11.webp",
+  "series": {
+   "id": "maichan",
+   "index": 11
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-11/chapter.mp3",
+   "durationSec": 161.4
+  }
+ },
+ {
+  "id": "maichan-12",
+  "titles": {
+   "vi": "Mai-chan (12): Quả cầu của Linh",
+   "en": "Mai-chan (12): Linh's Shuttlecock",
+   "zh-Hans": "小麦（12）：阿玲的毽子",
+   "zh-Hant": "小麥（12）：阿玲的毽子",
+   "ko": "마이짱 (12): 린의 제기",
+   "tl": "Mai-chan (12): Ang Sipa ni Linh",
+   "ne": "माई-चान (१२): लिनको चरीबल",
+   "id": "Mai-chan (12): Bulu Kok Linh",
+   "pt": "Mai-chan (12): A Peteca da Linh",
+   "my": "မိုင်ချန် (၁၂): လင်းရဲ့ ကြက်တောင်",
+   "th": "ไมจัง (12): ลูกขนไก่ของลินห์"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-12.webp",
+  "series": {
+   "id": "maichan",
+   "index": 12
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-12/chapter.mp3",
+   "durationSec": 162.48
+  }
+ },
+ {
+  "id": "maichan-13",
+  "titles": {
+   "vi": "Mai-chan (13): Gọi video cho bà",
+   "en": "Mai-chan (13): Video Call with Grandma",
+   "zh-Hans": "小麦（13）：和奶奶视频",
+   "zh-Hant": "小麥（13）：和奶奶影片",
+   "ko": "마이짱 (13): 할머니와 영상 통화",
+   "tl": "Mai-chan (13): Video Call kay Lola",
+   "ne": "माई-चान (१३): हजुरआमासँग भिडियो कल",
+   "id": "Mai-chan (13): Video Call dengan Nenek",
+   "pt": "Mai-chan (13): Chamada de Vídeo com a Vovó",
+   "my": "မိုင်ချန် (၁၃): အဖွားနဲ့ ဗီဒီယိုကော",
+   "th": "ไมจัง (13): วิดีโอคอลกับคุณยาย"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-13.webp",
+  "series": {
+   "id": "maichan",
+   "index": 13
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-13/chapter.mp3",
+   "durationSec": 161.112
+  }
+ },
+ {
+  "id": "maichan-14",
+  "titles": {
+   "vi": "Mai-chan (14): Mì udon cà ri ngôi sao",
+   "en": "Mai-chan (14): Star Curry Udon",
+   "zh-Hans": "小麦（14）：星星咖喱乌冬",
+   "zh-Hant": "小麥（14）：星星咖哩烏冬",
+   "ko": "마이짱 (14): 별 카레우동",
+   "tl": "Mai-chan (14): Star Curry Udon",
+   "ne": "माई-चान (१४): तारा करी उडोन",
+   "id": "Mai-chan (14): Udon Kari Bintang",
+   "pt": "Mai-chan (14): Udon de Curry com Estrelas",
+   "my": "မိုင်ချန် (၁၄): ကြယ်ပုံ ကာရီ ဥဒုံ",
+   "th": "ไมจัง (14): อุด้งแกงกะหรี่รูปดาว"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-14.webp",
+  "series": {
+   "id": "maichan",
+   "index": 14
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-14/chapter.mp3",
+   "durationSec": 152.952
   }
  },
  {
