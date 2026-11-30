@@ -849,6 +849,13 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Giữ nguyên mật mã gốc: 南無阿弥陀仏 → chữ nổi → thông điệp katakana chính tả cũ. Đọc mỗi chữ thứ 9 ra ゴジヤウダン, đúng như bản gốc. Chi tiết ở `content/stories/mystery-nisen-*.qc.md`.
 - Thêm motif bìa `coin` (đã có trong `scripts/produce/cover.html` từ lô 1).
 - ID kệ còn giữ chỗ: `mystery-rokuro-*`, `mystery-chawan-*`, `mystery-garnet-*`, `mystery-dzaka-*`, `mystery-shinri-*`.
+## Kệ ma & trinh thám — lô 5 (コナン・ドイル「青いガーネット」) — 30/11/2026
+
+- Nhánh `claude/shelf-mystery-garnet`. Lô 4 (PR #124) đã gộp.
+- Thêm `mystery-garnet-1` (miễn phí) và `mystery-garnet-2` (VIP): N3, 49/46 câu, audio 5:41 / 5:16. Nguồn "The Blue Carbuncle" (1892), PD. Giọng Holmes giữ giống bộ `akagami`/`madara`.
+- Motif bìa mới `gem` trong `scripts/produce/cover.html`.
+- ID kệ còn giữ chỗ: `mystery-dzaka-*`, `mystery-shinri-*`.
+
 ## Kệ ma & trinh thám — lô 4 (小泉八雲「ろくろ首」「茶碗の中」) — 30/11/2026
 
 - Nhánh `claude/shelf-mystery-yakumo2`. Lô 3 (PR #76, `mystery-nisen-1..3`) đã gộp.
