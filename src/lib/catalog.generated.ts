@@ -15657,7 +15657,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Perpisahan di Sungai Yi",
    "pt": "Despedida no Rio Yi",
    "my": "ယီမြစ်ကမ်းက ခွဲခွာခြင်း",
-   "th": "อำลาที่แม่น้ำอี้"
+   "th": "อำลาที่แม่น้ำอี้",
+   "si": "ඉ ගඟ ළඟ සමුගැනීම"
   },
   "level": "N2",
   "topic": "history",
@@ -15701,7 +15702,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Belati di Dalam Peta",
    "pt": "O Punhal Dentro do Mapa",
    "my": "မြေပုံထဲက ဓားမြှောင်",
-   "th": "กริชในแผนที่"
+   "th": "กริชในแผนที่",
+   "si": "සිතියම ඇතුළේ කිරිච්චිය"
   },
   "level": "N2",
   "topic": "history",
@@ -15745,7 +15747,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Bertempur Membelakangi Sungai",
    "pt": "A Batalha de Costas para o Rio",
    "my": "မြစ်ကို ကျောပေးတဲ့ တပ်",
-   "th": "ทัพหันหลังให้แม่น้ำ"
+   "th": "ทัพหันหลังให้แม่น้ำ",
+   "si": "ගඟට පිට දීලා කරපු සටන"
   },
   "level": "N2",
   "topic": "history",
@@ -15789,7 +15792,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Malam Lagu Chu dari Empat Penjuru",
    "pt": "A Noite das Canções de Chu por Todos os Lados",
    "my": "လေးဘက်လေးတန် ချူသီချင်းသံ ညဉ့်",
-   "th": "คืนเพลงฉู่ล้อมสี่ด้าน"
+   "th": "คืนเพลงฉู่ล้อมสี่ด้าน",
+   "si": "හාත්පසින්ම චූ ගීත ඇහුණු රාත්‍රිය"
   },
   "level": "N2",
   "topic": "history",
@@ -15833,7 +15837,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Enam Musim Sang Naga",
    "pt": "As Seis Estações do Dragão",
    "my": "နဂါး၏ ရာသီ ခြောက်ပါး",
-   "th": "หกฤดูของมังกร"
+   "th": "หกฤดูของมังกร",
+   "si": "මකරාගේ අවධි හය"
   },
   "level": "N2",
   "topic": "philosophy",
@@ -15877,7 +15882,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Enam Puluh Empat Heksagram di Penjara",
    "pt": "Sessenta e Quatro Hexagramas na Prisão",
    "my": "ထောင်ထဲက ဟက်ဆာဂရမ် ခြောက်ဆယ့်လေး",
-   "th": "หกสิบสี่ข่วยในคุก"
+   "th": "หกสิบสี่ข่วยในคุก",
+   "si": "සිර කුටියක ෂඩ්රේඛා හැටහතර"
   },
   "level": "N2",
   "topic": "philosophy",
@@ -15921,7 +15927,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Mimpi Mercusuar",
    "pt": "O Sonho do Farol",
    "my": "မီးပြတိုက်အိပ်မက်",
-   "th": "ความฝันถึงประภาคาร"
+   "th": "ความฝันถึงประภาคาร",
+   "si": "ප්‍රදීපාගාරයේ හීනය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -15965,7 +15972,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Musim Dingin Kintsugi",
    "pt": "O Inverno do Kintsugi",
    "my": "ကင်းဆူဂီ ဆောင်းရာသီ",
-   "th": "ฤดูหนาวแห่งคินสึงิ"
+   "th": "ฤดูหนาวแห่งคินสึงิ",
+   "si": "කින්ත්සුගි ශීත සෘතුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16009,7 +16017,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Harta di Bawah Pohon Kamelia",
    "pt": "O Tesouro sob a Camélia",
    "my": "ကမေလီယာပင်အောက်က ရတနာ",
-   "th": "สมบัติใต้ต้นคามิเลีย"
+   "th": "สมบัติใต้ต้นคามิเลีย",
+   "si": "කැමේලියා ගස යට නිධානය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16053,7 +16062,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Kedai Kopi Pukul Enam",
    "pt": "O Café das Seis",
    "my": "ခြောက်နာရီ ကော်ဖီဆိုင်",
-   "th": "ร้านกาแฟหกโมงเช้า"
+   "th": "ร้านกาแฟหกโมงเช้า",
+   "si": "උදේ හයේ කැෆේ එක"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16097,7 +16107,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "PR dari Sang Pemilik",
    "pt": "A Lição do Mestre",
    "my": "မာစတာရဲ့ အိမ်စာ",
-   "th": "การบ้านของมาสเตอร์"
+   "th": "การบ้านของมาสเตอร์",
+   "si": "මාස්ටර්ගේ ගෙදර වැඩ"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16141,7 +16152,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Pagi Milik Nam",
    "pt": "A manhã de Nam",
    "my": "နမ်ရဲ့ မနက်",
-   "th": "เช้าของนัม"
+   "th": "เช้าของนัม",
+   "si": "නම්ගේ උදෑසන"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16185,7 +16197,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Saudagar dalam Mimpi",
    "pt": "O Mercador do Sonho",
    "my": "အိပ်မက်ထဲက ကုန်သည်",
-   "th": "พ่อค้าในความฝัน"
+   "th": "พ่อค้าในความฝัน",
+   "si": "හීනයේ වෙළෙන්දා"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16229,7 +16242,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Toko yang Runtuh",
    "pt": "A Loja Arruinada",
    "my": "ပြိုလဲသွားတဲ့ ဆိုင်",
-   "th": "ร้านที่ล่มสลาย"
+   "th": "ร้านที่ล่มสลาย",
+   "si": "කඩාවැටුණු කඩේ"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16273,7 +16287,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Tungku Shigaraki",
    "pt": "O Forno de Shigaraki",
    "my": "ရှီဂါရာကီ မီးဖို",
-   "th": "เตาเผาชิงะรากิ"
+   "th": "เตาเผาชิงะรากิ",
+   "si": "ෂිගරකි පෝරණුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16317,7 +16332,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Lonceng Nenek Hoa",
    "pt": "O Sino da Dona Hoa",
    "my": "ဟွာ အဖွားရဲ့ ခေါင်းလောင်း",
-   "th": "ระฆังของคุณยายฮวา"
+   "th": "ระฆังของคุณยายฮวา",
+   "si": "හෝවා නෝනාගේ සීනුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16361,7 +16377,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Mencuci Piring untuk Mencuci Piring",
    "pt": "Lavar Pratos para Lavar Pratos",
    "my": "ပန်းကန်ဆေးဖို့ ပန်းကန်ဆေးခြင်း",
-   "th": "ล้างจานเพื่อล้างจาน"
+   "th": "ล้างจานเพื่อล้างจาน",
+   "si": "පිඟන් හෝදන්න පිඟන් හෝදනවා"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16405,7 +16422,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Awan Tidak Mati",
    "pt": "A Nuvem Não Morre",
    "my": "တိမ်တွေ မသေဘူး",
-   "th": "เมฆไม่ตาย"
+   "th": "เมฆไม่ตาย",
+   "si": "වලාකුළ මැරෙන්නේ නැහැ"
   },
   "level": "N3",
   "topic": "self-help",
