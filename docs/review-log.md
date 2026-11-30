@@ -1853,3 +1853,11 @@ Còn mở (cần nội dung, không phải lỗi code):
 - `scripts/prune-out.mjs` bỏ thêm out/read/<id>(.html|.txt|/) và out/drive/<id>... của 183 truyện ẩn (1.830 tệp), và mỗi lần build ghi lại `worker/hidden.generated.ts` từ `content/hidden-stories.json`.
 - Worker: `/read/<id>`, `/drive/<id>` của truyện ẩn chuyển 301 sang bản thay (giữ đuôi .txt/prefetch), truyện không có bản thay về /books. Test mới trong `tests/worker.test.ts`. Đã kiểm mọi bản thay đều là truyện đang hiện.
 - Ước tính: main 16.881 tệp; cộng N2 (~1.390) còn ~18.270. N1 (~1.500) vẫn sẽ chạm ngưỡng, nên vẫn cần R2 hoặc Workers Paid.
+
+## 2026-12-01 — Sổ ngữ pháp N2 (đợt 4)
+
+- Thêm 231 mẫu N2 (`content/grammar/src/n2.txt`), tổng sổ 655 mẫu (N5 80, N4 153, N3 191, N2 231). Phủ đủ nhóm nguyên nhân–kết quả (あまり/だけに/ばかりに/上は/ことだし), nhượng bộ (ものの/とはいえ/というのに/たところで/にしろ), điều kiện (ものなら/ようものなら/ないことには/ない限り), thời điểm và trình tự (次第/際に/に際して/にあたって/に先立って/た上で/末に/あげく/てからというもの/を境に), song song (つつ/つつある/がてら/か〜ないかのうちに), trợ từ ghép N2 (に反して/に加えて/に伴って/に応じて/に沿って/に基づいて/をめぐって/にかけては/にかかわらず/を問わず/もかまわず/にこたえて/にわたって/に至るまで/を抜きにして/はともかく/はさておき/を除いて/のもとで/に向けて/を前に/につけ/にしたら/からすると/からして/ところを見ると/ときたら/といったら/における/にて), khả năng–bắt buộc (かねる/かねない/がたい/づらい/得る/っこない/ようがない/ざるを得ない/てならない/ほかない/ねばならない/ようにも〜ない), khẳng định–phủ định (にほかならない/にすぎない/に相違ない/ものがある/ことか/というものだ/というものではない), văn viết và kính ngữ (である/ず、/ており/ぬ/お〜願う/お〜いただく/お〜申し上げる/てさしあげる), liên từ (したがって/ところが/そこで/すると/なお/ただし/もっとも/ちなみに/すなわち/要するに/むしろ/いわば/さもないと/なぜなら/まして/さて/あるいは/かつ/ついては/しかも/つまり) và phó từ N2 (いったい/いかにも/まさに/よほど/とうてい/必ずしも/さぞ/おそらく/どうやら/案の定/いまだに/ようやく/ついに/いよいよ/次第に/なんとか/うっかり/わざわざ/あえて/あいにく/一応/とりあえず/どうしても/めったに/さっぱり/一向に/もはや/たちまち/果たして/案外/せいぜい/少なくとも/一概に/あくまで/今さら/いざ/なおさら/かつて/いずれ/いったん/いかに/どうか/何とも).
+- Mỗi mẫu: cách nối, bí danh, giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (231 file mới, 0 thiếu).
+- Dịch đủ 12 ngôn ngữ, cả 12 đều 655/655 mẫu. zh-Hant chuyển từ zh-Hans, giữ nguyên chữ Nhật trong câu ví dụ và chọn từ Đài Loan, rồi tự rà.
+- `npm run verify` xanh.
+- Sau khi gộp PR #166 (bỏ trang read/drive của truyện ẩn), bản build có N2 vẫn nằm dưới ngưỡng an toàn 19.500 tệp.
