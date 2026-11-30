@@ -1846,3 +1846,10 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Deploy 81d8a6a (Sổ ngữ pháp N4 + N3) bị Cloudflare từ chối: 20.360 tệp, gói Workers miễn phí tối đa 20.000 tệp mỗi phiên bản (lỗi 10304). Web vẫn chạy bản cũ.
 - `scripts/prune-out.mjs` (postbuild, sau gen-locked): bỏ out/audio/<id>/ của 183 truyện đã ẩn trong `content/hidden-stories.json` (1.649 tệp, đều đã có bản v2 thay). Link cũ vẫn mở được chữ, chỉ không còn audio. Đếm tổng tệp trong out/, dừng build nếu quá 19.500 để lỗi lộ ra ngay lúc build.
 - Sau khi bỏ: 18.711 tệp. Chỉ còn dư khoảng 800 tệp tới ngưỡng an toàn, nên Sổ ngữ pháp N2/N1 (~2.000 tệp) sẽ vượt. Việc tiếp theo bắt buộc: chuyển public/audio (~6.000 tệp còn lại) sang R2, hoặc nâng gói Workers Paid (Việt quyết định vì tốn tiền).
+
+## 2026-11-30 — Claude: bỏ trang của truyện ẩn khỏi out/, worker chuyển link cũ
+
+- Sổ ngữ pháp N2 (PR #165) đẩy out/ lên 20.097 tệp, vượt ngưỡng 19.500. Không bỏ tệp RSC .txt vì thiếu chúng thì chuyển trang phải tải lại toàn trang, trình phát nhỏ (MiniPlayer) bị ngắt.
+- `scripts/prune-out.mjs` bỏ thêm out/read/<id>(.html|.txt|/) và out/drive/<id>... của 183 truyện ẩn (1.830 tệp), và mỗi lần build ghi lại `worker/hidden.generated.ts` từ `content/hidden-stories.json`.
+- Worker: `/read/<id>`, `/drive/<id>` của truyện ẩn chuyển 301 sang bản thay (giữ đuôi .txt/prefetch), truyện không có bản thay về /books. Test mới trong `tests/worker.test.ts`. Đã kiểm mọi bản thay đều là truyện đang hiện.
+- Ước tính: main 16.881 tệp; cộng N2 (~1.390) còn ~18.270. N1 (~1.500) vẫn sẽ chạm ngưỡng, nên vẫn cần R2 hoặc Workers Paid.

@@ -47,3 +47,16 @@ test("file prefetch có $ trong tên: luôn hỏi kho file bằng %24 và trả 
     assert.deepEqual(seen, ["/read/a/__next.read.%24d%24id.__PAGE__.txt"]);
   }
 });
+
+test("truyện ẩn: link cũ chuyển sang bản thay hoặc về /books", async () => {
+  const get = (p: string) => worker.fetch(new Request(`https://miraigo.vimai.jp${p}`), env as never);
+  let r = await get("/read/akazukin");
+  assert.equal(r.status, 301);
+  assert.equal(r.headers.get("location"), "https://miraigo.vimai.jp/read/world-akazukin");
+  r = await get("/drive/akazukin.txt?_rsc=1");
+  assert.equal(r.headers.get("location"), "https://miraigo.vimai.jp/drive/world-akazukin.txt?_rsc=1");
+  r = await get("/read/a-christmas-carol");
+  assert.equal(r.headers.get("location"), "https://miraigo.vimai.jp/books");
+  assert.equal((await get("/read/a-christmas-carol/__next._tree.txt")).status, 404);
+  assert.equal(await (await get("/read/world-akazukin")).text(), "asset");
+});
