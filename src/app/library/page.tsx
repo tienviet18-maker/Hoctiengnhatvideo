@@ -88,6 +88,11 @@ export default function LibraryPage() {
       window.clearInterval(iv);
     };
   }, []);
+  // Vừa thêm thẻ (bộ có sẵn, lưu từ): cập nhật "bây giờ" ngay để thẻ mới đến hạn hiện liền, không chờ 30 giây
+  useEffect(() => {
+    const t = window.setTimeout(() => setNow(Date.now()), 0);
+    return () => window.clearTimeout(t);
+  }, [deck.length]);
 
   const today = now
     ? activity[dayKey(new Date(now))] ?? { videos: 0, stories: 0, minutes: 0 }
