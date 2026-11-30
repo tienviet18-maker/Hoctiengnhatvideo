@@ -45,7 +45,7 @@ export default function GrammarDetail({ g, nav }: { g: GrammarEntry; nav: { prev
 
   // Lời giải thích có chen chữ Nhật: mọi kanji đều có furigana
   const rich = (text: string) =>
-    text.split(/([\u3040-\u30ff\u4e00-\u9fff々〜～ー（）]+)/).map((part, k) =>
+    (text.includes("⟦") ? text.split(/⟦(.+?)⟧/) : text.split(/([\u3040-\u30ff\u4e00-\u9fff々〜～ー（）]+)/)).map((part, k) =>
       g.jf?.[part] ? <span key={k} lang="ja" className="jp"><Furigana segments={g.jf[part]} /></span> : part,
     );
 

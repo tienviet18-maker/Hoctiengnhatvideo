@@ -88,6 +88,21 @@ for (const lang of LANGS.slice(2)) {
   coverage[lang] = entries.filter((e) => e.m[lang] && e.e[lang] && e.ex.every((x) => x.t[lang])).length;
 }
 
+// Tiếng Trung viết bằng chữ Hán: không tách được chữ Nhật bằng regex, nên đánh dấu ⟦…⟧ các cụm
+// chữ Nhật đã có trong bản vi/en của cùng mẫu (dài trước), để chỉ những cụm đó mang furigana.
+const JA_SPAN = /[\u3040-\u30ff\u4e00-\u9fff々〜～ー（）]+/g;
+for (const e of entries) {
+  const runs = [...new Set(["vi", "en"].flatMap((l) => [e.m[l], e.e[l], e.n[l]].flatMap((t) => (t ?? "").match(JA_SPAN) ?? [])))]
+    .filter((r) => /[\u3040-\u30ff]/.test(r) || /[\u4e00-\u9fff]/.test(r)).sort((a, b) => b.length - a.length);
+  for (const lang of ["zh-Hans", "zh-Hant"]) for (const f of ["e", "n"]) {
+    let t = e[f][lang];
+    if (!t) continue;
+    const marks = [];
+    for (const r of runs) t = t.split(r).join(`\u0000${marks.push(r) - 1}\u0000`);
+    e[f][lang] = t.replace(/\u0000(\d+)\u0000/g, (_, k) => `⟦${marks[k]}⟧`);
+  }
+}
+
 /* ---------- 3. furigana ---------- */
 const tok = await loadTokenizer();
 // Kuromoji hay đọc sai vài chữ trong câu ví dụ: ép cách đọc
@@ -106,8 +121,8 @@ for (const e of entries) {
 const JA_RUN = /[\u3040-\u30ff\u4e00-\u9fff々〜～ー（）]+/g;
 for (const e of entries) {
   e.jf = {};
-  for (const t of [...Object.values(e.m), ...Object.values(e.e), ...Object.values(e.n)])
-    for (const run of t.match(JA_RUN) ?? []) if (KANJI.test(run) && !e.jf[run]) {
+  for (const [lang, t] of [...Object.entries(e.e), ...Object.entries(e.n)]) if (!lang.startsWith("zh") || t.includes("⟦"))
+    for (const run of (t.includes("⟦") ? [...t.matchAll(/⟦(.+?)⟧/g)].map((x) => x[1]) : t.match(JA_RUN)) ?? []) if (KANJI.test(run) && !e.jf[run]) {
       e.jf[run] = furi(run);
       if (bareKanji(e.jf[run])) errors.push(`${e.at}: ${e.id} lời giải thích còn kanji trần: ${run}`);
     }
