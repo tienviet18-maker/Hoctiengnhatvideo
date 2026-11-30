@@ -46,7 +46,7 @@ const rowStyle: React.CSSProperties = {
 };
 
 // Chỉ hiện chip của thể loại đang có video: chip rỗng (vd Anime khi chưa có gói) làm app trông dở dang.
-const CATEGORY_CHIPS = (["all", "conversation", "podcast", "anime", "song"] as const).filter(
+const CATEGORY_CHIPS = (["all", "anime", "cooking", "travel", "news", "conversation", "podcast", "song"] as const).filter(
   (c) => c === "all" || VIDEO_INDEX.some((v) => v.category === c),
 );
 

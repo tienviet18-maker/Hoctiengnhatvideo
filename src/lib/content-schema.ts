@@ -56,7 +56,7 @@ export interface TimedLine extends Sentence {
   end: number;
 }
 
-export type VideoCategory = "conversation" | "song" | "podcast" | "anime";
+export type VideoCategory = "conversation" | "song" | "podcast" | "anime" | "cooking" | "travel" | "news";
 
 export interface TeaserPackage {
   start: number;
