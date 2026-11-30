@@ -12,7 +12,8 @@ binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
 # Các đường này luôn đi qua Worker trước (không trả file tĩnh thẳng).
-run_worker_first = ["/api/*", "/_locked/*", "/__/*"]
+# /read/*, /watch/*, /paths/*, /drive/*: để Worker trả file prefetch có "$" trong tên (worker/index.ts segmentFile).
+run_worker_first = ["/api/*", "/_locked/*", "/__/*", "/read/*", "/watch/*", "/paths/*", "/drive/*"]
 
 [vars]
 FIREBASE_PROJECT_ID = "miraigo-vimai"

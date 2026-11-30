@@ -3,6 +3,8 @@
  * vào public/vimai/ (không phụ thuộc domain khác); mỗi thẻ mở trang web của app đó.
  * Danh sách đầy đủ: vimai.jp/products (VIMAI_ALL_URL).
  */
+import type { LanguageCode } from "./content-schema";
+
 export type VimaiAppKey =
   | "vicare" | "menkyo" | "vibjt" | "vijpt" | "maimai"
   | "kids" | "kaigo" | "taxi" | "transport" | "seibi";
@@ -39,4 +41,19 @@ export const APP_STORE_ID: string | null = null;
  */
 export function writeReviewUrl(): string | null {
   return APP_STORE_ID ? `https://apps.apple.com/app/id${APP_STORE_ID}?action=write-review` : null;
+}
+
+/** Mã ngôn ngữ của MiraiGo -> tiền tố đường dẫn của vimai.jp (tiếng Việt không có tiền tố). */
+const VIMAI_LOCALE: Record<LanguageCode, string> = {
+  vi: "", en: "en", "zh-Hans": "zh-hans", "zh-Hant": "zh-hant", ko: "ko", tl: "fil",
+  ne: "ne", id: "id", pt: "pt-br", my: "my", th: "th", si: "si",
+};
+
+/**
+ * Trang của vimai.jp theo ngôn ngữ đang chọn. Chính sách bảo mật, điều khoản, hoàn tiền, thông tin người bán
+ * và trang hỗ trợ dùng chung cho cả hệ sinh thái (đã nêu tên MiraiGo), giống ViBJT.
+ */
+export function vimaiUrl(path: "privacy" | "terms" | "refund" | "seller" | "support" | "products", lang: LanguageCode): string {
+  const loc = VIMAI_LOCALE[lang] ?? "";
+  return `https://vimai.jp/${loc ? `${loc}/` : ""}${path}`;
 }

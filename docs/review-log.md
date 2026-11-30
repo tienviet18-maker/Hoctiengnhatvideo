@@ -1764,3 +1764,29 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - Việt thử trên iPhone: Google báo `Lỗi 400: redirect_uri_mismatch`. Nguyên nhân: app dùng tên miền của chính nó làm `authDomain` (Worker chuyển tiếp `/__/auth`), nhưng OAuth client chỉ có `miraigo-vimai.firebaseapp.com`. Đã thêm `https://miraigo.vimai.jp/__/auth/handler` + bản workers.dev và JavaScript origin tương ứng trong Google Cloud. Kiểm: handler giờ tới màn chọn tài khoản Google.
 - Thêm "Tiếp tục với Apple" (nút đen theo hướng dẫn của Apple) dưới nút Google, `signInApple()` trong `src/lib/account.ts` (popup, tự chuyển redirect khi popup bị chặn), chuỗi `account.apple` đủ 12 ngôn ngữ.
 - Apple Developer: App ID `jp.vimai.miraigo` (Sign In with Apple), Services ID `jp.vimai.miraigo.web` với 3 tên miền + return URL. Firebase: bật Apple với Services ID đó. Ghi chú cho bản iPhone ở `docs/deploy.md`.
+
+## 2026-11-30 — Claude: rà soát trước khi ra mắt (bản web), đợt 1
+
+Việt thấy màn đăng nhập thiếu Apple (luồng riêng đang làm) và yêu cầu rà cả app tìm lỗi tương tự. Đã đi từng màn ở cỡ điện thoại trên miraigo.vimai.jp (người mới, chưa đăng nhập, vi/si/tl), so với ViBJT và vimai.jp.
+
+Đã có sẵn, không cần sửa: xoá tài khoản (tab Tôi), quên mật khẩu, cảnh báo trình duyệt trong app FB/Zalo, VIP gắn tài khoản (đăng nhập lại là "khôi phục"), nút mua VIP vẫn khoá (PRELAUNCH), sitemap + lập chỉ mục (Việt bật 30/11), không thấy chữ Hán trần ngoài tên ngôn ngữ 简体中文/繁體中文.
+
+Đã sửa:
+- **Thiếu chính sách / điều khoản / hỗ trợ** (Apple bắt buộc, và bán VIP web cần trang người bán): tab Tôi thêm thẻ "Trợ giúp & liên hệ", "Chính sách bảo mật", "Điều khoản sử dụng"; paywall web thêm dòng Điều khoản · Bảo mật · Hoàn tiền · Thông tin người bán; paywall iOS thêm Điều khoản · Bảo mật; màn đăng nhập thêm "Khi tiếp tục, bạn đồng ý với Điều khoản và Chính sách bảo mật của ViMai". Tất cả trỏ tới trang chung của vimai.jp (đã nêu MiraiGo) theo đúng ngôn ngữ đang chọn (`vimaiUrl` ở `src/lib/vimai.ts`, `src/components/LegalLinks.tsx`). Đã kiểm 200 cho các trang ở nhiều ngôn ngữ.
+- Thẻ hệ sinh thái ViMai: đã nối ở PR #149; nút "Xem tất cả" nay mở vimai.jp/products theo ngôn ngữ đang chọn.
+- **Trang 404 mặc định tiếng Anh của Next** ("This page could not be found."): thay bằng trang 404 theo ngôn ngữ, có nút về trang chủ (`src/app/not-found.tsx`).
+- **Ngày ưu đãi sai một ngày và sai kiểu viết**: paywall ghi "đến hết 2027/4/1" (mốc là 00:00 ngày 1/4 JST, viết kiểu Nhật). Nay "đến hết 31/3/2027" theo cách viết ngày của từng ngôn ngữ (`lastDayText`).
+- **Chữ còn thiếu**: "Làm lại từ đầu" chỉ có vi/en (10 ngôn ngữ còn lại hiện tiếng Anh) nay đủ 12; tiếng Sinhala thiếu 5 tên kệ anime nên các kệ Shin-chan, Anpanman, Shimajiro, Taka no Tsume, Toei bị mất ở trang Video; tiếng Filipino dịch nốt 7 chữ còn để tiếng Anh. Kho từ đã lưu trống nay có câu hướng dẫn.
+- **Prefetch truyện/video/lộ trình lặp chuyển hướng** (ERR_TOO_MANY_REDIRECTS, mỗi link trên màn hình tốn ~20 request vô ích): file `__next.read.$d$id.__PAGE__.txt` có "$" trong tên, kho file tĩnh của Cloudflare lặp 307 với Chrome. Worker nay trả thẳng file này (`segmentFile` ở `worker/index.ts`, `run_worker_first` thêm /read, /watch, /paths, /drive), có test.
+
+Còn mở (cần nội dung, không phải lỗi code):
+- Tên truyện/video ở 9 ngôn ngữ (ngoài vi/en/id) vẫn hiện tiếng Anh: nội dung mới dịch vi/en/id ([[miraigo-languages]]).
+- Bìa "Bắt đầu từ đây" (Sọ Dừa) trống; nhiều truyện chưa có bìa.
+- Video Anpanman `Jbk8JEAr8AE` (anpanman-dokin-chan-and-mr): ảnh bìa YouTube 404, cần luồng video kiểm lại.
+- Khôi phục giao dịch mua (Restore Purchases) cho bản iOS: làm khi nối In-App Purchase.
+
+### Trang chủ: bìa "Đang hot", thẻ "Tiếp tục", lịch sử đọc/xem (Việt báo 30/11 22:41 JST)
+
+- Banner "Đang hot" của truyện không dùng ảnh bìa (luôn `img: null`) mà in 8 chữ đầu tên tiếng Việt theo chiều dọc, nên ra "Người gá", "Đi trên" trên nền trống. Nay dùng bìa thật: nền là bìa phóng to làm mờ, bên phải là bìa rõ như cuốn sách; tên truyện chừa chỗ, không bị đè. Mọi truyện đang hiện (600/600) đều có bìa.
+- Thẻ "Tiếp tục / Bắt đầu từ đây" là ô màu trống: nay hiện bìa truyện (hoặc ảnh video).
+- Thêm mục "Đang đọc và xem dở" ngay dưới thẻ Tiếp tục: tối đa 8 bài gần nhất (truyện + video), có ảnh, cấp độ, % và thanh tiến độ, bài đã xong ghi "Đã xong". Lấy từ tiến độ đã lưu (đồng bộ theo tài khoản khi đăng nhập). Thẻ Tiếp tục ưu tiên bài còn dở thay vì bài vừa xong. Chuỗi mới đủ 12 ngôn ngữ.
