@@ -1692,3 +1692,24 @@ Nhánh `claude/maichan-v2-batch13`. Khối đăng ký "làm lại Mai-chan + vă
 - Giọng phụ: 店の人 (Neural2-B, pitch −4, như tập 37) ở tập 51; お兄さん (Neural2-C, pitch +5) ở tập 52.
 - Glossary maichan thêm 11 từ (空港, 安い, 生徒, 給食, 鼻, ぐっすり, 週, ピアノ, 習う, 発表, 姉). Phrases sửa romaji/furigana: ベトナム語, 日本語, 一まい, 四人 (よにん), 冬休みの間 (あいだ), 三日目 (みっかめ), 開いていました (あいて), げんかん, くつばこ, お姉ちゃーん (kuromoji đọc あね), 一回 (いっかい).
 - Bìa: motif `mai51`–`mai54`.
+
+## Mai-chan v2 — đợt 14: tập 55–58 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch14`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-55 | Gửi mình của mười năm sau (十年後のわたしへ) | 40 | 788 | 2,8 phút | mai-chan-ep58-time-capsule |
+| maichan-56 | Không đi bộ lần nào (一回も、歩かない) | 40 | 712 | 2,7 phút | mai-chan-ep59-endurance-run |
+| maichan-57 | Tấm áo cặp màu vàng (黄色いカバー) | 40 | 768 | 2,7 phút | mai-chan-ep60-randoseru |
+| maichan-58 | Con cá trên trời (空の魚) | 40 | 749 | 2,8 phút | mai-chan-ep61-kite-flying |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 55: lớp Mai làm hộp thời gian. Mai không biết viết gì; bố lấy ra hộp thời gian của bố từ 20 năm trước, thư viết 「日本に、行っていますか。」 Bin viết 「まだ、ラーメン、好き？」 và làm hộp thời gian riêng bằng hộp kẹo, định mở… ngày mai.
+  - 56: hội chạy marathon tháng 12. Bin chạy chậm, cùng Mai tập mỗi sáng từ 1 vòng lên 5 vòng. Vòng 3 muốn đi bộ, nghe Mai hét 「朝の道と、同じだよ！」 nên chạy tiếp; không biết về thứ mấy nhưng 「一回も、歩かなかったよ！」
+  - 57: áo bọc vàng của cặp randoseru lớp 1 (chi tiết đời sống Nhật). Bin tháo ra, buồn vì cặp không có vết xước "kỷ niệm" như cặp của Mai; mẹ chỉ ra kỷ niệm nằm trong cặp. Tháng 4, Bin nắm tay cậu bé lớp 1 nhà bên (そら) vào trường.
+  - 58: thả diều cá do bố làm (bố hay làm diều hồi nhỏ ở Việt Nam). Diều không bay vì Bin cứ chạy; bố dạy "đợi gió". Diều mắc cây, chú quét dọn công viên gỡ giúp. Bin nhờ "cá trên trời" gửi lời hỏi thăm bà ở Việt Nam.
+- Giọng phụ: そら (Neural2-C, rate 1.05, pitch +10) ở tập 57.
+- Glossary maichan thêm 6 từ (タイムカプセル, タイム, マラソン, 大会, カバー, 思い出). Phrases sửa romaji/furigana: タイムカプセル (giữ nguyên một từ), 十年後/二十年後, あき箱, 大きな木の下 (kuromoji đọc 木 là こ), 土に (つち), 十日目 (とおか), 一日目, 三回目/四回目/五回目, まん中, 帰り道, よーい, そうじ, たこあげ, 黄色い, 去年.
+- Bìa: motif `mai55`–`mai58`.

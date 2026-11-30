@@ -8458,7 +8458,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep58-time-capsule.webp"
+  "cover": "/covers/mai-chan-ep58-time-capsule.webp",
+  "hidden": true,
+  "replacedBy": "maichan-55"
  },
  {
   "id": "the-100-yen-shop",
@@ -8497,7 +8499,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep59-endurance-run.webp"
+  "cover": "/covers/mai-chan-ep59-endurance-run.webp",
+  "hidden": true,
+  "replacedBy": "maichan-56"
  },
  {
   "id": "mai-chan-ep60-randoseru",
@@ -8510,7 +8514,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep60-randoseru.webp"
+  "cover": "/covers/mai-chan-ep60-randoseru.webp",
+  "hidden": true,
+  "replacedBy": "maichan-57"
  },
  {
   "id": "the-tax-return",
@@ -8549,7 +8555,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep61-kite-flying.webp"
+  "cover": "/covers/mai-chan-ep61-kite-flying.webp",
+  "hidden": true,
+  "replacedBy": "maichan-58"
  },
  {
   "id": "mai-chan-ep62-yuki-birthday",
@@ -14351,6 +14359,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-54/chapter.mp3",
    "durationSec": 163.224
+  }
+ },
+ {
+  "id": "maichan-55",
+  "titles": {
+   "vi": "Mai-chan (55): Gửi mình của mười năm sau",
+   "en": "Mai-chan (55): To Me, Ten Years from Now",
+   "zh-Hans": "小麦（55）：给十年后的我",
+   "zh-Hant": "小麥（55）：給十年後的我",
+   "ko": "마이짱 (55): 10년 뒤의 나에게",
+   "tl": "Mai-chan (55): Para sa Akin, Pagkalipas ng Sampung Taon",
+   "ne": "माई-चान (५५): दस वर्षपछिको मलाई",
+   "id": "Mai-chan (55): Untukku Sepuluh Tahun Lagi",
+   "pt": "Mai-chan (55): Para Mim Daqui a Dez Anos",
+   "my": "မိုင်ချန် (၅၅): ဆယ်နှစ်နောက်က ငါ့ဆီ",
+   "th": "ไมจัง (55): ถึงฉันในอีกสิบปี"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-55.webp",
+  "series": {
+   "id": "maichan",
+   "index": 55
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-55/chapter.mp3",
+   "durationSec": 168.912
+  }
+ },
+ {
+  "id": "maichan-56",
+  "titles": {
+   "vi": "Mai-chan (56): Không đi bộ lần nào",
+   "en": "Mai-chan (56): Not Walking Even Once",
+   "zh-Hans": "小麦（56）：一次也不走",
+   "zh-Hant": "小麥（56）：一次也不走",
+   "ko": "마이짱 (56): 한 번도 걷지 않아",
+   "tl": "Mai-chan (56): Ni Minsan Hindi Naglakad",
+   "ne": "माई-चान (५६): एक पटक पनि नहिँडी",
+   "id": "Mai-chan (56): Tidak Jalan Sekali Pun",
+   "pt": "Mai-chan (56): Sem Andar Nem uma Vez",
+   "my": "မိုင်ချန် (၅၆): တစ်ခါမှ လမ်းမလျှောက်ဘူး",
+   "th": "ไมจัง (56): ไม่เดินเลยสักครั้ง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-56.webp",
+  "series": {
+   "id": "maichan",
+   "index": 56
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-56/chapter.mp3",
+   "durationSec": 160.8
+  }
+ },
+ {
+  "id": "maichan-57",
+  "titles": {
+   "vi": "Mai-chan (57): Tấm áo cặp màu vàng",
+   "en": "Mai-chan (57): The Yellow Cover",
+   "zh-Hans": "小麦（57）：黄色的书包套",
+   "zh-Hant": "小麥（57）：黃色的書包套",
+   "ko": "마이짱 (57): 노란 커버",
+   "tl": "Mai-chan (57): Ang Dilaw na Takip",
+   "ne": "माई-चान (५७): पहेँलो खोल",
+   "id": "Mai-chan (57): Sarung Kuning",
+   "pt": "Mai-chan (57): A Capa Amarela",
+   "my": "မိုင်ချန် (၅၇): အဝါရောင် အဖုံး",
+   "th": "ไมจัง (57): ปลอกสีเหลือง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-57.webp",
+  "series": {
+   "id": "maichan",
+   "index": 57
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-57/chapter.mp3",
+   "durationSec": 162.672
+  }
+ },
+ {
+  "id": "maichan-58",
+  "titles": {
+   "vi": "Mai-chan (58): Con cá trên trời",
+   "en": "Mai-chan (58): The Sky Fish",
+   "zh-Hans": "小麦（58）：天上的鱼",
+   "zh-Hant": "小麥（58）：天上的魚",
+   "ko": "마이짱 (58): 하늘의 물고기",
+   "tl": "Mai-chan (58): Ang Isda ng Langit",
+   "ne": "माई-चान (५८): आकाशको माछा",
+   "id": "Mai-chan (58): Ikan Langit",
+   "pt": "Mai-chan (58): O Peixe do Céu",
+   "my": "မိုင်ချန် (၅၈): ကောင်းကင်ငါး",
+   "th": "ไมจัง (58): ปลาบนฟ้า"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-58.webp",
+  "series": {
+   "id": "maichan",
+   "index": 58
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-58/chapter.mp3",
+   "durationSec": 166.32
   }
  },
  {
