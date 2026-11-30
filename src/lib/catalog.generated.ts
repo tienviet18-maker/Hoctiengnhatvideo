@@ -16378,6 +16378,138 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "src": "/audio/life-hana-3/chapter.mp3",
    "durationSec": 272.86
   }
+ },
+ {
+  "id": "life-jikan-1",
+  "titles": {
+   "vi": "Sổ chi tiêu thời gian",
+   "en": "The Time Budget",
+   "zh-Hans": "时间的账本",
+   "zh-Hant": "時間的帳本",
+   "ko": "시간 가계부",
+   "tl": "Ang Talaan ng Oras",
+   "ne": "समयको हिसाबकिताब",
+   "id": "Buku Kas Waktu",
+   "pt": "O Orçamento do Tempo",
+   "my": "အချိန်စာရင်း",
+   "th": "บัญชีรายจ่ายของเวลา"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 1
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-1/chapter.mp3",
+   "durationSec": 260.42
+  }
+ },
+ {
+  "id": "life-jikan-2",
+  "titles": {
+   "vi": "Can đảm để từ chối",
+   "en": "The Courage to Say No",
+   "zh-Hans": "拒绝的勇气",
+   "zh-Hant": "拒絕的勇氣",
+   "ko": "거절할 용기",
+   "tl": "Ang Tapang na Tumanggi",
+   "ne": "अस्वीकार गर्ने साहस",
+   "id": "Berani Menolak",
+   "pt": "A Coragem de Dizer Não",
+   "my": "ငြင်းရဲတဲ့ သတ္တိ",
+   "th": "กล้าที่จะปฏิเสธ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 2
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-2/chapter.mp3",
+   "durationSec": 275.47
+  }
+ },
+ {
+  "id": "life-jikan-3",
+  "titles": {
+   "vi": "Một tiếng để thảnh thơi",
+   "en": "The Empty Hour",
+   "zh-Hans": "留白的一小时",
+   "zh-Hant": "留白的一小時",
+   "ko": "여백의 한 시간",
+   "tl": "Ang Bakanteng Isang Oras",
+   "ne": "खाली एक घण्टा",
+   "id": "Satu Jam yang Lapang",
+   "pt": "A Hora em Branco",
+   "my": "လွတ်လပ်တဲ့ တစ်နာရီ",
+   "th": "หนึ่งชั่วโมงที่ว่างไว้"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 3
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-3/chapter.mp3",
+   "durationSec": 280.73
+  }
  }
 ];
 

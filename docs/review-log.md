@@ -1288,3 +1288,19 @@ Nhánh `claude/famous-books-7`. Trọn bộ 3 tập N3, kệ `book-mind` (bìa g
 - Đọc: 時間=じかん (vì có 間=あいだ); 忙しい/忙しく viết riêng để không bị override 忙=ぼう tách; 手伝い=てつだい; 時=とき.
 - Bài học: 〜のに / 〜ばいい / 〜ても〜ても; 〜ために / 〜なくてもいい / 〜ようになる; 〜ているうちに / 〜たびに / 〜ような気がする. Mỗi tập 4 câu hỏi, đáp án không trùng một số.
 - Muse: id `life-hana-*` thuộc khối books.
+
+## Mục "Sách nổi tiếng" — đợt 8: 一日一時間 (cảm hứng từ «Mỗi ngày tiết kiệm một giờ») — 30/11/2026
+
+Nhánh `claude/famous-books-8`. Trọn bộ 3 tập N3, là bộ đầu tiên của kệ `book-health` ("Sống khỏe & thời gian", bìa ghi 時間の本), chủ đề self-help, `register.mjs --block=books`.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-jikan-1 | 時間の家計簿 | Shota, 24 tuổi, dân văn phòng Fukuoka, ngày nào cũng tăng ca. Chị Thùy (đồng nghiệp người Việt) bày cách ghi thời gian mỗi 15 phút như sổ chi tiêu. Tìm ra chỗ rò: email, tìm đồ, điện thoại. Đọc email 3 lần/ngày, dọn bàn 5 phút, cất điện thoại vào túi, tìm lại được một giờ. | 46 | 4:20 | miễn phí |
+| life-jikan-2 | ことわる勇気 | Từ chối lịch sự (cảm ơn, lý do ngắn, đề nghị việc khác); viết 3 việc tối hôm trước; làm việc khó nhất đầu buổi sáng; họp 3 chủ đề có giờ kết thúc. Dùng giờ tìm được để gọi điện cho mẹ. | 46 | 4:35 | VIP |
+| life-jikan-3 | 余白の一時間 | Shota lại nhồi kín lịch. Chị Thùy: tiết kiệm thời gian là để tạo khoảng trống cho tâm hồn. Chủ nhật đánh ghi-ta ở công viên Ōhori; để trống buổi chiều gặp mẹ từ Kumamoto. Một ngày một giờ, một năm 365 giờ. | 46 | 4:41 | VIP |
+
+- Bản quyền: sách còn bản quyền. Đây là truyện gốc, chỉ mượn các ý quen thuộc về quản lý thời gian, không dùng câu chữ của sách.
+- Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ vì không có tựa dịch chính thức chắc chắn.
+- Giọng: Aoede kể; Shota Neural2-C 1.05/+1; chị Thùy Neural2-B 1.0/−1; Yamaguchi Neural2-C 1.08/+4 (QC chỉ nhận Aoede, Neural2-B, Neural2-C); trưởng phòng Neural2-C 0.95/−4; mẹ Neural2-B 0.92/−5.
+- Bài học: 〜ごとに / AじゃなくてB / 〜にとって; 〜たびに / 〜ておく / 〜ませんか; 〜ようになる / 〜ため(に) / 〜かもしれない.
+- Muse: id `life-jikan-*` thuộc khối books.
