@@ -1713,3 +1713,27 @@ Nhánh `claude/maichan-v2-batch14`. Khối đăng ký "làm lại Mai-chan + vă
 - Giọng phụ: そら (Neural2-C, rate 1.05, pitch +10) ở tập 57.
 - Glossary maichan thêm 6 từ (タイムカプセル, タイム, マラソン, 大会, カバー, 思い出). Phrases sửa romaji/furigana: タイムカプセル (giữ nguyên một từ), 十年後/二十年後, あき箱, 大きな木の下 (kuromoji đọc 木 là こ), 土に (つち), 十日目 (とおか), 一日目, 三回目/四回目/五回目, まん中, 帰り道, よーい, そうじ, たこあげ, 黄色い, 去年.
 - Bìa: motif `mai55`–`mai58`.
+
+## Mai-chan v2 — đợt 15: tập 59–63 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc. **Đợt cuối:** sau đợt này, mọi tập Mai-chan cũ 8 câu (ep01–ep66) đã được thay bằng bản v2 dài (maichan-01…63) và ẩn đi.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-59 | Bữa tiệc bí mật (パンダ？) | 40 | 792 | 2,7 phút | mai-chan-ep62-yuki-birthday |
+| maichan-60 | Bánh mì con rùa (かめパン) | 40 | 741 | 2,8 phút | mai-chan-ep63-baking-bread |
+| maichan-61 | Lạc ở siêu thị (止まって、言う) | 40 | 778 | 2,8 phút | mai-chan-ep64-lost-in-supermarket |
+| maichan-62 | Bữa tối cho mẹ (おかえりなさい) | 40 | 791 | 2,8 phút | mai-chan-ep65-cooking-dinner |
+| maichan-63 | Tham quan nhà máy bánh mì (パンの先生) | 40 | 792 | 2,8 phút | mai-chan-ep66-factory-tour |
+
+- 5 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 59: tiệc sinh nhật bí mật cho Yuki. Bin lỡ miệng 「パー……」 rồi chữa thành 「パンダ！」. Bảy cây nến, Yuki khóc vì vui; 「ひみつって、むずかしいね。」「パンダで。」 (bản vi chơi chữ "Tiệ… → Tê giác").
+  - 60: Chủ nhật mưa làm bánh mì. Bánh "rùa" của Bin nở thành hình con gấu, hơi cháy nhưng xốp nhất. Bố: 「速く走れそうだね」, Bin: 「かめは、走らないよ！」
+  - 61: Bin lạc ở siêu thị vì mải nhìn kẹo rô-bốt, nhớ lời mẹ 「止まって、お店の人に、言う」, tự xưng tên tuổi với chị nhân viên, được gọi loa. Bài học an toàn cho trẻ, kết: 「次は、おかしより、お母さんを、見る！」
+  - 62: bố mẹ về muộn, bà hàng xóm trông; Mai nấu canh miso, Bin rửa cà rốt, cắt nát đậu phụ, nắm cơm khổng lồ. Mẹ đọc tờ 「おかえりなさい」 và đỏ mắt.
+  - 63: lớp Bin tham quan nhà máy bánh mì (5 vạn cái/ngày). Bin hỏi có làm bánh hình rùa được không; chú nhân viên gọi Bin là 「パンの先生」. Bin để dành nửa cái cho chị. Giấc mơ: 「パン工場の人」… 「でも、ラーメンやさんも、いい。」
+- Giọng phụ: 店の人 (Neural2-B, 0.95, −4) ở tập 61; 工場の人 (Neural2-C, 0.95, 0) ở tập 63; おばあさん ở tập 62.
+- Glossary maichan thêm 9 từ (パーティー, エプロン, マイク, レジ, 約束, 野菜, バス, 乗る, 機械). Phrases sửa romaji/furigana: なみだ, ひみつって, こな, うわあ, 歩くんだ (kuromoji đọc 歩 là あゆみ), ふくろ, ただいま, 作ってもいい, 十分 (じゅっぷん), 三十分, 六つ, 四本, 七本, 五万こ, 台所, 味, その間.
+- Tập 63 bỏ 『』 lồng trong 「」 ở hai câu Bin đọc vở (romaji bị lặp dấu ngoặc).
+- Bìa: motif `mai59`–`mai63`.
