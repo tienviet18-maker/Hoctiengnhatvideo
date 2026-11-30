@@ -2404,3 +2404,341 @@ vi.n: Văn kể, tả sự việc đã xảy ra. Gần すぐに.
 en.n: Narrative, describing what happened. Close to すぐに.
 ex: その噂は、たちまち町中に広がった。 | Lời đồn đó lan khắp thị trấn trong chớp mắt. | The rumour spread through the whole town in no time.
 ex: 薬を飲むと、痛みはたちまち消えた。 | Uống thuốc là cơn đau biến mất ngay. | When I took the medicine, the pain vanished at once.
+
+## ne-baranai | N2 | 〜ねばならない / 〜ねばならぬ
+conn: Vない(bỏ ない) + ねばならない (する → せねば)
+alias: 〜ねば / 〜なければならない(văn nói)
+match: ねばならな?[いぬ]|ねば(なりません|ならず)
+vi: phải (văn viết)
+en: must; have to (formal)
+vi.e: Dạng văn viết, trang trọng của なければならない: 約束は守らねばならない (lời hứa thì phải giữ). する → せねばならない.
+en.e: The formal written form of なければならない: 約束は守らねばならない (promises must be kept). する → せねばならない.
+vi.n: ねばならぬ cổ hơn, hay gặp trong diễn văn, tiểu thuyết.
+en.n: ねばならぬ is older-sounding, common in speeches and novels.
+ex: 私たちは、この問題に真剣に向き合わねばならない。 | Chúng ta phải đối mặt nghiêm túc với vấn đề này. | We must face this problem seriously.
+ex: 明日までに結論を出さねばならない。 | Phải đưa ra kết luận trước ngày mai. | We have to reach a conclusion by tomorrow.
+
+## you-nimo-nai | N2 | 〜(よ)うにも〜ない
+conn: V意向形 + にも + V可能形ない
+alias: 〜ようにも〜られない
+match: (?<![きなさい])[おこそとのほもろよ]うにも
+vi: muốn … cũng không thể
+en: even if one wants to, one can't
+vi.e: Muốn làm nhưng vì hoàn cảnh nên không làm được: 雨がひどくて、出かけようにも出かけられない (mưa to quá, muốn ra ngoài cũng không được).
+en.e: Wanting to but blocked by circumstances: 雨がひどくて、出かけようにも出かけられない (the rain's so bad I couldn't go out even if I wanted to).
+vi.n: Thường lặp cùng một động từ: 行こうにも行けない.
+en.n: Usually the same verb twice: 行こうにも行けない.
+ex: 電話番号を知らないので、連絡しようにもできない。 | Không biết số điện thoại nên muốn liên lạc cũng không được. | I don't know the number, so I can't contact them even if I want to.
+ex: 足が痛くて、歩こうにも歩けなかった。 | Chân đau quá, muốn đi cũng không đi nổi. | My leg hurt so much I couldn't walk even if I tried.
+
+## to-naru-to | N2 | 〜となると / 〜となれば / 〜となったら
+conn: N / V普通形 + となると
+alias: 〜となれば / 〜となったら / 〜ともなると(N1)
+match: となる?[とれ]ば?|となったら|となると
+vi: hễ đã (đến mức) … thì
+en: when it comes to; if it's (the case that)
+vi.e: Một khi tình huống đó xảy ra hay được đặt ra, thì kéo theo hệ quả: 留学するとなると、お金がかかる (một khi đã đi du học thì tốn tiền). 社長となると責任も重い.
+en.e: Once that situation arises or is considered, a consequence follows: 留学するとなると、お金がかかる (if it comes to studying abroad, it costs money). 社長となると責任も重い.
+vi.n: Vế sau thường là nhận xét, phán đoán.
+en.n: The second half is usually a judgement or observation.
+ex: いざ結婚するとなると、決めることがたくさんある。 | Một khi đã cưới thật thì có rất nhiều thứ phải quyết. | Once you're actually getting married, there's so much to decide.
+ex: 一人で全部やるとなれば、一週間はかかるだろう。 | Nếu một mình làm hết thì chắc mất cả tuần. | If I have to do it all alone, it'll take at least a week.
+
+## dano | N2 | 〜だの〜だの
+conn: N / A / V普通形 + だの + … + だの
+alias: 〜だの〜だのと
+match: (?<![たむ])だの.{1,15}だの|だのと
+vi: nào là … nào là (than phiền)
+en: … and … and so on (complaining)
+vi.e: Liệt kê ví dụ, thường với giọng khó chịu: 高いだの遠いだのと文句ばかり言う (nào là đắt, nào là xa, toàn phàn nàn).
+en.e: Lists examples, usually with annoyance: 高いだの遠いだのと文句ばかり言う (it's too expensive, it's too far: nothing but complaints).
+vi.n: Văn nói. Gần やら〜やら, とか〜とか nhưng tiêu cực hơn.
+en.n: Spoken. Close to やら〜やら and とか〜とか but more negative.
+ex: 彼は、疲れただの眠いだのと言って、手伝ってくれない。 | Anh ta nào là mệt, nào là buồn ngủ, chẳng chịu giúp. | He goes on about being tired and sleepy and won't help.
+ex: 母は、勉強しろだの早く寝ろだの、うるさい。 | Mẹ nào là bảo học đi, nào là bảo ngủ sớm, phiền ghê. | Mum's always nagging: study, go to bed early, and so on.
+
+## wo-kanete | N2 | 〜を兼ねて
+conn: N + を兼ねて
+alias: 〜も兼ねて / 〜兼〜
+match: を?(も)?兼ね(て|た)
+vi: kiêm, kết hợp (mục đích)
+en: also serving as; combined with
+vi.e: Một hành động có đồng thời hai mục đích: 散歩を兼ねて買い物に行く (đi mua sắm kiêm đi dạo). 居間兼食堂 (phòng khách kiêm phòng ăn).
+en.e: One action serving two purposes: 散歩を兼ねて買い物に行く (go shopping, which doubles as a walk). 居間兼食堂 (a living-cum-dining room).
+vi.n: 〜も兼ねて nhấn mục đích phụ.
+en.n: 〜も兼ねて stresses the secondary purpose.
+ex: 出張を兼ねて、京都の友達に会いに行った。 | Nhân chuyến công tác, tôi đi gặp bạn ở Kyoto. | I combined a business trip with visiting a friend in Kyoto.
+ex: 運動も兼ねて、毎日階段を使っている。 | Tôi đi cầu thang mỗi ngày, cũng là để tập thể dục. | I take the stairs every day, partly for the exercise.
+
+## wo-hete | N2 | 〜を経て
+conn: N + を経て
+alias: 〜を経た + N
+match: を経(て|た)
+vi: trải qua, thông qua
+en: after going through; via
+vi.e: Đi qua một nơi, một giai đoạn, một thủ tục rồi mới đến kết quả: 三年の準備期間を経て、店がオープンした (trải qua ba năm chuẩn bị, cửa hàng khai trương). 香港を経てロンドンへ.
+en.e: Passing through a place, stage or process before the result: 三年の準備期間を経て、店がオープンした (after three years of preparation, the shop opened). 香港を経てロンドンへ (to London via Hong Kong).
+vi.n: Văn viết, trang trọng.
+en.n: Written, formal.
+ex: 長い議論を経て、計画が決まった。 | Sau một thời gian dài tranh luận, kế hoạch đã được quyết. | After lengthy discussion, the plan was decided.
+ex: 彼は営業部を経て、社長になった。 | Ông ấy từ phòng kinh doanh mà lên làm giám đốc. | He went through the sales department and became president.
+
+## dake-mashi | N2 | 〜だけましだ
+conn: V / A普通形 + だけましだ
+alias: 〜だけまだいい
+match: だけ(まし|マシ)
+vi: được thế là còn may
+en: at least …; it's better than nothing
+vi.e: Tình hình xấu nhưng vẫn còn điểm đỡ hơn: 給料は安いが、仕事があるだけましだ (lương thấp nhưng có việc là còn may).
+en.e: Things are bad, but at least there's something better: 給料は安いが、仕事があるだけましだ (the pay's low, but at least I have a job).
+vi.n: Khác ほうがましだ (N3: thà … còn hơn).
+en.n: Not the same as ほうがましだ (N3: would rather).
+ex: 財布は盗まれたが、けががなかっただけましだ。 | Bị trộm ví nhưng không bị thương là may rồi. | My wallet was stolen, but at least I wasn't hurt.
+ex: 狭い部屋だけど、駅に近いだけましだよ。 | Phòng chật nhưng gần ga là còn đỡ. | The room's small, but at least it's close to the station.
+
+## kara-naru | N2 | 〜から成る
+conn: N + から成る / から成っている
+alias: 〜からなる / 〜で構成される
+match: から(成|な)(る|り|って)
+vi: gồm có, được tạo thành từ
+en: consist of; be made up of
+vi.e: Chỉ thành phần cấu tạo: 日本は四つの大きな島から成っている (Nhật gồm bốn hòn đảo lớn).
+en.e: States the components: 日本は四つの大きな島から成っている (Japan is made up of four large islands).
+vi.n: Văn viết, hay gặp trong mô tả, giải thích.
+en.n: Written; common in descriptions and explanations.
+ex: この委員会は、十人の専門家から成る。 | Ủy ban này gồm mười chuyên gia. | This committee consists of ten experts.
+ex: 本書は三つの章から成っている。 | Cuốn sách này gồm ba chương. | This book is made up of three chapters.
+
+## mono-to-suru | N2 | 〜ものとする / 〜ものと思われる
+conn: V普通形 + ものとする
+alias: 〜ものとみなす / 〜ものと考えられる
+match: ものと(する|します|みな|思われ|考えられ)
+vi: được coi là, quy định là; được cho là
+en: shall be deemed; it is presumed that
+vi.e: (1) Văn bản quy định: 期限を過ぎた場合は、辞退したものとする (quá hạn thì coi như từ chối). (2) Phán đoán khách quan: 犯人は窓から入ったものと思われる (thủ phạm được cho là vào từ cửa sổ).
+en.e: (1) In rules: 期限を過ぎた場合は、辞退したものとする (failure to meet the deadline shall be deemed a withdrawal). (2) Objective inference: 犯人は窓から入ったものと思われる (the culprit is believed to have entered by the window).
+vi.n: Văn pháp luật, hợp đồng, tin tức.
+en.n: Legal, contract and news language.
+ex: 返事がない場合は、賛成したものとします。 | Nếu không có trả lời thì coi như đồng ý. | No reply will be taken as agreement.
+ex: 火事の原因は、たばこの火だったものと見られる。 | Nguyên nhân vụ cháy được cho là tàn thuốc lá. | The fire is thought to have been caused by a cigarette.
+
+## to-sareru | N2 | 〜とされる / 〜とされている
+conn: N / 普通形 + とされる
+alias: 〜と見られる / 〜と言われている(N3)
+match: (?<![落起倒壊戻越通残渡殺果干])とされ|と見られ|とみられ
+vi: được cho là, được xem là
+en: is considered; is said to be
+vi.e: Nêu nhận định được xã hội hay giới chuyên môn công nhận: この寺は日本最古とされている (ngôi chùa này được xem là cổ nhất Nhật Bản). 〜と見られる = được nhận định (tin tức).
+en.e: States a view accepted by society or experts: この寺は日本最古とされている (this temple is considered the oldest in Japan). 〜と見られる = is believed (news).
+vi.n: Văn viết, khách quan, trang trọng hơn と言われている.
+en.n: Written and objective; more formal than と言われている.
+ex: 緑茶は体にいいとされている。 | Trà xanh được cho là tốt cho sức khỏe. | Green tea is considered good for your health.
+ex: 被害は今後さらに広がると見られる。 | Thiệt hại được nhận định sẽ còn lan rộng. | The damage is expected to spread further.
+
+## ni-kakawaru | N2 | 〜に関わる
+conn: N + に関わる
+alias: 〜にかかわる / 〜に関わって
+match: に(関|かか)わ(る|り|って)
+vi: liên quan đến, ảnh hưởng tới (điều hệ trọng)
+en: affecting; concerning (something serious)
+vi.e: Có ảnh hưởng nghiêm trọng đến: 命に関わる病気 (căn bệnh nguy hiểm tính mạng). 会社の信用に関わる問題 (vấn đề ảnh hưởng uy tín công ty).
+en.e: Seriously affecting: 命に関わる病気 (a life-threatening illness). 会社の信用に関わる問題 (an issue affecting the company's reputation).
+vi.n: Khác にかかわらず (bất kể). Đi với danh từ quan trọng: 命, 名誉, 将来.
+en.n: Not the same as にかかわらず (regardless). Used with weighty nouns: 命, 名誉, 将来.
+ex: これは、私たちの将来に関わる大事な決定だ。 | Đây là quyết định quan trọng liên quan tương lai chúng ta. | This is an important decision affecting our future.
+ex: 小さなミスでも、安全に関わることは許されない。 | Lỗi nhỏ cũng không được phép nếu ảnh hưởng an toàn. | Even small mistakes aren't acceptable where safety is concerned.
+
+## ni-wa-oyobanai | N2 | 〜には及ばない
+conn: V辞書形 / N + には及ばない
+alias: 〜までもない / 〜に及ばず
+match: に(は)?及ば
+vi: không cần phải; không sánh bằng
+en: there's no need to; is no match for
+vi.e: (1) Không cần làm: わざわざ来るには及ばない (không cần cất công đến). (2) Không bằng: 私の料理は母には及ばない (món tôi nấu không bằng mẹ).
+en.e: (1) No need to: わざわざ来るには及ばない (there's no need to come all this way). (2) Not as good as: 私の料理は母には及ばない (my cooking is no match for my mother's).
+vi.n: Nghĩa (1) lịch sự: ご心配には及びません (xin đừng lo).
+en.n: Sense (1) is polite: ご心配には及びません (please don't worry).
+ex: 簡単な手続きなので、お越しいただくには及びません。 | Thủ tục đơn giản nên quý khách không cần đến tận nơi. | It's a simple procedure, so there's no need to come in person.
+ex: 練習したが、プロの選手にはとても及ばない。 | Đã luyện tập nhưng vẫn kém xa tuyển thủ chuyên nghiệp. | I've practised, but I'm nowhere near a professional player.
+
+## te-demo | N2 | 〜てでも
+conn: Vて + でも
+alias: 〜してでも / 何をしてでも
+match: てでも
+vi: dù phải … cũng (làm cho bằng được)
+en: even if it means; at any cost
+vi.e: Dùng cả biện pháp cực đoan để đạt mục đích: 借金してでも、留学したい (dù phải vay nợ cũng muốn đi du học).
+en.e: Even resorting to extreme measures to reach a goal: 借金してでも、留学したい (I want to study abroad even if I have to borrow money).
+vi.n: Vế sau là ý chí, mong muốn mạnh.
+en.n: The second half is a strong will or wish.
+ex: 徹夜してでも、明日までに終わらせる。 | Dù phải thức trắng cũng làm xong trước mai. | I'll finish it by tomorrow even if I have to stay up all night.
+ex: どんな手を使ってでも、彼女を助けたい。 | Dù bằng cách nào tôi cũng muốn cứu cô ấy. | I want to save her by any means necessary.
+
+## mo-muri-wa-nai | N2 | 〜のも無理はない / 〜のも当然だ
+conn: 普通形 + のも無理はない
+alias: 〜のも当然だ / 〜のももっともだ
+match: (の|ん)も(無理|むり)(は|も)?ない|のも(当然|もっとも)
+vi: … cũng phải thôi, cũng dễ hiểu
+en: it's no wonder that; it's only natural that
+vi.e: Thấy điều đó là tự nhiên khi biết lý do: 三日も寝ていないなら、疲れているのも無理はない (ba ngày không ngủ thì mệt cũng phải).
+en.e: Seeing it as natural given the reason: 三日も寝ていないなら、疲れているのも無理はない (if you haven't slept for three days, no wonder you're tired).
+vi.n: Thể hiện sự thông cảm.
+en.n: Shows understanding or sympathy.
+ex: あんなにひどいことを言われたら、怒るのも無理はない。 | Bị nói nặng thế thì giận cũng phải thôi. | After being spoken to like that, it's no wonder they're angry.
+ex: 初めての海外なら、緊張するのも当然だ。 | Lần đầu ra nước ngoài thì hồi hộp là đương nhiên. | It's only natural to be nervous on your first trip abroad.
+
+## no-dewa-nai-darou-ka | N2 | 〜のではないだろうか
+conn: 普通形 (なA・N + な) + のではないだろうか
+alias: 〜のではないか / 〜んじゃないかな
+match: のではない(だろう|でしょう)?か|んじゃないかな
+vi: chẳng phải là … sao (nêu ý kiến nhẹ nhàng)
+en: isn't it the case that; I wonder if
+vi.e: Đưa ra ý kiến, phỏng đoán một cách mềm mỏng: この計画は少し無理があるのではないだろうか (kế hoạch này chẳng phải hơi gượng ép sao).
+en.e: Puts forward an opinion or guess softly: この計画は少し無理があるのではないだろうか (isn't this plan a little unrealistic?).
+vi.n: Rất hay dùng trong văn nghị luận, bài luận.
+en.n: Very common in essays and opinion writing.
+ex: 子どもにはもっと自由な時間が必要なのではないだろうか。 | Chẳng phải trẻ em cần nhiều thời gian tự do hơn sao? | Don't children need more free time?
+ex: 彼は本当のことを知っているのではないか。 | Chẳng phải anh ta biết sự thật sao? | Isn't it possible he knows the truth?
+
+## to-omowareru | N2 | 〜と思われる / 〜と考えられる
+conn: 普通形 + と思われる
+alias: 〜と考えられる / 〜と感じられる
+match: と(思わ|考えら|感じら)れ
+vi: được cho là, có thể nghĩ rằng
+en: it is thought that; it seems
+vi.e: Nêu ý kiến một cách khách quan, như ai cũng nghĩ vậy: この方法が最も効果的だと思われる (phương pháp này có thể xem là hiệu quả nhất).
+en.e: States an opinion objectively, as if anyone would think so: この方法が最も効果的だと思われる (this method seems to be the most effective).
+vi.n: Văn viết, báo cáo, luận văn. Tránh khẳng định chủ quan.
+en.n: Reports and essays. Avoids sounding personal.
+ex: 原因は、機械の故障だと思われる。 | Nguyên nhân được cho là do máy hỏng. | The cause is thought to be a machine fault.
+ex: 今後も、高齢者は増え続けると考えられる。 | Có thể nghĩ rằng người cao tuổi sẽ còn tiếp tục tăng. | The elderly population is expected to keep growing.
+
+## ni-yorazu | N2 | 〜によらず
+conn: N + によらず
+alias: 何事によらず / 〜を問わず
+match: によらず
+vi: bất kể, không phụ thuộc vào
+en: regardless of; irrespective of
+vi.e: Không bị ảnh hưởng bởi yếu tố đó: 年齢によらず、誰でも参加できる (bất kể tuổi tác, ai cũng tham gia được). 見かけによらず (khác với vẻ ngoài).
+en.e: Not affected by that factor: 年齢によらず、誰でも参加できる (anyone can join, regardless of age). 見かけによらず (contrary to appearances).
+vi.n: 見かけによらず là thành ngữ rất thông dụng.
+en.n: 見かけによらず is a very common set phrase.
+ex: 彼は見かけによらず、とても優しい人だ。 | Trông vậy chứ anh ấy rất tốt bụng. | Contrary to how he looks, he's a very kind person.
+ex: 経験によらず、能力のある人を採用します。 | Chúng tôi tuyển người có năng lực, bất kể kinh nghiệm. | We hire capable people regardless of experience.
+
+## wo-to-suru | N2 | 〜を〜とする / 〜を〜として
+conn: N1 + を + N2 + とする
+alias: 〜を目的とする / 〜を中心とする / 〜を対象とする
+match: を(目的|対象|中心|前提|テーマ|基本|原則|基準|条件)と(する|して|した|し)
+vi: lấy … làm …, coi … là …
+en: take … as …; with … as …
+vi.e: Đặt N1 vào vai trò N2: 留学生を対象とした説明会 (buổi giới thiệu dành cho du học sinh). 環境保護を目的とする団体 (đoàn thể lấy bảo vệ môi trường làm mục đích).
+en.e: Gives N1 the role of N2: 留学生を対象とした説明会 (an info session aimed at international students). 環境保護を目的とする団体 (a group whose aim is protecting the environment).
+vi.n: Hay đi với 目的, 対象, 中心, 前提, テーマ.
+en.n: Common with 目的, 対象, 中心, 前提, テーマ.
+ex: この本は、初心者を対象としている。 | Cuốn sách này dành cho người mới bắt đầu. | This book is aimed at beginners.
+ex: 彼女は、結婚を前提として付き合っている。 | Cô ấy hẹn hò với tiền đề là sẽ kết hôn. | She's dating with marriage in mind.
+
+## ni-shite-mireba | N2 | 〜にしてみれば / 〜にしてみたら
+conn: N(người) + にしてみれば
+alias: 〜にしたら(N2) / 〜の立場からすると
+match: にしてみ(れば|たら)
+vi: đứng ở góc độ của … thì
+en: from …'s point of view
+vi.e: Đặt mình vào vị trí một người để hiểu cảm xúc của họ: 親にしてみれば、子どもの一人旅は心配だ (đứng ở góc độ cha mẹ thì con đi một mình rất đáng lo).
+en.e: Putting yourself in someone's shoes: 親にしてみれば、子どもの一人旅は心配だ (from a parent's point of view, a child travelling alone is worrying).
+vi.n: Gần にしたら (N2), nhấn mạnh hơn.
+en.n: Close to にしたら (N2), but more emphatic.
+ex: 私にしてみれば、それは大きな決断だった。 | Với tôi mà nói, đó là một quyết định lớn. | For me, that was a big decision.
+ex: 店にしてみれば、雨の日は客が少なくて困る。 | Với cửa hàng thì ngày mưa vắng khách rất khổ. | From the shop's point of view, rainy days mean few customers.
+
+## ba-de | N2 | 〜ば〜で / 〜なら〜で / 〜たら〜たで
+conn: Vば + Vで / N・なA + なら + N・なA + で
+alias: 〜たら〜たで / 〜なら〜で
+match: ([^、。\s]{1,3})なら\1で|([^、。\s]{1,3})たら\2たで|あればあったで
+vi: … thì cũng có cái (khổ/hay) của …
+en: if it's …, then that has its own …
+vi.e: Dù tình huống thế này hay thế khác đều có vấn đề riêng: お金がなければ困るが、あればあったで悩みも増える (không có tiền thì khổ, có tiền thì lại có nỗi lo của có tiền).
+en.e: Each situation has its own issues: お金がなければ困るが、あればあったで悩みも増える (no money is a problem, but having money brings its own worries).
+vi.n: Lặp cùng một từ hai lần.
+en.n: The same word is repeated.
+ex: 子どもがいないと寂しいが、いたらいたで大変だ。 | Không có con thì buồn, có con thì lại vất vả kiểu có con. | It's lonely without kids, but having them is hard work in its own way.
+ex: 雨なら雨で、家でゆっくり本を読もう。 | Mưa thì mưa, ở nhà thong thả đọc sách vậy. | If it rains, well then, I'll just relax at home with a book.
+
+## houdai | N2 | 〜放題
+conn: Vます / Vたい + 放題 / N + 放題
+alias: 食べ放題 / 飲み放題 / 言いたい放題 / 荒れ放題
+match: 放題
+vi: thoải mái, tha hồ; bỏ mặc
+en: all you can …; unchecked
+vi.e: (1) Làm thoải mái không giới hạn: 食べ放題 (ăn thỏa thích), 飲み放題. (2) Để mặc tùy ý, thường tiêu cực: 言いたい放題 (muốn nói gì thì nói), 荒れ放題の庭 (khu vườn bỏ hoang).
+en.e: (1) Without limit: 食べ放題 (all you can eat), 飲み放題. (2) Left unchecked, often negative: 言いたい放題 (saying whatever one likes), 荒れ放題の庭 (a garden gone wild).
+vi.n: Rất hay gặp ở nhà hàng: 2時間飲み放題.
+en.n: Very common at restaurants: 2時間飲み放題 (two-hour free-flow drinks).
+ex: このホテルの朝食は、食べ放題です。 | Bữa sáng ở khách sạn này là ăn thỏa thích. | Breakfast at this hotel is all-you-can-eat.
+ex: 子どもをしかりもしないで、好き放題にさせている。 | Chẳng mắng con mà để chúng muốn làm gì thì làm. | They never scold their kids and let them do whatever they like.
+
+## ori-ni | N2 | 〜折(に) / 〜折には
+conn: Vた / Nの + 折(に)
+alias: 〜の折に / この折に
+match: [のた]折(に|には)
+vi: nhân dịp, khi (trang trọng)
+en: on the occasion of; when (formal)
+vi.e: Cách nói trang trọng của 時, dùng cho dịp tốt: お近くにお越しの折には、ぜひお立ち寄りください (khi có dịp đến gần đây, xin hãy ghé chơi).
+en.e: A formal way of saying 時, for good occasions: お近くにお越しの折には、ぜひお立ち寄りください (when you're in the area, please do drop in).
+vi.n: Hay dùng trong thư, lời chào lịch sự.
+en.n: Common in letters and polite greetings.
+ex: 先日京都へ行った折に、恩師にお会いしました。 | Hôm trước nhân dịp đến Kyoto, tôi đã gặp lại thầy cũ. | When I was in Kyoto the other day, I met my former teacher.
+ex: 次にお会いする折に、詳しくお話しします。 | Lần tới gặp, tôi sẽ kể chi tiết. | I'll tell you more when we next meet.
+
+## dake-no-koto-wa-aru | N2 | 〜だけのことはある
+conn: 普通形 (なA・N + な/である) + だけのことはある
+alias: 〜だけある / 〜だけのことはあって
+match: だけのことは(ある|あっ)
+vi: xứng đáng là, quả không hổ danh
+en: it's no surprise, given that; lives up to
+vi.e: Kết quả tốt tương xứng với lý do: さすがプロだけのことはある (quả không hổ là dân chuyên). 高かっただけのことはある (đắt xắt ra miếng).
+en.e: A good result that matches the reason: さすがプロだけのことはある (no surprise; they're a pro). 高かっただけのことはある (it was worth the price).
+vi.n: Gần だけあって (N2), nhưng đặt ở cuối câu.
+en.n: Close to だけあって (N2) but ends the sentence.
+ex: この料理はおいしい。有名な店だけのことはある。 | Món này ngon thật, quả không hổ danh quán nổi tiếng. | This food is delicious. No wonder it's a famous restaurant.
+ex: 毎日練習しているだけのことはあって、本当に上手だ。 | Ngày nào cũng luyện tập, quả là giỏi thật. | Practising every day has paid off; they're really good.
+
+## to-itta | N2 | 〜といった
+conn: N + といった + N
+alias: 〜などの / 〜のような
+match: といった
+vi: như là (liệt kê ví dụ)
+en: such as; like
+vi.e: Đưa ra vài ví dụ tiêu biểu cho một nhóm: 京都や奈良といった古い町 (những thành phố cổ như Kyoto, Nara).
+en.e: Gives a few typical examples of a group: 京都や奈良といった古い町 (old cities such as Kyoto and Nara).
+vi.n: Hay đi với や: AやBといったN. Văn viết.
+en.n: Often with や: AやBといったN. Written style.
+ex: すしや天ぷらといった日本料理は、海外でも人気がある。 | Các món Nhật như sushi, tempura được ưa chuộng cả ở nước ngoài. | Japanese dishes such as sushi and tempura are popular abroad too.
+ex: 地震や台風といった災害に備える必要がある。 | Cần phòng bị các thảm họa như động đất, bão. | We need to prepare for disasters like earthquakes and typhoons.
+
+## ka-ina-ka | N2 | 〜か否か
+conn: 普通形 + か否か
+alias: 〜かどうか(N4)
+match: か否か
+vi: có … hay không (văn viết)
+en: whether or not (formal)
+vi.e: Dạng văn viết của かどうか: 賛成か否かを答えてください (hãy trả lời là tán thành hay không).
+en.e: The written form of かどうか: 賛成か否かを答えてください (please answer whether you agree or not).
+vi.n: 否 đọc là いな.
+en.n: 否 is read いな.
+ex: 計画を実行するか否かは、来週決める。 | Thực hiện kế hoạch hay không sẽ quyết vào tuần sau. | Whether or not to carry out the plan will be decided next week.
+ex: 成功するか否かは、努力次第だ。 | Thành công hay không là tùy vào nỗ lực. | Success or failure depends on effort.
+
+## zonjiru | N2 | 存じる / 〜かと存じます
+conn: 存じる / 存じております / 〜かと存じます
+alias: 存じ上げる / 存じません
+match: 存じ
+vi: biết, nghĩ (khiêm nhường)
+en: to know; to think (humble)
+vi.e: Khiêm nhường ngữ của 知る và 思う: その件は存じております (tôi có biết việc đó). ご覧いただければ幸いかと存じます (tôi nghĩ nếu quý vị xem qua thì thật tốt).
+en.e: The humble form of 知る and 思う: その件は存じております (I'm aware of that matter). 〜かと存じます (I believe that…).
+vi.n: 存じ上げる dùng cho người: 先生のお名前は存じ上げております. 存じません = tôi không biết.
+en.n: 存じ上げる is for people: 先生のお名前は存じ上げております. 存じません = I don't know.
+ex: 申し訳ございません、その件は存じません。 | Xin lỗi, tôi không biết việc đó. | I'm sorry, I'm not aware of that matter.
+ex: 明日お届けできるかと存じます。 | Tôi nghĩ có thể giao hàng vào ngày mai. | I believe we can deliver it tomorrow.
