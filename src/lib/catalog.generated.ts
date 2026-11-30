@@ -6563,7 +6563,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 10,
-  "cover": "/covers/yodaka-no-hoshi.webp"
+  "cover": "/covers/yodaka-no-hoshi.webp",
+  "hidden": true,
+  "replacedBy": "yodaka-1"
  },
  {
   "id": "tanabata",
@@ -12688,6 +12690,37 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/goshu-2/chapter.mp3",
    "durationSec": 409.08
+  }
+ },
+ {
+  "id": "yodaka-1",
+  "titles": {
+   "vi": "Ngôi sao chim cú muỗi",
+   "en": "The Nighthawk Star",
+   "zh-Hans": "夜鹰之星",
+   "zh-Hant": "夜鷹之星",
+   "ko": "쏙독새의 별",
+   "tl": "Ang Bituin ng Nighthawk",
+   "ne": "रातचराको तारा",
+   "id": "Bintang Burung Cabak",
+   "pt": "A Estrela do Bacurau",
+   "my": "ညငှက်ကြယ်",
+   "th": "ดาวนกตบยุง"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 72,
+  "cover": "/covers/yodaka-1.webp",
+  "series": {
+   "id": "yodaka",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/yodaka-1/chapter.mp3",
+   "durationSec": 493.704
   }
  },
  {

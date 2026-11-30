@@ -1373,3 +1373,18 @@ Nhánh `claude/bungaku-v2-batch8`. Khối đăng ký "làm lại Mai-chan + văn
 - Giọng: Aoede 0.88 kể; ゴーシュ Neural2-C 1.0/0; 楽長 Neural2-C 1.05/−7; 三毛猫 Neural2-B 1.05/−3; かっこう Neural2-B 1.0/+6; 狸の子 Neural2-B 1.08/+10; 野ねずみ Neural2-B 1.02/+4.
 - Bài học: 〜てばかりいる / 〜といっても / 〜ようになりたい / 〜ているうちに; どんなに〜ても / 〜かもしれない / 〜たまま / 〜とくらべたら. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
 - Bìa: motif `goshu1` (đêm, cối xay nước, mèo tóe lửa, chim cu bên cửa kính vỡ) và `goshu2` (sân khấu, đèn rọi, lửng con và chuột). Font Zen Maru Gothic.
+
+## Văn học Nhật v2 — đợt 9: よだかの星 (Miyazawa Kenji) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch9`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| yodaka-1 | よだかの星: Ngôi sao chim cú muỗi | N3 | 72 | 2.520 | 8,2 phút | miễn phí |
+
+- Nguồn: Miyazawa Kenji (mất 1933; truyện in 1934). Public domain ở Nhật từ 1984, trước mốc 1996 của URAA, nên cũng là public domain ở Mỹ. Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện: con chim xấu xí bị chê, diều hâu ép đổi tên thành 市蔵, nỗi day dứt vì giết côn trùng, lời từ biệt em chim bói cá, lời cầu xin mặt trời, Orion, Đại Khuyển, Đại bàng, cú bay vút lên và hóa thành ngôi sao xanh cháy mãi cạnh Cassiopeia.
+- Thay gói cũ `yodaka-no-hoshi`, ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; よだか Neural2-C 0.95/+2; 小鳥 Neural2-B 1.1/+8; 鷹 Neural2-C 1.0/−9; かわせみ Neural2-B 1.05/+5; お日さま Neural2-B 0.9/−2; 大犬 Neural2-C 1.05/−4; 鷲 Neural2-C 0.92/−6.
+- Bài học: 〜てたまらない / 〜までに / 〜ても〜ても / まるで〜ように; 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `yodaka` (trời đêm, dải Ngân Hà, chòm Cassiopeia hình chữ W, ngôi sao xanh rực và chim cú muỗi bay vút lên). Font Zen Maru Gothic.
+- Sửa kèm: xóa 3 dòng bị lặp ở cuối mục đợt 8.
