@@ -879,6 +879,14 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Dòng mẫu câu (P) chỉ ghi nghĩa, không chép lại tiếng Nhật.
 - Sau đợt này: 63 gói có si. Còn lại: Botchan 2–6, Budori 2–4, Furusato, Rakugo, Osaka 02–08, Kumonoito 2, các gói chumon-1/2 mới và những gói world- tiếp theo.
 
+## Tiếng Sinhala đợt 20: 18 gói Triết lý sống mới — 30/11/2026 (nhánh `claude/si-stories-21`)
+
+- Thêm sidecar `content/translations/si/` cho 18 gói kệ Triết lý sống mới: life-coffee-1..3, life-ekikyo-1..2, life-hana-1..3, life-shiki-1..4, life-tane-1..3, life-yume-1..3.
+- Mỗi gói: tiêu đề, từng câu (T), chú giải (G, giữ tiếng Nhật), từ vựng (V, đúng khoá tiếng Anh), mẫu câu (P) và đáp án (Q). `apply.mjs si` báo 0 lỗi cho cả 18 gói.
+- Sửa một ký tự hỏng (U+FFFD) trong life-shiki-1 T14.
+- Tên riêng giữ nhất quán trong từng series (Shiki: ජිං කෙ, චින් වූයැං, හාන් ෂින්, ෂියැං යූ, ලියු බැං; Tane: කෙන්ටා, සතෝ, මිසාකි, සකුරා; Yume: අකාරි, මිචිකෝ, ගෙන්-සාන්).
+- Claude tự rà soát, không có người duyệt.
+
 ## Tiếng Sinhala đợt 19: 4 gói Đắc nhân tâm — 27/11/2026 (nhánh `claude/si-stories-20`)
 
 - Thêm sidecar tiếng Sinhala cho `life-dacnhan-1..4` (truyện quán ramen của Yōta, cảm hứng từ «Đắc nhân tâm»).
@@ -1296,3 +1304,49 @@ Nhánh `claude/famous-books-7`. Trọn bộ 3 tập N3, kệ `book-mind` (bìa g
 - Đọc: 時間=じかん (vì có 間=あいだ); 忙しい/忙しく viết riêng để không bị override 忙=ぼう tách; 手伝い=てつだい; 時=とき.
 - Bài học: 〜のに / 〜ばいい / 〜ても〜ても; 〜ために / 〜なくてもいい / 〜ようになる; 〜ているうちに / 〜たびに / 〜ような気がする. Mỗi tập 4 câu hỏi, đáp án không trùng một số.
 - Muse: id `life-hana-*` thuộc khối books.
+
+## Mục "Sách nổi tiếng" — đợt 8: 一日一時間 (cảm hứng từ «Mỗi ngày tiết kiệm một giờ») — 30/11/2026
+
+Nhánh `claude/famous-books-8`. Trọn bộ 3 tập N3, là bộ đầu tiên của kệ `book-health` ("Sống khỏe & thời gian", bìa ghi 時間の本), chủ đề self-help, `register.mjs --block=books`.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-jikan-1 | 時間の家計簿 | Shota, 24 tuổi, dân văn phòng Fukuoka, ngày nào cũng tăng ca. Chị Thùy (đồng nghiệp người Việt) bày cách ghi thời gian mỗi 15 phút như sổ chi tiêu. Tìm ra chỗ rò: email, tìm đồ, điện thoại. Đọc email 3 lần/ngày, dọn bàn 5 phút, cất điện thoại vào túi, tìm lại được một giờ. | 46 | 4:20 | miễn phí |
+| life-jikan-2 | ことわる勇気 | Từ chối lịch sự (cảm ơn, lý do ngắn, đề nghị việc khác); viết 3 việc tối hôm trước; làm việc khó nhất đầu buổi sáng; họp 3 chủ đề có giờ kết thúc. Dùng giờ tìm được để gọi điện cho mẹ. | 46 | 4:35 | VIP |
+| life-jikan-3 | 余白の一時間 | Shota lại nhồi kín lịch. Chị Thùy: tiết kiệm thời gian là để tạo khoảng trống cho tâm hồn. Chủ nhật đánh ghi-ta ở công viên Ōhori; để trống buổi chiều gặp mẹ từ Kumamoto. Một ngày một giờ, một năm 365 giờ. | 46 | 4:41 | VIP |
+
+- Bản quyền: sách còn bản quyền. Đây là truyện gốc, chỉ mượn các ý quen thuộc về quản lý thời gian, không dùng câu chữ của sách.
+- Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ vì không có tựa dịch chính thức chắc chắn.
+- Giọng: Aoede kể; Shota Neural2-C 1.05/+1; chị Thùy Neural2-B 1.0/−1; Yamaguchi Neural2-C 1.08/+4 (QC chỉ nhận Aoede, Neural2-B, Neural2-C); trưởng phòng Neural2-C 0.95/−4; mẹ Neural2-B 0.92/−5.
+- Bài học: 〜ごとに / AじゃなくてB / 〜にとって; 〜たびに / 〜ておく / 〜ませんか; 〜ようになる / 〜ため(に) / 〜かもしれない.
+- Muse: id `life-jikan-*` thuộc khối books.
+
+## Mục "Sách nổi tiếng" — đợt 9: 坂の上の知恵 (cảm hứng từ «Minh triết trong đời sống») — 30/11/2026
+
+Nhánh `claude/famous-books-9`. Trọn bộ 3 tập N3, kệ `book-spirit` (bìa ghi 生きるヒント), chủ đề self-help, `register.mjs --block=books`.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-chie-1 | 湖の底 | Yui, 23 tuổi, làm thiết kế ở Kobe, đầu óc lúc nào cũng ồn ào. Ông Ravi (tiệm gia vị người Ấn ở dốc Kitano) khuấy vại nước: tâm như nước, thôi khuấy thì tự lặng. Năm phút ngồi im mỗi sáng; ngày thứ mười cô nghe thấy tiếng chim, sửa thiết kế nhanh gấp đôi. | 46 | 4:19 | miễn phí |
+| life-chie-2 | 思いの種 | Yui hay nói "どうせ". Ông Ravi: suy nghĩ → lời nói → hành động → thói quen → tính cách; lời nói là hạt giống. Quy tắc mới: đổi "どうせ" thành "まず". Cô nộp bài thi thiết kế nội bộ và được giải nhì. | 46 | 4:21 | VIP |
+| life-chie-3 | 手をはなす | Yui bị cuốn vào lượt "thích" trên mạng. Truyện dân gian bẫy khỉ: không chịu buông hạt nên bị bắt. Cô tắt hiển thị số lượt thích và vẽ cho chính mình. Ông Ravi về Ấn Độ, gửi lại chậu húng quế; tháng ba, hạt giống của Yui nảy mầm. | 46 | 4:18 | VIP |
+
+- Bản quyền: sách còn bản quyền. Đây là truyện gốc, chỉ mượn những ý phổ quát (tâm tĩnh, sức mạnh của lời nói, buông bỏ). Câu "suy nghĩ thành lời nói…" là ngạn ngữ phổ biến; truyện bẫy khỉ là truyện dân gian.
+- Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ.
+- Giọng: Aoede kể; Yui Neural2-B 1.03/+2; ông Ravi Neural2-C 0.86/−6; chị Mori Neural2-B 1.0/−2.
+- Muse: id `life-chie-*` thuộc khối books.
+
+## Văn học Nhật v2 — đợt 7: 鼻 (Akutagawa) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| hana-1 | 鼻 (Cái mũi) | N3 | 79 | 2.446 | 8,3 phút | miễn phí (truyện một tập) |
+
+- Nguồn: 「鼻」 của Akutagawa Ryūnosuke (1916, mất 1927), public domain ở Nhật và Mỹ (xuất bản trước 1929). Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện: cái mũi năm sáu tấc, chuyện rơi vào bát cháo, soi gương, tìm người mũi dài, cách luộc và giẫm mũi, người đời cười nhiều hơn, đoạn bình "hai cảm xúc trái ngược" và cái kết mũi dài trở lại.
+- Thay gói cũ `hana-the-nose` (ẩn qua `content/hidden-stories.json`).
+- QC: TB 31,0 ký tự/câu, harder 9,4%, atLevel 30,6%.
+- Giọng: Aoede 0.88 kể; 内供 Neural2-C 0.92/−4; 弟子 Neural2-C/+3; 子ども Neural2-B 1.08/+9.
+- Bài học: 〜にちがいない / 〜ようになる / 〜のために / 〜まま; 5 câu hỏi, đáp án xoay vị trí.
+- Bìa: motif `hana` (sư mũi dài, mái chùa, chuông gió, lá thu), font Shippori Mincho B1.

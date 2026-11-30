@@ -156,6 +156,7 @@ import video113 from "../../content/videos/anpanman-dokin-chan-and-mr.json";
 import video114 from "../../content/videos/peppa-my-birthday-party-full.json";
 import video115 from "../../content/videos/shinchan-moms-lucky-day-full.json";
 import video116 from "../../content/videos/shinchan-playing-with-a-flashlight.json";
+import video117 from "../../content/videos/shinchan-the-script-mom-wrote.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -713,6 +714,7 @@ import s_toshishun1 from "../../content/stories/toshishun-1.json";
 import s_toshishun2 from "../../content/stories/toshishun-2.json";
 import s_torokko1 from "../../content/stories/torokko-1.json";
 import s_mikan1 from "../../content/stories/mikan-1.json";
+import s_hana1 from "../../content/stories/hana-1.json";
 // --- hết làm lại: import ---
 import s_furusatoVnKieu1 from "../../content/stories/furusato-vn-kieu-1.json";
 import s_furusatoVnKieu2 from "../../content/stories/furusato-vn-kieu-2.json";
@@ -836,6 +838,12 @@ import v2LifeTane3 from "../../content/stories/life-tane-3.json";
 import v2LifeHana1 from "../../content/stories/life-hana-1.json";
 import v2LifeHana2 from "../../content/stories/life-hana-2.json";
 import v2LifeHana3 from "../../content/stories/life-hana-3.json";
+import v2LifeJikan1 from "../../content/stories/life-jikan-1.json";
+import v2LifeJikan2 from "../../content/stories/life-jikan-2.json";
+import v2LifeJikan3 from "../../content/stories/life-jikan-3.json";
+import v2LifeChie1 from "../../content/stories/life-chie-1.json";
+import v2LifeChie2 from "../../content/stories/life-chie-2.json";
+import v2LifeChie3 from "../../content/stories/life-chie-3.json";
 // --- hết kệ S sách nổi tiếng: import ---
 
 export const VIDEOS: VideoContent[] = [
@@ -955,6 +963,7 @@ export const VIDEOS: VideoContent[] = [
   video114 as unknown as VideoContent,
   video115 as unknown as VideoContent,
   video116 as unknown as VideoContent,
+  video117 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
@@ -1555,6 +1564,7 @@ export const STORIES: StoryContent[] = [
   s_toshishun2 as unknown as StoryContent,
   s_torokko1 as unknown as StoryContent,
   s_mikan1 as unknown as StoryContent,
+  s_hana1 as unknown as StoryContent,
   // --- hết làm lại ---
   s_furusatoVnKieu1 as unknown as StoryContent,
   s_furusatoVnKieu2 as unknown as StoryContent,
@@ -1675,6 +1685,12 @@ export const STORIES: StoryContent[] = [
   v2LifeHana1 as unknown as StoryContent,
   v2LifeHana2 as unknown as StoryContent,
   v2LifeHana3 as unknown as StoryContent,
+  v2LifeJikan1 as unknown as StoryContent,
+  v2LifeJikan2 as unknown as StoryContent,
+  v2LifeJikan3 as unknown as StoryContent,
+  v2LifeChie1 as unknown as StoryContent,
+  v2LifeChie2 as unknown as StoryContent,
+  v2LifeChie3 as unknown as StoryContent,
   // --- hết kệ S sách nổi tiếng ---
 ];
 

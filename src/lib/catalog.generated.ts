@@ -1941,6 +1941,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 121,
   "clipStart": 0,
   "clipEnd": 450
+ },
+ {
+  "id": "shinchan-the-script-mom-wrote",
+  "youtubeId": "UQCj4ejUOjg",
+  "titles": {
+   "vi": "Shin-chan: Kịch bản mẹ viết (trọn tập)",
+   "en": "Shin-chan: The script Mom wrote (full episode)",
+   "zh-Hans": "蜡笔小新：妈妈写的剧本（完整集）",
+   "zh-Hant": "蠟筆小新：媽媽寫的劇本（完整集）",
+   "ko": "짱구: 엄마가 쓴 시나리오 (전편)",
+   "tl": "Shin-chan: Ang iskrip ni Nanay (buong episode)",
+   "ne": "शिन-चान: आमाले लेखेको पटकथा (पूरा भाग)",
+   "id": "Shin-chan: Skenario tulisan Ibu (episode penuh)",
+   "pt": "Shin-chan: O roteiro da mamãe (episódio completo)",
+   "my": "ရှင်ချန်- အမေ ရေးတဲ့ ဇာတ်ညွှန်း (အပိုင်းအပြည့်)",
+   "th": "ชินจัง: บทที่แม่เขียน (เต็มตอน)"
+  },
+  "level": "N4",
+  "category": "anime",
+  "durationSec": 454,
+  "free": false,
+  "lineCount": 117,
+  "clipStart": 0,
+  "clipEnd": 440
  }
 ];
 
@@ -4040,7 +4064,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 11,
-  "cover": "/covers/hana-the-nose.webp"
+  "cover": "/covers/hana-the-nose.webp",
+  "hidden": true,
+  "replacedBy": "hana-1"
  },
  {
   "id": "sanmai-no-ofuda",
@@ -12569,6 +12595,37 @@ export const STORY_INDEX: StoryIndexItem[] = [
   }
  },
  {
+  "id": "hana-1",
+  "titles": {
+   "vi": "Cái mũi",
+   "en": "The Nose",
+   "zh-Hans": "鼻子",
+   "zh-Hant": "鼻子",
+   "ko": "코",
+   "tl": "Ang Ilong",
+   "ne": "नाक",
+   "id": "Hidung",
+   "pt": "O Nariz",
+   "my": "နှာခေါင်း",
+   "th": "จมูก"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 79,
+  "cover": "/covers/hana-1.webp",
+  "series": {
+   "id": "hana",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/hana-1/chapter.mp3",
+   "durationSec": 496.176
+  }
+ },
+ {
   "id": "furusato-vn-kieu-1",
   "titles": {
    "vi": "Truyện Kiều (1): Tiết Thanh minh",
@@ -15600,7 +15657,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Perpisahan di Sungai Yi",
    "pt": "Despedida no Rio Yi",
    "my": "ယီမြစ်ကမ်းက ခွဲခွာခြင်း",
-   "th": "อำลาที่แม่น้ำอี้"
+   "th": "อำลาที่แม่น้ำอี้",
+   "si": "ඉ ගඟ ළඟ සමුගැනීම"
   },
   "level": "N2",
   "topic": "history",
@@ -15644,7 +15702,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Belati di Dalam Peta",
    "pt": "O Punhal Dentro do Mapa",
    "my": "မြေပုံထဲက ဓားမြှောင်",
-   "th": "กริชในแผนที่"
+   "th": "กริชในแผนที่",
+   "si": "සිතියම ඇතුළේ කිරිච්චිය"
   },
   "level": "N2",
   "topic": "history",
@@ -15688,7 +15747,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Bertempur Membelakangi Sungai",
    "pt": "A Batalha de Costas para o Rio",
    "my": "မြစ်ကို ကျောပေးတဲ့ တပ်",
-   "th": "ทัพหันหลังให้แม่น้ำ"
+   "th": "ทัพหันหลังให้แม่น้ำ",
+   "si": "ගඟට පිට දීලා කරපු සටන"
   },
   "level": "N2",
   "topic": "history",
@@ -15732,7 +15792,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Malam Lagu Chu dari Empat Penjuru",
    "pt": "A Noite das Canções de Chu por Todos os Lados",
    "my": "လေးဘက်လေးတန် ချူသီချင်းသံ ညဉ့်",
-   "th": "คืนเพลงฉู่ล้อมสี่ด้าน"
+   "th": "คืนเพลงฉู่ล้อมสี่ด้าน",
+   "si": "හාත්පසින්ම චූ ගීත ඇහුණු රාත්‍රිය"
   },
   "level": "N2",
   "topic": "history",
@@ -15776,7 +15837,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Enam Musim Sang Naga",
    "pt": "As Seis Estações do Dragão",
    "my": "နဂါး၏ ရာသီ ခြောက်ပါး",
-   "th": "หกฤดูของมังกร"
+   "th": "หกฤดูของมังกร",
+   "si": "මකරාගේ අවධි හය"
   },
   "level": "N2",
   "topic": "philosophy",
@@ -15820,7 +15882,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Enam Puluh Empat Heksagram di Penjara",
    "pt": "Sessenta e Quatro Hexagramas na Prisão",
    "my": "ထောင်ထဲက ဟက်ဆာဂရမ် ခြောက်ဆယ့်လေး",
-   "th": "หกสิบสี่ข่วยในคุก"
+   "th": "หกสิบสี่ข่วยในคุก",
+   "si": "සිර කුටියක ෂඩ්රේඛා හැටහතර"
   },
   "level": "N2",
   "topic": "philosophy",
@@ -15864,7 +15927,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Mimpi Mercusuar",
    "pt": "O Sonho do Farol",
    "my": "မီးပြတိုက်အိပ်မက်",
-   "th": "ความฝันถึงประภาคาร"
+   "th": "ความฝันถึงประภาคาร",
+   "si": "ප්‍රදීපාගාරයේ හීනය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -15908,7 +15972,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Musim Dingin Kintsugi",
    "pt": "O Inverno do Kintsugi",
    "my": "ကင်းဆူဂီ ဆောင်းရာသီ",
-   "th": "ฤดูหนาวแห่งคินสึงิ"
+   "th": "ฤดูหนาวแห่งคินสึงิ",
+   "si": "කින්ත්සුගි ශීත සෘතුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -15952,7 +16017,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Harta di Bawah Pohon Kamelia",
    "pt": "O Tesouro sob a Camélia",
    "my": "ကမေလီယာပင်အောက်က ရတနာ",
-   "th": "สมบัติใต้ต้นคามิเลีย"
+   "th": "สมบัติใต้ต้นคามิเลีย",
+   "si": "කැමේලියා ගස යට නිධානය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -15996,7 +16062,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Kedai Kopi Pukul Enam",
    "pt": "O Café das Seis",
    "my": "ခြောက်နာရီ ကော်ဖီဆိုင်",
-   "th": "ร้านกาแฟหกโมงเช้า"
+   "th": "ร้านกาแฟหกโมงเช้า",
+   "si": "උදේ හයේ කැෆේ එක"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16040,7 +16107,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "PR dari Sang Pemilik",
    "pt": "A Lição do Mestre",
    "my": "မာစတာရဲ့ အိမ်စာ",
-   "th": "การบ้านของมาสเตอร์"
+   "th": "การบ้านของมาสเตอร์",
+   "si": "මාස්ටර්ගේ ගෙදර වැඩ"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16084,7 +16152,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Pagi Milik Nam",
    "pt": "A manhã de Nam",
    "my": "နမ်ရဲ့ မနက်",
-   "th": "เช้าของนัม"
+   "th": "เช้าของนัม",
+   "si": "නම්ගේ උදෑසන"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16128,7 +16197,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Saudagar dalam Mimpi",
    "pt": "O Mercador do Sonho",
    "my": "အိပ်မက်ထဲက ကုန်သည်",
-   "th": "พ่อค้าในความฝัน"
+   "th": "พ่อค้าในความฝัน",
+   "si": "හීනයේ වෙළෙන්දා"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16172,7 +16242,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Toko yang Runtuh",
    "pt": "A Loja Arruinada",
    "my": "ပြိုလဲသွားတဲ့ ဆိုင်",
-   "th": "ร้านที่ล่มสลาย"
+   "th": "ร้านที่ล่มสลาย",
+   "si": "කඩාවැටුණු කඩේ"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16216,7 +16287,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Tungku Shigaraki",
    "pt": "O Forno de Shigaraki",
    "my": "ရှီဂါရာကီ မီးဖို",
-   "th": "เตาเผาชิงะรากิ"
+   "th": "เตาเผาชิงะรากิ",
+   "si": "ෂිගරකි පෝරණුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16260,7 +16332,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Lonceng Nenek Hoa",
    "pt": "O Sino da Dona Hoa",
    "my": "ဟွာ အဖွားရဲ့ ခေါင်းလောင်း",
-   "th": "ระฆังของคุณยายฮวา"
+   "th": "ระฆังของคุณยายฮวา",
+   "si": "හෝවා නෝනාගේ සීනුව"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16304,7 +16377,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Mencuci Piring untuk Mencuci Piring",
    "pt": "Lavar Pratos para Lavar Pratos",
    "my": "ပန်းကန်ဆေးဖို့ ပန်းကန်ဆေးခြင်း",
-   "th": "ล้างจานเพื่อล้างจาน"
+   "th": "ล้างจานเพื่อล้างจาน",
+   "si": "පිඟන් හෝදන්න පිඟන් හෝදනවා"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16348,7 +16422,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Awan Tidak Mati",
    "pt": "A Nuvem Não Morre",
    "my": "တိမ်တွေ မသေဘူး",
-   "th": "เมฆไม่ตาย"
+   "th": "เมฆไม่ตาย",
+   "si": "වලාකුළ මැරෙන්නේ නැහැ"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16377,6 +16452,270 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/life-hana-3/chapter.mp3",
    "durationSec": 272.86
+  }
+ },
+ {
+  "id": "life-jikan-1",
+  "titles": {
+   "vi": "Sổ chi tiêu thời gian",
+   "en": "The Time Budget",
+   "zh-Hans": "时间的账本",
+   "zh-Hant": "時間的帳本",
+   "ko": "시간 가계부",
+   "tl": "Ang Talaan ng Oras",
+   "ne": "समयको हिसाबकिताब",
+   "id": "Buku Kas Waktu",
+   "pt": "O Orçamento do Tempo",
+   "my": "အချိန်စာရင်း",
+   "th": "บัญชีรายจ่ายของเวลา"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 1
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-1/chapter.mp3",
+   "durationSec": 260.42
+  }
+ },
+ {
+  "id": "life-jikan-2",
+  "titles": {
+   "vi": "Can đảm để từ chối",
+   "en": "The Courage to Say No",
+   "zh-Hans": "拒绝的勇气",
+   "zh-Hant": "拒絕的勇氣",
+   "ko": "거절할 용기",
+   "tl": "Ang Tapang na Tumanggi",
+   "ne": "अस्वीकार गर्ने साहस",
+   "id": "Berani Menolak",
+   "pt": "A Coragem de Dizer Não",
+   "my": "ငြင်းရဲတဲ့ သတ္တိ",
+   "th": "กล้าที่จะปฏิเสธ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 2
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-2/chapter.mp3",
+   "durationSec": 275.47
+  }
+ },
+ {
+  "id": "life-jikan-3",
+  "titles": {
+   "vi": "Một tiếng để thảnh thơi",
+   "en": "The Empty Hour",
+   "zh-Hans": "留白的一小时",
+   "zh-Hant": "留白的一小時",
+   "ko": "여백의 한 시간",
+   "tl": "Ang Bakanteng Isang Oras",
+   "ne": "खाली एक घण्टा",
+   "id": "Satu Jam yang Lapang",
+   "pt": "A Hora em Branco",
+   "my": "လွတ်လပ်တဲ့ တစ်နာရီ",
+   "th": "หนึ่งชั่วโมงที่ว่างไว้"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 3
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-3/chapter.mp3",
+   "durationSec": 280.73
+  }
+ },
+ {
+  "id": "life-chie-1",
+  "titles": {
+   "vi": "Đáy hồ",
+   "en": "The Bottom of the Lake",
+   "zh-Hans": "湖底",
+   "zh-Hant": "湖底",
+   "ko": "호수의 바닥",
+   "tl": "Ang Ilalim ng Lawa",
+   "ne": "तालको पीँध",
+   "id": "Dasar Danau",
+   "pt": "O Fundo do Lago",
+   "my": "ကန်ရဲ့ အောက်ခြေ",
+   "th": "ก้นทะเลสาบ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 1
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-1/chapter.mp3",
+   "durationSec": 258.7
+  }
+ },
+ {
+  "id": "life-chie-2",
+  "titles": {
+   "vi": "Hạt giống của suy nghĩ",
+   "en": "Seeds of Thought",
+   "zh-Hans": "思想的种子",
+   "zh-Hant": "思想的種子",
+   "ko": "생각의 씨앗",
+   "tl": "Mga Binhi ng Isip",
+   "ne": "विचारका बीउ",
+   "id": "Benih Pikiran",
+   "pt": "Sementes do Pensamento",
+   "my": "အတွေးရဲ့ မျိုးစေ့",
+   "th": "เมล็ดพันธุ์แห่งความคิด"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 2
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-2/chapter.mp3",
+   "durationSec": 261.07
+  }
+ },
+ {
+  "id": "life-chie-3",
+  "titles": {
+   "vi": "Buông tay",
+   "en": "Letting Go",
+   "zh-Hans": "放手",
+   "zh-Hant": "放手",
+   "ko": "손을 놓다",
+   "tl": "Ang Pagbitaw",
+   "ne": "हात छाड्नु",
+   "id": "Melepaskan",
+   "pt": "Soltar a Mão",
+   "my": "လက်လွှတ်ခြင်း",
+   "th": "ปล่อยมือ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-chie-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-chie",
+   "index": 3
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-chie-3/chapter.mp3",
+   "durationSec": 257.86
   }
  }
 ];
