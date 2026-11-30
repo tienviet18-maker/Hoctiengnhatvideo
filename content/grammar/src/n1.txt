@@ -2489,9 +2489,139 @@ alias: 見る・借りる・読む (khiêm nhường)
 match: 拝(見|借|読|聴|察|受)
 vi: (khiêm nhường) xem, mượn, đọc …
 en: (humble) see, borrow, read …
-vi.e: Tiền tố 拝 tạo khiêm nhường ngữ: 拝見する (xem), 拝借する (mượn), 拝読する (đọc), 拝聴する (nghe), お察しいたします.
+vi.e: Tiền tố 拝 tạo khiêm nhường ngữ: 拝見する (xem), 拝借する (mượn), 拝読する (đọc), 拝聴する (nghe).
 en.e: The prefix 拝 makes humble verbs: 拝見する (see), 拝借する (borrow), 拝読する (read), 拝聴する (listen).
 vi.n: Chỉ dùng cho hành động của mình đối với người trên.
 en.n: Only for your own actions toward a superior.
 ex: お手紙、拝読いたしました。 | Tôi đã đọc thư của ngài. | I have read your letter.
 ex: すみません、ペンを拝借してもよろしいですか。 | Xin lỗi, cho tôi mượn cây bút được không ạ? | Excuse me, may I borrow your pen?
+
+## ta-mono-dewa-nai | N1 | 〜たものではない / 〜たものじゃない
+conn: V可能形 (た) + ものではない
+alias: とても〜できない
+match: (れた|せた|けた|めた|きた)もの(では|じゃ)ない
+vi: không thể nào … nổi
+en: it's impossible to …; not fit to
+vi.e: Phủ định mạnh khả năng, chê bai: こんなまずい料理、食べられたものではない (món dở thế này thì không nuốt nổi).
+en.e: A strong, disapproving "can't": こんなまずい料理、食べられたものではない (this food is so bad it's inedible).
+vi.n: Đi với thể khả năng ở dạng た: 見られた, 聞けた, 読めた.
+en.n: Goes with a potential verb in た form: 見られた, 聞けた, 読めた.
+ex: 彼の字は汚くて、読めたものではない。 | Chữ anh ấy xấu đến mức không thể đọc nổi. | His handwriting is so messy it's unreadable.
+ex: あんな下手な歌、聞けたものじゃない。 | Hát dở như thế thì không nghe nổi. | Singing that bad is unbearable to listen to.
+
+## ni-mo-naku | N1 | 〜にもなく (柄にもなく)
+conn: N + にもなく
+alias: 〜らしくなく
+match: (柄|似合わ|年|いつ)にもなく
+vi: không giống … thường ngày, trái với …
+en: unlike one's usual self
+vi.e: Trái với tính cách, tuổi tác thường ngày: 柄にもなく緊張した (hồi hộp, chẳng giống tính tôi chút nào). いつにもなく (khác hẳn mọi khi).
+en.e: Unlike one's character or age: 柄にもなく緊張した (I got nervous, which isn't like me). いつにもなく (unusually).
+vi.n: Cố định với 柄, 年, いつ, 似合わず.
+en.n: A fixed set: 柄, 年, いつ, 似合わず.
+ex: 柄にもなく、花を買って帰った。 | Chẳng giống tính tôi chút nào, tôi mua hoa mang về. | Quite unlike me, I bought flowers on the way home.
+ex: 今日の彼は、いつにもなく静かだ。 | Hôm nay anh ấy im lặng khác hẳn mọi khi. | He's unusually quiet today.
+
+## to-iu-mono-period | N1 | 〜というもの
+conn: (khoảng thời gian) + というもの
+alias: 〜の間ずっと
+match: (年|月|週間|日|間|ここ数[^、。]{1,3})というもの
+vi: suốt … (khoảng thời gian dài)
+en: for all of … (a period)
+vi.e: Nhấn mạnh suốt khoảng thời gian đó một trạng thái kéo dài: この一週間というもの、ほとんど寝ていない (suốt cả tuần nay hầu như không ngủ).
+en.e: Stresses a state that lasted the whole period: この一週間というもの、ほとんど寝ていない (I've barely slept all week).
+vi.n: Khác てからというもの (N2). Trước là khoảng thời gian.
+en.n: Different from てからというもの (N2). A time span comes before it.
+ex: ここ三年というもの、一度も休暇を取っていない。 | Suốt ba năm nay tôi chưa nghỉ phép lần nào. | For the last three years, I haven't taken a single holiday.
+ex: この一か月というもの、雨の日が続いている。 | Suốt cả tháng nay ngày nào cũng mưa. | It's been raining day after day for a whole month.
+
+## wo-hikaete | N1 | 〜を控えて / 〜を控え
+conn: N + を控えて
+alias: 〜が近づいて
+match: を控え(て|た|)
+vi: trước thềm …, khi … sắp đến
+en: with … coming up
+vi.e: Một sự kiện quan trọng đang đến gần: 結婚式を明日に控えて、緊張している (đám cưới ngày mai rồi nên đang hồi hộp).
+en.e: An important event is near: 結婚式を明日に控えて、緊張している (with the wedding tomorrow, I'm nervous).
+vi.n: Thường: N を (thời gian) に控えて. Khác 控える nghĩa "kiềm chế".
+en.n: Often N を (time) に控えて. Different from 控える meaning "refrain".
+ex: 試験を一週間後に控えて、図書館は学生でいっぱいだ。 | Còn một tuần nữa là thi nên thư viện chật kín sinh viên. | With exams a week away, the library is full of students.
+ex: 開幕を控え、選手たちは最後の練習に励んでいる。 | Trước thềm khai mạc, các tuyển thủ đang miệt mài tập buổi cuối. | With the opening near, the players are putting in their final practice.
+
+## to-demo-iu-beki | N1 | 〜とでも言うべき / 〜とでも言おうか
+conn: N + とでも言うべき + N
+alias: 〜と言ってもいいような
+match: とでも(言|い)(うべき|おうか)
+vi: có thể gọi là …
+en: what you might call …
+vi.e: Tìm cách gọi gần đúng nhất cho điều khó diễn tả: 奇跡とでも言うべき出来事 (một sự việc có thể gọi là phép màu).
+en.e: Searching for the closest word for something hard to name: 奇跡とでも言うべき出来事 (an event you might call a miracle).
+vi.n: Văn viết. とでも言おうか mang ý ngập ngừng.
+en.n: Written. とでも言おうか sounds hesitant.
+ex: 彼の演奏は、魂の叫びとでも言うべきものだった。 | Màn trình diễn của anh ấy có thể gọi là tiếng thét của tâm hồn. | His performance was what you might call a cry from the soul.
+ex: それは、懐かしさとでも言おうか、不思議な感覚だった。 | Đó là một cảm giác lạ, có thể gọi là nỗi hoài niệm chăng. | It was a strange feeling, something like nostalgia, perhaps.
+
+## ikanaru | N1 | いかなる〜も / いかなる〜でも
+conn: いかなる + N + も / でも
+alias: どんな〜も
+match: いかなる
+vi: bất cứ … nào
+en: any … whatsoever
+vi.e: Văn viết của どんな: いかなる理由があっても、暴力は許されない (dù có bất cứ lý do gì, bạo lực cũng không được chấp nhận).
+en.e: A written どんな: いかなる理由があっても、暴力は許されない (whatever the reason, violence is not acceptable).
+vi.n: Trang trọng, văn bản, luật.
+en.n: Formal: documents and law.
+ex: いかなる困難があっても、最後まであきらめない。 | Dù có bất cứ khó khăn nào, tôi cũng không bỏ cuộc tới cùng. | Whatever difficulties arise, I won't give up.
+ex: 当社は、いかなる損害についても責任を負いません。 | Công ty không chịu trách nhiệm về bất cứ thiệt hại nào. | The company accepts no responsibility for any loss whatsoever.
+
+## mono-yara | N1 | 〜ものやら
+conn: 疑問詞 + 普通形 + ものやら
+alias: 〜だろうか (không biết)
+match: ものやら
+vi: không biết là … nữa
+en: I wonder …
+vi.e: Băn khoăn, không đoán được: 息子は今ごろどこで何をしているものやら (không biết giờ này con trai đang ở đâu làm gì nữa).
+en.e: Wondering, unable to guess: 息子は今ごろどこで何をしているものやら (I wonder where my son is and what he's doing now).
+vi.n: Đi với từ để hỏi. Hàm ý lo lắng.
+en.n: Used with a question word. Suggests worry.
+ex: この先どうなるものやら、誰にも分からない。 | Không biết từ giờ sẽ ra sao nữa, chẳng ai biết được. | Who knows what will happen from here.
+ex: いつになったら終わるものやら。 | Không biết đến bao giờ mới xong nữa. | I wonder when it'll ever be finished.
+
+## mo-ii-tokoro-da | N1 | 〜もいいところだ
+conn: N + もいいところだ
+alias: とても〜だ
+match: もいいところ
+vi: … hết mức, quá thể
+en: … in the extreme
+vi.e: Văn nói, chê bai mức độ quá đáng: 迷惑もいいところだ (phiền hết mức). 勘違いもいいところだ (hiểu lầm quá thể).
+en.e: Spoken, criticising an extreme: 迷惑もいいところだ (it's a total nuisance). 勘違いもいいところだ (a complete misunderstanding).
+vi.n: Chỉ dùng cho điều tiêu cực.
+en.n: Only for negative things.
+ex: 夜中に電話してくるなんて、非常識もいいところだ。 | Gọi điện giữa đêm thì thật thiếu ý thức quá thể. | Calling in the middle of the night is utterly inconsiderate.
+ex: 私が犯人だなんて、誤解もいいところだ。 | Bảo tôi là hung thủ thì hiểu lầm quá thể. | Saying I'm the culprit is a complete misunderstanding.
+
+## aru-nomi | N1 | 〜あるのみ
+conn: N + あるのみ
+alias: 〜だけだ
+match: あるのみ
+vi: chỉ còn … mà thôi
+en: there's nothing for it but …
+vi.e: Chỉ còn một con đường đó: あとは努力あるのみだ (giờ chỉ còn nỗ lực mà thôi). 前進あるのみ (chỉ có tiến lên).
+en.e: Only that path remains: あとは努力あるのみだ (now there's nothing but hard work). 前進あるのみ (onward is the only way).
+vi.n: Giọng quyết tâm, khẩu hiệu.
+en.n: A determined tone, used in slogans.
+ex: 目標は決まった。あとは実行あるのみだ。 | Mục tiêu đã định. Giờ chỉ còn thực hiện mà thôi. | The goal is set. Now all that's left is to act.
+ex: 失敗を恐れず、挑戦あるのみ。 | Đừng sợ thất bại, chỉ có thử thách thôi. | Don't fear failure. Just keep trying.
+
+## tomo-tsukanai | N1 | 〜とも〜ともつかない
+conn: N1 + とも + N2 + ともつかない
+alias: 〜か〜か分からない
+match: ともつかない|ともつかぬ
+vi: không rõ là … hay …
+en: neither clearly … nor …
+vi.e: Khó phân biệt là cái này hay cái kia: 冗談とも本気ともつかない口調 (giọng nói không rõ là đùa hay thật).
+en.e: Hard to tell which: 冗談とも本気ともつかない口調 (a tone that could be joking or serious).
+vi.n: Văn viết, miêu tả.
+en.n: Written and descriptive.
+ex: 彼は、笑顔とも泣き顔ともつかない表情を浮かべた。 | Anh ấy hiện lên vẻ mặt không rõ là cười hay khóc. | His face wore an expression somewhere between a smile and tears.
+ex: 男とも女ともつかない不思議な声が聞こえた。 | Tôi nghe thấy một giọng nói kỳ lạ không rõ là nam hay nữ. | I heard a strange voice that could have been a man's or a woman's.
