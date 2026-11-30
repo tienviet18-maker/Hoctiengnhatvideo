@@ -1428,3 +1428,22 @@ Nhánh `claude/bungaku-v2-batch10`. Khối đăng ký "làm lại Mai-chan + vă
 - Bài học: 〜たり〜たりする / 〜からには / 〜てならない / 〜ようになる; 〜さえ〜ば / 〜たとたん / 〜ないで / 〜てはいけない. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
 - Bìa: motif `lamp1` (cậu bé cầm đèn trên đường đêm về làng) và `lamp2` (cây treo đầy đèn bên ao). Font Zen Maru Gothic.
 - Ghi chú độ khó: kho từ JLPT xếp ランプ ở N1, nên đã thay bớt bằng 明かり/それ để giữ harder ≤12%.
+
+## Văn học Nhật v2 — đợt 11: 羅生門 (Akutagawa Ryūnosuke) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch11`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| rashomon-1 | 羅生門 (1): Người hầu dưới cổng thành | N2 | 40 | 1.565 | 5,3 phút | miễn phí |
+| rashomon-2 | 羅生門 (2): Bà lão trên lầu cổng | N2 | 54 | 2.237 | 7,4 phút | VIP |
+
+- Nguồn: Akutagawa (mất 1927; truyện in 1915). Ở Nhật đã là public domain từ 1978, trước mốc 1996 của URAA, nên cũng là public domain ở Mỹ. Claude viết lại bằng tiếng Nhật N2, bám sát cốt truyện và giữ giọng cổ của bà lão (思うた, せねば, じゃて, であろ):
+  - Tập 1: kinh đô suy tàn, người hầu bị đuổi việc ngồi trú mưa, nghĩ "chỉ còn cách làm trộm", rồi leo thang lên lầu cổng đầy xác chết.
+  - Tập 2: bà lão nhổ tóc xác chết làm tóc giả, cuộc giằng co, lý lẽ "không làm thì chết đói", người hầu lột áo bà lão rồi biến vào đêm tối. Câu kết giữ nguyên: 下人の行方は、誰も知らない。
+- Thay gói cũ `rashomon` (12 câu), ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; 下人 Neural2-C 1.0/−3; 老婆 Neural2-B 0.9/−8.
+- Bài học: 〜せいで / 〜よりほかに(しかたがない) / 〜としても / 〜からには; 〜にしたがって / 〜と同時に / 〜にちがいない / 〜ばかりではない. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `rashomon1` (cổng trong mưa chiều, người hầu ngồi bậc đá, quạ) và `rashomon2` (lầu tối, bà lão tóc bạc cầm đuốc thông, xác chết, bóng người ở đầu thang). Font Shippori Mincho B1.
+- Nội dung có xác chết và cảnh cướp áo: giữ nhẹ tay, không tả máu me; ねじたおした đổi thành おさえつけた.
+- Kiểm tra đọc/romaji: sửa 行き所 (いきどころ), 悪 (あく), からには, 心から, 見てくれるであろ qua `phrases`.

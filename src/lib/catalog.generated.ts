@@ -3827,7 +3827,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 13,
-  "cover": "/covers/rashomon.webp"
+  "cover": "/covers/rashomon.webp",
+  "hidden": true,
+  "replacedBy": "rashomon-1"
  },
  {
   "id": "visiting-a-shrine",
@@ -12785,6 +12787,68 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/lamp-2/chapter.mp3",
    "durationSec": 389.16
+  }
+ },
+ {
+  "id": "rashomon-1",
+  "titles": {
+   "vi": "La Sinh Môn (1): Người hầu dưới cổng thành",
+   "en": "Rashōmon (1): The Servant Under the Gate",
+   "zh-Hans": "罗生门（1）：城门下的家仆",
+   "zh-Hant": "羅生門（1）：城門下的家僕",
+   "ko": "라쇼몬 (1): 성문 아래의 하인",
+   "tl": "Rashōmon (1): Ang Utusan sa Ilalim ng Tarangkahan",
+   "ne": "राशोमोन (१): ढोकामुनिको नोकर",
+   "id": "Rashōmon (1): Pelayan di Bawah Gerbang",
+   "pt": "Rashōmon (1): O Servo Sob o Portão",
+   "my": "ရာရှိုမွန် (၁): တံခါးအောက်က အစေခံ",
+   "th": "ราโชมอน (1): บ่าวใต้ประตูเมือง"
+  },
+  "level": "N2",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 40,
+  "cover": "/covers/rashomon-1.webp",
+  "series": {
+   "id": "rashomon",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/rashomon-1/chapter.mp3",
+   "durationSec": 320.712
+  }
+ },
+ {
+  "id": "rashomon-2",
+  "titles": {
+   "vi": "La Sinh Môn (2): Bà lão trên lầu cổng",
+   "en": "Rashōmon (2): The Old Woman in the Tower",
+   "zh-Hans": "罗生门（2）：城楼上的老妪",
+   "zh-Hant": "羅生門（2）：城樓上的老嫗",
+   "ko": "라쇼몬 (2): 누각 위의 노파",
+   "tl": "Rashōmon (2): Ang Matandang Babae sa Tore",
+   "ne": "राशोमोन (२): बुर्जामाथिकी बुढी",
+   "id": "Rashōmon (2): Nenek di Menara Gerbang",
+   "pt": "Rashōmon (2): A Velha na Torre",
+   "my": "ရာရှိုမွန် (၂): မျှော်စင်ပေါ်က အဘွားအို",
+   "th": "ราโชมอน (2): หญิงชราบนหอประตู"
+  },
+  "level": "N2",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": false,
+  "sentenceCount": 54,
+  "cover": "/covers/rashomon-2.webp",
+  "series": {
+   "id": "rashomon",
+   "index": 2
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/rashomon-2/chapter.mp3",
+   "durationSec": 445.968
   }
  },
  {
