@@ -159,6 +159,7 @@ import video116 from "../../content/videos/shinchan-playing-with-a-flashlight.js
 import video117 from "../../content/videos/shinchan-the-script-mom-wrote.json";
 import video118 from "../../content/videos/takanotsume-the-smart-speaker-ep.json";
 import video119 from "../../content/videos/takanotsume-footprints-ep-8.json";
+import video120 from "../../content/videos/cooking3min-chawanmushi-with-ginkgo-sauce.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -1037,6 +1038,7 @@ export const VIDEOS: VideoContent[] = [
   video117 as unknown as VideoContent,
   video118 as unknown as VideoContent,
   video119 as unknown as VideoContent,
+  video120 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
