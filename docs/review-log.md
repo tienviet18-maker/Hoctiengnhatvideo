@@ -1671,3 +1671,24 @@ Nhánh `claude/maichan-v2-batch12`. Khối đăng ký "làm lại Mai-chan + vă
   - 50: cung thiên văn. Bin sợ tối, nắm chặt tay Mai; sao hiện ra, tay Bin thả lỏng. Bin tự đặt "chòm sao Bin" hình bát ramen, về nhà tìm được ngôi sao đầu tiên và từ đó không sợ tắt đèn.
 - Glossary maichan thêm 11 từ (犬, 外国, パイロット, 熱い, 文化, ステージ, 始まる, はっきり, 暗い, 電気, 北). Phrases sửa romaji/furigana: 日本語 (kuromoji đọc 語 là かたり), うちゅうの人 (kuromoji đọc じん), 土を (つち), ラーメンやさん, パンやさん, おいもほり, 赤むらさき, せーの, やきいも, ほかほか, うで, つくえ.
 - Bìa: motif `mai47`–`mai50`.
+
+## Mai-chan v2 — đợt 13: tập 51–54 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch13`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-51 | Bà ơi, sang chơi! (アリガトー！) | 40 | 790 | 2,8 phút | mai-chan-ep54-grandma-visits |
+| maichan-52 | Bin và ớt chuông (ピーマン、一つだけ) | 40 | 789 | 2,8 phút | mai-chan-ep55-school-lunch |
+| maichan-53 | Thỏ Shiro trong giày bố (シロは、どこ？) | 40 | 790 | 2,8 phút | mai-chan-ep56-class-pet |
+| maichan-54 | Buổi biểu diễn piano (ドド、ソソ、ララ、ソー) | 40 | 749 | 2,7 phút | mai-chan-ep57-piano-recital |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 51: bà ngoại từ Việt Nam sang lần đầu, ba túi to toàn đồ ăn. Ở siêu thị Mai phiên dịch. Bin làm "thầy giáo" dạy 「ありがとう」, thưởng nhãn dán hoa; hôm sau bà một mình vào tiệm bánh mì nói 「アリガトー！」. Kết: 「おばあちゃんが、いい生徒なんだよ。」
+  - 52: bữa trưa ở trường có ớt chuông. Bin và Yuki giấu vào góc khay, rồi biết các anh lớp 6 (hay chào Bin mỗi sáng) đã trồng ở trường từ mùa hè. Bin ăn một miếng: đắng nhưng hơi ngọt. Mẹ đòi nấu ớt chuông tối nay, Bin: 「一つだけだよ！」
+  - 53: thỏ Shiro của lớp về nhà Bin dịp nghỉ đông. Sáng ngày thứ ba chuồng mở, cả nhà tìm khắp nơi, cuối cùng thấy Shiro ngủ say trong giày của bố (「くさくないよ！」). Cô giáo lấy giày cũ làm giường cho Shiro.
+  - 54: buổi biểu diễn piano đầu tiên. Mai run tay, quên nốt đầu; thấy Bin ở hàng ghế trên "đàn" trên đầu gối và nhép 「ドド、ソソ、ララ、ソー」 nên nhớ ra. Sai một lần nhưng đàn đến cuối; Bin hét 「じょうずー！」.
+- Giọng phụ: 店の人 (Neural2-B, pitch −4, như tập 37) ở tập 51; お兄さん (Neural2-C, pitch +5) ở tập 52.
+- Glossary maichan thêm 11 từ (空港, 安い, 生徒, 給食, 鼻, ぐっすり, 週, ピアノ, 習う, 発表, 姉). Phrases sửa romaji/furigana: ベトナム語, 日本語, 一まい, 四人 (よにん), 冬休みの間 (あいだ), 三日目 (みっかめ), 開いていました (あいて), げんかん, くつばこ, お姉ちゃーん (kuromoji đọc あね), 一回 (いっかい).
+- Bìa: motif `mai51`–`mai54`.
