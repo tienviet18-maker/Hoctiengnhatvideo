@@ -772,6 +772,11 @@ import s_maichan55 from "../../content/stories/maichan-55.json";
 import s_maichan56 from "../../content/stories/maichan-56.json";
 import s_maichan57 from "../../content/stories/maichan-57.json";
 import s_maichan58 from "../../content/stories/maichan-58.json";
+import s_maichan59 from "../../content/stories/maichan-59.json";
+import s_maichan60 from "../../content/stories/maichan-60.json";
+import s_maichan61 from "../../content/stories/maichan-61.json";
+import s_maichan62 from "../../content/stories/maichan-62.json";
+import s_maichan63 from "../../content/stories/maichan-63.json";
 // --- hết làm lại: import ---
 import s_furusatoVnKieu1 from "../../content/stories/furusato-vn-kieu-1.json";
 import s_furusatoVnKieu2 from "../../content/stories/furusato-vn-kieu-2.json";
@@ -1688,6 +1693,11 @@ export const STORIES: StoryContent[] = [
   s_maichan56 as unknown as StoryContent,
   s_maichan57 as unknown as StoryContent,
   s_maichan58 as unknown as StoryContent,
+  s_maichan59 as unknown as StoryContent,
+  s_maichan60 as unknown as StoryContent,
+  s_maichan61 as unknown as StoryContent,
+  s_maichan62 as unknown as StoryContent,
+  s_maichan63 as unknown as StoryContent,
   // --- hết làm lại ---
   s_furusatoVnKieu1 as unknown as StoryContent,
   s_furusatoVnKieu2 as unknown as StoryContent,

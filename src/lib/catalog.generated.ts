@@ -8570,7 +8570,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep62-yuki-birthday.webp"
+  "cover": "/covers/mai-chan-ep62-yuki-birthday.webp",
+  "hidden": true,
+  "replacedBy": "maichan-59"
  },
  {
   "id": "the-gym-membership",
@@ -8609,7 +8611,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep63-baking-bread.webp"
+  "cover": "/covers/mai-chan-ep63-baking-bread.webp",
+  "hidden": true,
+  "replacedBy": "maichan-60"
  },
  {
   "id": "mai-chan-ep64-lost-in-supermarket",
@@ -8622,7 +8626,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep64-lost-in-supermarket.webp"
+  "cover": "/covers/mai-chan-ep64-lost-in-supermarket.webp",
+  "hidden": true,
+  "replacedBy": "maichan-61"
  },
  {
   "id": "the-english-class",
@@ -8661,7 +8667,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep65-cooking-dinner.webp"
+  "cover": "/covers/mai-chan-ep65-cooking-dinner.webp",
+  "hidden": true,
+  "replacedBy": "maichan-62"
  },
  {
   "id": "mai-chan-ep66-factory-tour",
@@ -8674,7 +8682,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep66-factory-tour.webp"
+  "cover": "/covers/mai-chan-ep66-factory-tour.webp",
+  "hidden": true,
+  "replacedBy": "maichan-63"
  },
  {
   "id": "the-part-time-job",
@@ -14483,6 +14493,161 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-58/chapter.mp3",
    "durationSec": 166.32
+  }
+ },
+ {
+  "id": "maichan-59",
+  "titles": {
+   "vi": "Mai-chan (59): Bữa tiệc bí mật",
+   "en": "Mai-chan (59): The Secret Party",
+   "zh-Hans": "小麦（59）：秘密派对",
+   "zh-Hant": "小麥（59）：秘密派對",
+   "ko": "마이짱 (59): 비밀 파티",
+   "tl": "Mai-chan (59): Ang Lihim na Party",
+   "ne": "माई-चान (५९): गोप्य पार्टी",
+   "id": "Mai-chan (59): Pesta Rahasia",
+   "pt": "Mai-chan (59): A Festa Secreta",
+   "my": "မိုင်ချန် (၅၉): လျှို့ဝှက် ပါတီ",
+   "th": "ไมจัง (59): ปาร์ตี้ลับ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-59.webp",
+  "series": {
+   "id": "maichan",
+   "index": 59
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-59/chapter.mp3",
+   "durationSec": 162.696
+  }
+ },
+ {
+  "id": "maichan-60",
+  "titles": {
+   "vi": "Mai-chan (60): Bánh mì con rùa",
+   "en": "Mai-chan (60): Turtle Bread",
+   "zh-Hans": "小麦（60）：乌龟面包",
+   "zh-Hant": "小麥（60）：烏龜麵包",
+   "ko": "마이짱 (60): 거북이 빵",
+   "tl": "Mai-chan (60): Tinapay na Pagong",
+   "ne": "माई-चान (६०): कछुवा पाउरोटी",
+   "id": "Mai-chan (60): Roti Kura-kura",
+   "pt": "Mai-chan (60): Pão de Tartaruga",
+   "my": "မိုင်ချန် (၆၀): လိပ်ပေါင်မုန့်",
+   "th": "ไมจัง (60): ขนมปังเต่า"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-60.webp",
+  "series": {
+   "id": "maichan",
+   "index": 60
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-60/chapter.mp3",
+   "durationSec": 167.952
+  }
+ },
+ {
+  "id": "maichan-61",
+  "titles": {
+   "vi": "Mai-chan (61): Lạc ở siêu thị",
+   "en": "Mai-chan (61): Lost in the Supermarket",
+   "zh-Hans": "小麦（61）：在超市走丢了",
+   "zh-Hant": "小麥（61）：在超市走丟了",
+   "ko": "마이짱 (61): 슈퍼에서 길을 잃다",
+   "tl": "Mai-chan (61): Naligaw sa Supermarket",
+   "ne": "माई-चान (६१): सुपरमार्केटमा हराएको",
+   "id": "Mai-chan (61): Tersesat di Supermarket",
+   "pt": "Mai-chan (61): Perdido no Supermercado",
+   "my": "မိုင်ချန် (၆၁): စူပါမားကတ်မှာ လမ်းပျောက်",
+   "th": "ไมจัง (61): หลงในซูเปอร์มาร์เก็ต"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-61.webp",
+  "series": {
+   "id": "maichan",
+   "index": 61
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-61/chapter.mp3",
+   "durationSec": 167.448
+  }
+ },
+ {
+  "id": "maichan-62",
+  "titles": {
+   "vi": "Mai-chan (62): Bữa tối cho mẹ",
+   "en": "Mai-chan (62): Dinner for Mom",
+   "zh-Hans": "小麦（62）：给妈妈的晚饭",
+   "zh-Hant": "小麥（62）：給媽媽的晚飯",
+   "ko": "마이짱 (62): 엄마를 위한 저녁",
+   "tl": "Mai-chan (62): Hapunan para kay Nanay",
+   "ne": "माई-चान (६२): आमाका लागि बेलुकाको खाना",
+   "id": "Mai-chan (62): Makan Malam untuk Ibu",
+   "pt": "Mai-chan (62): Jantar para a Mamãe",
+   "my": "မိုင်ချန် (၆၂): အမေ့အတွက် ညစာ",
+   "th": "ไมจัง (62): มื้อเย็นเพื่อแม่"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-62.webp",
+  "series": {
+   "id": "maichan",
+   "index": 62
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-62/chapter.mp3",
+   "durationSec": 167.664
+  }
+ },
+ {
+  "id": "maichan-63",
+  "titles": {
+   "vi": "Mai-chan (63): Tham quan nhà máy bánh mì",
+   "en": "Mai-chan (63): The Bread Factory Trip",
+   "zh-Hans": "小麦（63）：参观面包工厂",
+   "zh-Hant": "小麥（63）：參觀麵包工廠",
+   "ko": "마이짱 (63): 빵 공장 견학",
+   "tl": "Mai-chan (63): Pagbisita sa Pabrika ng Tinapay",
+   "ne": "माई-चान (६३): पाउरोटी कारखाना भ्रमण",
+   "id": "Mai-chan (63): Kunjungan ke Pabrik Roti",
+   "pt": "Mai-chan (63): Visita à Fábrica de Pães",
+   "my": "မိုင်ချန် (၆၃): ပေါင်မုန့်စက်ရုံ လေ့လာရေး",
+   "th": "ไมจัง (63): ทัศนศึกษาโรงงานขนมปัง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-63.webp",
+  "series": {
+   "id": "maichan",
+   "index": 63
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-63/chapter.mp3",
+   "durationSec": 169.368
   }
  },
  {
