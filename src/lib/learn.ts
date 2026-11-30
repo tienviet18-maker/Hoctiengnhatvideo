@@ -61,6 +61,8 @@ export interface Scene {
   e?: number;
   /** Truyện: audio của câu (file riêng hoặc `chapter.mp3#t=a,b`) */
   audio?: string;
+  /** Tên bài (ngôn ngữ đang dùng + en) */
+  title?: Translations;
 }
 
 export function slimTranslations(t: Translations, lang: string): Translations {

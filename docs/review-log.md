@@ -1815,3 +1815,11 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Bộ thẻ có sẵn: chip theo nhóm (Công sở, Ngữ pháp, Kính ngữ), mỗi nhóm là hàng thẻ nhỏ cuộn ngang với thanh tiến độ và nút +10; bộ hợp cấp người học đứng đầu ("Gợi ý cho bạn"), bộ đã thêm hết xuống cuối.
 - Từ đã lưu: chỉ hiện 3 từ mới nhất, "Xem tất cả" mở cả danh sách kèm ô tìm.
 - Sửa sau khi lên web (bên deploy báo): hàng bộ thẻ mở ra bị cuộn lệch, thẻ "Gợi ý cho bạn" khuất bên trái (dựng lại hàng khi thứ tự đổi, snap proximity); bấm +10 xong số thẻ đến hạn chưa cập nhật tới khi tải lại (cập nhật "bây giờ" khi số thẻ đổi).
+## 2026-11-30 — Sổ ngữ pháp N5 (đợt 1)
+
+- Trang mới `/grammar` (danh sách, tìm kiếm, lọc N5–N1) và `/grammar/<id>` (cách nối, giải thích, lỗi hay gặp, 2 ví dụ có furigana + audio TTS, cảnh thật trong truyện/video, lưu vào thẻ ôn `g:<id>`).
+- Nguồn soạn: `content/grammar/src/n5.txt` (80 mẫu, lời giải thích tự viết, không chép app khác). Bản dịch thêm: `content/grammar/tr/<lang>.tsv`.
+- Dựng: `scripts/grammar/build.mjs` (chạy trong prebuild; `--check` trong qc; `--audio` sinh `public/grammar/audio/`). Cảnh thật chỉ lấy từ nội dung miễn phí, không lộ câu VIP.
+- Chữ Nhật chen trong lời giải thích cũng có furigana (`jf`).
+- Lối vào: thẻ trên Trang chủ, tab Ôn tập, và link "Sổ ngữ pháp" trong thẻ Bài học của truyện (`src/lib/grammar-links.json`).
+- Nội dung N5 đã dịch đủ 12 ngôn ngữ (content/grammar/tr/). Còn lại: N4 → N1.
