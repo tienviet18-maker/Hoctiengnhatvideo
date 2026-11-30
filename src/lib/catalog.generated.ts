@@ -8234,7 +8234,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep50-future-dream.webp"
+  "cover": "/covers/mai-chan-ep50-future-dream.webp",
+  "hidden": true,
+  "replacedBy": "maichan-47"
  },
  {
   "id": "the-emergency-bag",
@@ -8273,7 +8275,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep51-sweet-potato.webp"
+  "cover": "/covers/mai-chan-ep51-sweet-potato.webp",
+  "hidden": true,
+  "replacedBy": "maichan-48"
  },
  {
   "id": "mai-chan-ep52-culture-festival",
@@ -8286,7 +8290,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep52-culture-festival.webp"
+  "cover": "/covers/mai-chan-ep52-culture-festival.webp",
+  "hidden": true,
+  "replacedBy": "maichan-49"
  },
  {
   "id": "the-package-redelivery",
@@ -8325,7 +8331,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep53-planetarium.webp"
+  "cover": "/covers/mai-chan-ep53-planetarium.webp",
+  "hidden": true,
+  "replacedBy": "maichan-50"
  },
  {
   "id": "mai-chan-ep54-grandma-visits",
@@ -14087,6 +14095,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-46/chapter.mp3",
    "durationSec": 163.92
+  }
+ },
+ {
+  "id": "maichan-47",
+  "titles": {
+   "vi": "Mai-chan (47): Cây cầu ngôn ngữ",
+   "en": "Mai-chan (47): A Bridge of Words",
+   "zh-Hans": "小麦（47）：语言之桥",
+   "zh-Hant": "小麥（47）：語言之橋",
+   "ko": "마이짱 (47): 말의 다리",
+   "tl": "Mai-chan (47): Tulay ng mga Salita",
+   "ne": "माई-चान (४७): शब्दहरूको पुल",
+   "id": "Mai-chan (47): Jembatan Kata-kata",
+   "pt": "Mai-chan (47): Uma Ponte de Palavras",
+   "my": "မိုင်ချန် (၄၇): စကားလုံးတံတား",
+   "th": "ไมจัง (47): สะพานแห่งภาษา"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-47.webp",
+  "series": {
+   "id": "maichan",
+   "index": 47
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-47/chapter.mp3",
+   "durationSec": 165.096
+  }
+ },
+ {
+  "id": "maichan-48",
+  "titles": {
+   "vi": "Mai-chan (48): Bốn người cùng kéo, hò dô!",
+   "en": "Mai-chan (48): All Four Pull Together!",
+   "zh-Hans": "小麦（48）：四个人一起，一二三！",
+   "zh-Hant": "小麥（48）：四個人一起，一二三！",
+   "ko": "마이짱 (48): 넷이서, 영차!",
+   "tl": "Mai-chan (48): Sabay-sabay Hila, Apat Kami!",
+   "ne": "माई-चान (४८): चारजना मिलेर, एक-दुई-तीन!",
+   "id": "Mai-chan (48): Berempat, Tarik Bersama!",
+   "pt": "Mai-chan (48): Os Quatro Puxando Juntos!",
+   "my": "မိုင်ချန် (၄၈): လေးယောက်အတူ ဆွဲကြ!",
+   "th": "ไมจัง (48): สี่คนช่วยกันดึง ฮึบ!"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-48.webp",
+  "series": {
+   "id": "maichan",
+   "index": 48
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-48/chapter.mp3",
+   "durationSec": 154.704
+  }
+ },
+ {
+  "id": "maichan-49",
+  "titles": {
+   "vi": "Mai-chan (49): Cái cây biết nói",
+   "en": "Mai-chan (49): The Tree That Spoke",
+   "zh-Hans": "小麦（49）：会说话的树",
+   "zh-Hant": "小麥（49）：會說話的樹",
+   "ko": "마이짱 (49): 말을 한 나무",
+   "tl": "Mai-chan (49): Ang Punong Nagsalita",
+   "ne": "माई-चान (४९): बोल्ने रूख",
+   "id": "Mai-chan (49): Pohon yang Berbicara",
+   "pt": "Mai-chan (49): A Árvore Que Falou",
+   "my": "မိုင်ချန် (၄၉): စကားပြောတဲ့ သစ်ပင်",
+   "th": "ไมจัง (49): ต้นไม้ที่พูดได้"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-49.webp",
+  "series": {
+   "id": "maichan",
+   "index": 49
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-49/chapter.mp3",
+   "durationSec": 165.816
+  }
+ },
+ {
+  "id": "maichan-50",
+  "titles": {
+   "vi": "Mai-chan (50): Chòm sao Bin",
+   "en": "Mai-chan (50): The Bin Constellation",
+   "zh-Hans": "小麦（50）：小斌座",
+   "zh-Hant": "小麥（50）：小斌座",
+   "ko": "마이짱 (50): 빈 별자리",
+   "tl": "Mai-chan (50): Ang Konstelasyong Bin",
+   "ne": "माई-चान (५०): बिन तारामण्डल",
+   "id": "Mai-chan (50): Rasi Bintang Bin",
+   "pt": "Mai-chan (50): A Constelação do Bin",
+   "my": "မိုင်ချန် (၅၀): ဘင်ကြယ်စု",
+   "th": "ไมจัง (50): กลุ่มดาวบิน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-50.webp",
+  "series": {
+   "id": "maichan",
+   "index": 50
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-50/chapter.mp3",
+   "durationSec": 155.064
   }
  },
  {
