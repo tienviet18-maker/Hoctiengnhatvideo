@@ -808,6 +808,9 @@ import s_furusatoKrTokki1 from "../../content/stories/furusato-kr-tokki-1.json";
 import s_furusatoVnChipheo from "../../content/stories/furusato-vn-chipheo.json";
 import s_furusatoVnTatden1 from "../../content/stories/furusato-vn-tatden-1.json";
 import s_furusatoVnTatden2 from "../../content/stories/furusato-vn-tatden-2.json";
+import v2MysteryRokuro1 from "../../content/stories/mystery-rokuro-1.json";
+import v2MysteryRokuro2 from "../../content/stories/mystery-rokuro-2.json";
+import v2MysteryChawan1 from "../../content/stories/mystery-chawan-1.json";
 // --- hết kệ ma & trinh thám: import ---
 
 // --- kệ S sách nổi tiếng (chuẩn v2): import ---
@@ -1619,6 +1622,9 @@ export const STORIES: StoryContent[] = [
   v2MysteryNisen1 as unknown as StoryContent,
   v2MysteryNisen2 as unknown as StoryContent,
   v2MysteryNisen3 as unknown as StoryContent,
+  v2MysteryRokuro1 as unknown as StoryContent,
+  v2MysteryRokuro2 as unknown as StoryContent,
+  v2MysteryChawan1 as unknown as StoryContent,
   // --- hết kệ ma & trinh thám ---
   s_worldNingyo1 as unknown as StoryContent,
   s_worldNingyo2 as unknown as StoryContent,

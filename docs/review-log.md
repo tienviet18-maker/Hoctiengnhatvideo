@@ -849,6 +849,14 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Giữ nguyên mật mã gốc: 南無阿弥陀仏 → chữ nổi → thông điệp katakana chính tả cũ. Đọc mỗi chữ thứ 9 ra ゴジヤウダン, đúng như bản gốc. Chi tiết ở `content/stories/mystery-nisen-*.qc.md`.
 - Thêm motif bìa `coin` (đã có trong `scripts/produce/cover.html` từ lô 1).
 - ID kệ còn giữ chỗ: `mystery-rokuro-*`, `mystery-chawan-*`, `mystery-garnet-*`, `mystery-dzaka-*`, `mystery-shinri-*`.
+## Kệ ma & trinh thám — lô 4 (小泉八雲「ろくろ首」「茶碗の中」) — 30/11/2026
+
+- Nhánh `claude/shelf-mystery-yakumo2`. Lô 3 (PR #76, `mystery-nisen-1..3`) đã gộp.
+- Thêm `mystery-rokuro-1` (miễn phí), `mystery-rokuro-2` (VIP), `mystery-chawan-1` (miễn phí, một tập): N3, 51/49/47 câu, audio 5:51 / 5:55. Nguồn Hearn (*Kwaidan* 1904, *Kottō* 1902), PD. 「茶碗の中」 giữ đoạn kết bỏ lửng như bản gốc.
+- Motif bìa mới trong `scripts/produce/cover.html`: `kubi` (đầu bay cổ dài) và `cup` (chén trà có khuôn mặt).
+- **Làm lại audio** `mystery-hoichi-1/2` và `mystery-nisen-3`: trước đây TTS đọc kanji thô nên đọc sai tên riêng (芳一, 阿弥陀寺, 壇ノ浦) và các chữ trong mật mã (南無阿弥陀仏, 六連銭, 「圓」「團」...). Đã thêm `tts_say` trong front matter và tạo lại audio + timing.
+- ID kệ còn giữ chỗ: `mystery-garnet-*`, `mystery-dzaka-*`, `mystery-shinri-*`.
+
 ## Văn học Nhật v2: 蜘蛛の糸 (N3), thay gói cũ — 27/11/2026
 
 - Nhánh `claude/bungaku-v2-batch3`. `kumonoito-1` (59 câu, 1.608 ký tự, harder 5,5% so với N3, audio 5,3 phút), một tập, miễn phí.
