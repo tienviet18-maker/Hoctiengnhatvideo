@@ -329,7 +329,7 @@ export default function WatchClient({
   const sceneOf = (i: number): Scene | undefined => {
     const l = lines[i];
     if (!l || !video) return undefined;
-    return { kind: "video", id: video.id, i, ja: l.ja, f: l.furigana, t: slimTranslations(l.translations, lang), yt: video.youtubeId, s: l.start, e: l.end };
+    return { kind: "video", id: video.id, i, ja: l.ja, f: l.furigana, t: slimTranslations(l.translations, lang), yt: video.youtubeId, s: l.start, e: l.end, title: slimTranslations(video.titles, lang) };
   };
   const visibleLines = preview ? lines.slice(0, FREE_VIDEO_LINES) : lines;
   const allVocab = visibleLines.flatMap((l) => l.vocab);

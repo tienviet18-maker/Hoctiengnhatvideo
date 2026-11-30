@@ -1808,3 +1808,12 @@ Còn mở (cần nội dung, không phải lỗi code):
 - **Chấm điểm nói** (`SpeakCheck`, Web Speech API ja-JP, miễn phí): điểm 0–100 so cả mặt chữ lẫn cách đọc, sao + lời khen, tô xanh/đỏ từng chữ của câu gốc (không hiện nguyên văn máy nghe để giữ luật furigana). Có ở Shadowing của video và nút "Nói thử" từng câu trong truyện.
 - Phần trang chủ (bìa banner, lịch sử) đã được #151 làm trước; bản này bỏ phần trùng, giữ bản của #151.
 - Chữ mới dịch đủ 12 ngôn ngữ. Test mới `tests/learn.test.ts` + test gộp từ đã biết. `npm run verify` xanh. Chụp kiểm 390 px: đọc truyện (tô màu, nút Đã biết), 8 lượt game, Ôn tập có cảnh gốc, video (Shadowing, Chơi).
+
+## 2026-11-30 — Sổ ngữ pháp N5 (đợt 1)
+
+- Trang mới `/grammar` (danh sách, tìm kiếm, lọc N5–N1) và `/grammar/<id>` (cách nối, giải thích, lỗi hay gặp, 2 ví dụ có furigana + audio TTS, cảnh thật trong truyện/video, lưu vào thẻ ôn `g:<id>`).
+- Nguồn soạn: `content/grammar/src/n5.txt` (80 mẫu, lời giải thích tự viết, không chép app khác). Bản dịch thêm: `content/grammar/tr/<lang>.tsv`.
+- Dựng: `scripts/grammar/build.mjs` (chạy trong prebuild; `--check` trong qc; `--audio` sinh `public/grammar/audio/`). Cảnh thật chỉ lấy từ nội dung miễn phí, không lộ câu VIP.
+- Chữ Nhật chen trong lời giải thích cũng có furigana (`jf`).
+- Lối vào: thẻ trên Trang chủ, tab Ôn tập, và link "Sổ ngữ pháp" trong thẻ Bài học của truyện (`src/lib/grammar-links.json`).
+- Còn lại: dịch nội dung N5 sang 10 ngôn ngữ còn lại (hiện dùng tiếng Anh thay thế), rồi N4 → N1.

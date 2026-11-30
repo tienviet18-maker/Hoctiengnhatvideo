@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 import { useEffect, useMemo, useState } from "react";
 import DeckShelf from "./DeckShelf";
 import ScenePlay from "../../components/ScenePlay";
@@ -182,6 +184,14 @@ export default function LibraryPage() {
         ))}
       </div>
 
+      <Link href="/grammar" className="card" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 12, textDecoration: "none", color: "inherit" }}>
+        <span aria-hidden lang="ja" style={{ width: 40, height: 40, borderRadius: 10, background: "var(--navy)", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 15, fontWeight: 800, flexShrink: 0, fontFamily: "'Noto Serif JP', serif" }}>文法</span>
+        <span style={{ flex: 1, minWidth: 0 }}>
+          <span style={{ display: "block", fontSize: 15, fontWeight: 700 }}>{ui.grammar.entry}</span>
+          <span style={{ display: "block", fontSize: 12, color: "var(--muted)", marginTop: 2, lineHeight: 1.4 }}>{ui.grammar.entryHint}</span>
+        </span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" strokeWidth="2" aria-hidden><path d="M9 6l6 6-6 6" /></svg>
+      </Link>
       {knownTotal > 0 && (
         <div className="card" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 12, padding: "12px 14px" }}>
           <span aria-hidden style={{ fontSize: 26 }}>🌱</span>

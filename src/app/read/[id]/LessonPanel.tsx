@@ -6,6 +6,8 @@ import Furigana from "../../../components/Furigana";
 import { useLang } from "../../../components/LangProvider";
 import type { FuriganaSegment, StoryContent, VocabItem } from "../../../lib/content-schema";
 import { pickText } from "../../../lib/i18n";
+import Link from "next/link";
+import GRAMMAR_LINKS from "../../../lib/grammar-links.json";
 
 /** Mọi kanji đều có furigana (quy tắc của app): hiện ruby nếu có, không thì chữ trơn. */
 function Ja({ text, segs }: { text: string; segs?: FuriganaSegment[] }) {
@@ -29,6 +31,8 @@ const card: React.CSSProperties = {
 };
 
 /** Thẻ "Bài học" của chương: từ vựng, ngữ pháp, câu hỏi nhanh (docs/ux-plan.md mục 2.5). */
+const grammarLink = (p: string): string | undefined => (GRAMMAR_LINKS as Record<string, string>)[p.replace(/[〜～\s・]/g, "").split("/")[0]];
+
 export default function LessonPanel({
   story,
   vocab,
@@ -128,6 +132,11 @@ export default function LessonPanel({
               <div key={g.pattern} style={{ ...card, padding: "12px 14px" }}>
                 <div lang="ja" className="jp" style={{ fontSize: 17, fontWeight: 700 }}><Ja text={g.pattern} segs={g.patternFurigana} /></div>
                 <div style={{ fontSize: 13.5, marginTop: 4, lineHeight: 1.55 }}>{pickText(g.meaning, lang)}</div>
+                {grammarLink(g.pattern) && (
+                  <Link href={`/grammar/${grammarLink(g.pattern)}`} style={{ display: "inline-block", marginTop: 6, fontSize: 12.5, fontWeight: 700, color: "var(--navy)" }}>
+                    📘 {ui.grammar.title} →
+                  </Link>
+                )}
                 {story.sentences[g.example] && (
                   <div style={{ marginTop: 8, fontSize: 13, color: "var(--muted)" }}>
                     <span style={{ fontSize: 11, fontWeight: 700 }}>{ui.reader.example}</span>
