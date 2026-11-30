@@ -8,6 +8,7 @@ import type { FuriganaSegment, StoryContent, VocabItem } from "../../../lib/cont
 import { pickText } from "../../../lib/i18n";
 import Link from "next/link";
 import GRAMMAR_LINKS from "../../../lib/grammar-links.json";
+import { patternKeys } from "../../../lib/grammar-keys";
 
 /** Mọi kanji đều có furigana (quy tắc của app): hiện ruby nếu có, không thì chữ trơn. */
 function Ja({ text, segs }: { text: string; segs?: FuriganaSegment[] }) {
@@ -31,7 +32,7 @@ const card: React.CSSProperties = {
 };
 
 /** Thẻ "Bài học" của chương: từ vựng, ngữ pháp, câu hỏi nhanh (docs/ux-plan.md mục 2.5). */
-const grammarLink = (p: string): string | undefined => (GRAMMAR_LINKS as Record<string, string>)[p.replace(/[〜～\s・]/g, "").split("/")[0]];
+const grammarLink = (p: string): string | undefined => patternKeys(p).map((k) => (GRAMMAR_LINKS as Record<string, string>)[k]).find(Boolean);
 
 export default function LessonPanel({
   story,

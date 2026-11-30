@@ -50,6 +50,7 @@ ex: 子どもに本を読んであげる。 | Tôi đọc sách cho con nghe. | 
 
 ## te-kureru | N4 | 〜てくれる
 conn: Vて + くれる
+alias: 〜てくれたら
 match: てくれ|でくれ
 vi: (ai đó) làm … cho mình
 en: (someone) does … for me
@@ -146,6 +147,7 @@ ex: 使ったら、そこに置いておいてください。 | Dùng xong thì 
 
 ## te-shimau | N4 | 〜てしまう / 〜ちゃう
 conn: Vて + しまう
+alias: 〜ちゃった / 〜ちゃう
 match: てしま|でしま|ちゃっ|ちゃう|じゃっ|じゃう
 vi: lỡ …, … mất rồi; làm xong hẳn
 en: to end up …; to finish completely
@@ -158,6 +160,7 @@ ex: この本、一日で読んじゃった。 | Cuốn sách này tớ đọc h
 
 ## te-miru | N4 | 〜てみる
 conn: Vて + みる
+alias: 〜てみたい / 〜てみよう / 〜てみると
 match: てみ(る|た|ま|よ|て|れ)|でみ(る|た|ま|よ|て|れ)
 vi: thử …
 en: to try … (and see)
@@ -194,6 +197,7 @@ ex: だんだん寒くなってきましたね。 | Trời dần lạnh lên r�
 
 ## te-yokatta | N4 | 〜てよかった
 conn: Vて + よかった
+alias: 〜て、よかった
 match: てよかった|でよかった|くてよかった
 vi: may mà …, thật tốt vì đã …
 en: I'm glad that …
@@ -206,6 +210,7 @@ ex: けががなくてよかった。 | May mà không bị thương. | Thank go
 
 ## te-reason | N4 | 〜て (lý do, cảm xúc)
 conn: Vて / Aくて + (cảm xúc, kết quả)
+alias: 〜くて（理由）
 match: てすみません|てごめん|くて(困|大変|うれし|悲し|眠)
 vi: vì … nên (cảm thấy) …
 en: because … (I feel …)
@@ -242,6 +247,7 @@ ex: 風邪で会社を休んだ。 | Tôi nghỉ làm vì bị cảm. | I took t
 
 ## potential | N4 | 〜られる / 〜える (thể khả năng)
 conn: V nhóm 1: 〜う → 〜える · nhóm 2: 〜る → 〜られる · する → できる · 来る → 来られる
+alias: 〜られない / 〜られる (khả năng)
 match: (読め|書け|話せ|泳げ|行け|飲め)(る|ます|ない|なか)|(食べ|見|来|起き|寝)られ(る|ます|ない|なか)
 vi: có thể …
 en: can …, be able to …
@@ -278,6 +284,7 @@ ex: 遠くで子どもたちの声が聞こえる。 | Nghe thấy tiếng trẻ
 
 ## volitional | N4 | 〜よう / 〜おう (thể ý chí)
 conn: V nhóm 1: 〜う → 〜おう · nhóm 2: 〜る → 〜よう · する → しよう · 来る → 来よう
+alias: 〜ようか
 match: (しよう|行こう|食べよう|帰ろう|見よう|やろう|始めよう|飲もう)(?!と)
 vi: … nào, cùng … đi (thể thường của ましょう)
 en: let's …; I'll … (plain form of ましょう)
@@ -302,6 +309,7 @@ ex: 今夜は早く寝ようと思っている。 | Tối nay tôi định đi n
 
 ## you-to-suru | N4 | 〜ようとする
 conn: V (thể ý chí) + とする
+alias: 〜ようとすると / 〜ようとしたら
 match: (よう|おう|こう|そう|とう|のう|ぼう|もう|ろう|ごう)と(し|する)
 vi: định …, sắp … thì; cố …
 en: to be about to …; to try to …
@@ -374,6 +382,7 @@ ex: 忘れ物をしないようにしてください。 | Xin chú ý đừng đ
 
 ## you-ni-purpose | N4 | 〜ように (để)
 conn: Vる (khả năng / tự động từ) / Vない + ように
+alias: 〜ないように
 match: (える|れる|ける|せる|てる|ない|める)ように(?!な|し|言)
 vi: để (có thể) …, để không …
 en: so that …; in order that …
@@ -410,6 +419,7 @@ ex: 明日、晴れますように。 | Mong ngày mai trời nắng. | I hope i
 
 ## tame-ni | N4 | 〜ために (mục đích)
 conn: Vる / Nの + ために
+alias: 〜ため
 match: ために|ための
 vi: để …, vì (lợi ích của) …
 en: in order to …; for the sake of …
@@ -446,6 +456,7 @@ ex: この薬を飲めば、すぐ良くなりますよ。 | Uống thuốc này
 
 ## tara | N4 | 〜たら
 conn: Vた / Aかった / Nだった + ら
+alias: もし〜たら
 match: (たら|だら)(?!い)
 vi: nếu …; khi … xong thì …
 en: if …; when … (has happened)
@@ -458,6 +469,7 @@ ex: もし宝くじが当たったら、何をしますか。 | Nếu trúng x�
 
 ## to-conditional | N4 | 〜と (điều kiện tất yếu)
 conn: Vる / Vない / Aい / Nだ + と
+alias: 〜だと / 〜ていると
 match: (ると|ないと|うと|すと|くと)、
 vi: hễ … là …, cứ … thì …
 en: whenever …; if … (then always)
@@ -482,6 +494,7 @@ ex: ラーメンなら、駅前の店が一番だ。 | Nói đến ramen thì qu
 
 ## ba-ii | N4 | 〜ばいい / 〜たらいい
 conn: Vば / Vたら + いい
+alias: 〜たらいい
 match: ばいい|たらいい|ばいいの|たらいいの
 vi: chỉ cần …, nên … thì được
 en: you just need to …; what should I …?
@@ -494,6 +507,7 @@ ex: わからないときは、先生に聞けばいい。 | Khi không hiểu t
 
 ## tara-dou | N4 | 〜たらどうですか
 conn: Vた + らどうですか / らどう？
+alias: 〜たら
 match: たらどう|だらどう
 vi: … thử xem sao?, sao không …?
 en: why don't you …?
@@ -518,6 +532,7 @@ ex: あんなこと、言わなければよかった。 | Giá mà tôi đã kh�
 
 ## ta-hou-ga-ii | N4 | 〜たほうがいい / 〜ないほうがいい
 conn: Vた / Vない + ほうがいい
+alias: 〜たほうが
 match: ほうがいい|ほうがよ
 vi: nên …, không nên …
 en: you'd better …; you shouldn't …
@@ -530,6 +545,7 @@ ex: 夜遅くに一人で歩かないほうがいいです。 | Không nên đi 
 
 ## temo | N4 | 〜ても
 conn: Vて / Aくて + も · N / Aな + でも
+alias: 〜ても、〜ても / 〜くても / 何を〜ても
 match: (ても|でも)、
 vi: dù … cũng …
 en: even if …; even though …
@@ -542,6 +558,7 @@ ex: 薬を飲んでも、熱が下がらない。 | Uống thuốc rồi mà v�
 
 ## noni | N4 | 〜のに (vậy mà)
 conn: V / Aい（普通形） + のに · N / Aな + なのに
+alias: 〜なのに
 match: のに(?!使|便利|必要|役|いい)
 vi: vậy mà, thế mà …
 en: even though …; despite …
@@ -626,6 +643,7 @@ ex: まだ食べちゃだめだよ。 | Chưa được ăn đâu. | You can't ea
 
 ## passive | N4 | 〜られる (bị động)
 conn: V nhóm 1: 〜う → 〜われる · nhóm 2: 〜る → 〜られる · する → される · 来る → 来られる
+alias: 〜られる（受け身）
 match: (われ|かれ|され|たれ|まれ|ばれ|られ|がれ)(た|る|ます|まし)
 vi: bị …, được …
 en: to be …ed (passive)
@@ -686,6 +704,7 @@ ex: 飲み会で、先輩にお酒を飲まされた。 | Ở buổi nhậu tôi
 
 ## sou-looks | N4 | 〜そうだ (trông có vẻ)
 conn: Vます (bỏ ます) / Aい (bỏ い) / Aな + そうだ · いい → よさそう
+alias: 〜そう / 〜そう（な） / 〜そう (vẻ ngoài)
 match: (さ|し|き|ち|に|び|み|り|ぎ|べ|け|え|れ)そう(だ|です|な|に)|よさそう|なさそう
 vi: trông có vẻ …, sắp … đến nơi
 en: looks …; looks like it's about to …
@@ -710,6 +729,7 @@ ex: あのレストランはとても高いそうだ。 | Nghe đâu nhà hàng 
 
 ## ni-yoru-to | N4 | 〜によると / 〜によれば
 conn: N + によると
+alias: 〜によると、〜そうだ
 match: によると|によれば
 vi: theo …
 en: according to …
@@ -722,6 +742,7 @@ ex: 母の話によると、祖父は昔先生だったらしい。 | Theo lời
 
 ## you-da | N4 | 〜ようだ / 〜みたいだ
 conn: V / Aい（普通形） + ようだ · Aな + なようだ · N + のようだ (みたいだ: N / Aな + みたいだ)
+alias: 〜みたい
 match: ようです|ようだ(?!い)|みたいだ|みたいです|みたい。
 vi: hình như …, có vẻ như …
 en: it seems …; it looks like …
@@ -734,6 +755,7 @@ ex: 彼、風邪をひいたみたいだね。 | Anh ấy hình như bị cảm 
 
 ## you-na | N4 | 〜のような / 〜みたいな
 conn: N + のような N / のように V · N + みたいな N / みたいに V
+alias: 〜のように / 〜みたいに
 match: のような|のように|みたいな|みたいに
 vi: giống như …, như là …
 en: like …; such as …
@@ -758,6 +780,7 @@ ex: 今日は春らしい暖かい日ですね。 | Hôm nay là ngày ấm áp 
 
 ## kamoshirenai | N4 | 〜かもしれない
 conn: V / Aい（普通形） + かもしれない · N / Aな + かもしれない
+alias: 〜かも
 match: かもしれ|かも。|かもね
 vi: có lẽ …, không chừng …
 en: might …; maybe …
@@ -770,6 +793,7 @@ ex: あの人、どこかで会ったことがあるかも。 | Người kia kh�
 
 ## hazu | N4 | 〜はずだ
 conn: V / Aい（普通形） + はずだ · Aな + なはずだ · N + のはずだ
+alias: 〜はず / 〜はずです / 〜ば、〜はずだ
 match: はずだ|はずです|はずな|はずの
 vi: chắc chắn là …, lẽ ra …
 en: should …; is supposed to …
@@ -830,6 +854,7 @@ ex: 駅の前に「ひまわり」という喫茶店があります。 | Trướ
 
 ## tte | N4 | 〜って
 conn: N / câu + って
+alias: 〜って何 / 〜って言う / 〜なんだって
 match: って(言|聞|何|本当|。|、)
 vi: (nghe nói) …; … là (gì)
 en: they say …; (he) said …; about …
@@ -866,6 +891,7 @@ ex: 昨日何を食べたか、もう忘れた。 | Hôm qua ăn gì tôi quên 
 
 ## kana | N4 | 〜かな
 conn: V / Aい（普通形） + かな · N / Aな + かな
+alias: 〜ないかな
 match: かな(。|？|ぁ|あ)
 vi: không biết … nhỉ, … chăng
 en: I wonder …
@@ -878,6 +904,7 @@ ex: このシャツ、ちょっと大きいかな。 | Cái áo này có hơi r�
 
 ## sugiru | N4 | 〜すぎる
 conn: Vます (bỏ ます) / Aい (bỏ い) / Aな + すぎる · いい → よすぎる
+alias: 〜すぎないで
 match: すぎ(る|た|ま|て|ない)|過ぎ(る|た|ま|て)
 vi: quá …
 en: too …; over-…
@@ -914,6 +941,7 @@ ex: 母にカレーの作り方を習った。 | Tôi học mẹ cách nấu cà
 
 ## hajimeru | N4 | 〜始める
 conn: Vます (bỏ ます) + 始める
+alias: 〜はじめる
 match: (し|べ|い|み|き|り|ち|び|ぎ|え|け|め|れ)始め
 vi: bắt đầu …
 en: to start …ing
@@ -938,6 +966,7 @@ ex: みんなが食べ終わるまで待ちましょう。 | Hãy đợi đến 
 
 ## tsuzukeru | N4 | 〜続ける
 conn: Vます (bỏ ます) + 続ける
+alias: 〜つづける
 match: (し|べ|い|み|き|り|ち|び|ぎ|え|け|め|れ)続け
 vi: tiếp tục …, … mãi
 en: to keep …ing; to continue …
@@ -986,6 +1015,7 @@ ex: さっき食べたばかりなのに、もうおなかがすいた。 | Vừ
 
 ## bakari | N4 | 〜ばかり (toàn là)
 conn: N + ばかり · Vて + ばかりいる
+alias: 〜てばかりいる / 〜てばかり
 match: (て|で)ばかり|ばかり(食|飲|見|言|して)
 vi: toàn là …, chỉ toàn …
 en: nothing but …; always …ing
@@ -998,6 +1028,7 @@ ex: 文句ばかり言わないで、手伝ってよ。 | Đừng chỉ toàn k�
 
 ## aida | N4 | 〜間 / 〜間に
 conn: Vる / Vている / Nの + 間 / 間に
+alias: 〜の間
 match: 間(に|、|ずっと)|あいだ(に|、)
 vi: trong suốt lúc …; trong lúc … (thì)
 en: while …; during …
@@ -1034,6 +1065,7 @@ ex: 結婚するまでに、料理が上手になりたい。 | Trước khi cư
 
 ## mama | N4 | 〜まま
 conn: Vた / Vない / Aい / Aな / Nの + まま
+alias: 〜たまま
 match: まま
 vi: cứ để nguyên …, giữ nguyên …
 en: as it is; leaving … unchanged
@@ -1082,6 +1114,7 @@ ex: 日本語はまだ少ししか話せない。 | Tôi mới chỉ nói đư�
 
 ## mo-emphasis | N4 | 〜も (nhấn số lượng)
 conn: Số + lượng từ + も
+alias: 〜も (số lượng) / 一回も〜ない / 一つも〜ない
 match: [一二三四五六七八九十百千万何0-9０-９]+(つ|人|回|時間|日|年|杯|本|冊|枚|円|キロ)も
 vi: những …, tận …
 en: as many as …; a whole …
@@ -1130,6 +1163,7 @@ ex: クッキーを一人三枚ずつ配った。 | Tôi chia mỗi người ba 
 
 ## me-ordinal | N4 | 〜目
 conn: Số + lượng từ + 目
+alias: 〜番目
 match: (つ|回|人|日|年|番|杯|度)目
 vi: thứ …
 en: the …th (ordinal)
@@ -1214,6 +1248,7 @@ ex: 正しい答えを選びなさい。 | Hãy chọn đáp án đúng. | Choos
 
 ## koto-nominal | N4 | 〜こと (danh từ hoá)
 conn: V（普通形） + こと
+alias: 〜ことです
 match: ことが(好き|大切|大事|楽し|できな)|ことは(難し|大切)
 vi: việc …
 en: (the act of) …ing
@@ -1358,6 +1393,7 @@ ex: お名前とご住所を書いてください。 | Xin hãy viết họ tên
 
 ## toori-ni | N4 | 〜とおりに
 conn: Vる / Vた / Nの + とおりに · N + どおりに
+alias: 〜とおり / 〜のとおり
 match: とおりに|どおりに|通りに
 vi: theo đúng như …
 en: just as …; exactly as …
@@ -1406,6 +1442,7 @@ ex: 日本酒は米から作られます。 | Rượu sake được làm từ g�
 
 ## toki-tense | N4 | 〜るとき / 〜たとき
 conn: Vる + とき · Vた + とき
+alias: 〜た時 / 〜る時
 match: (る|た)とき(に|、|は)
 vi: khi (sắp) … / khi (đã) …
 en: when (before) … / when (after) …
@@ -1418,6 +1455,7 @@ ex: 家に着いたとき、もう十二時だった。 | Lúc về đến nhà 
 
 ## darou | N4 | 〜だろう / 〜でしょう？
 conn: V / Aい（普通形） + だろう · N / Aな + だろう
+alias: 〜でしょ / 〜だろうと思う
 match: だろう|でしょう？|だろ？
 vi: chắc là …; … đúng không?
 en: probably …; … right?
@@ -1430,6 +1468,7 @@ ex: ほら、言ったでしょう？ | Đấy, tớ đã nói rồi mà đúng 
 
 ## no-question | N4 | 〜の？ (câu hỏi thân mật)
 conn: V / Aい（普通形） + の？ · N / Aな + なの？
+alias: どうして〜の
 match: の？
 vi: … à?, … thế?
 en: … ? (casual question)
@@ -1475,3 +1514,373 @@ vi.n: Thường đi cùng し: 近いし、それに安い. Văn viết trang tr
 en.n: It often pairs with し: 近いし、それに安い. In formal writing use さらに.
 ex: 今日は寒い。それに、雨も降っている。 | Hôm nay lạnh. Hơn nữa trời còn mưa. | It's cold today. And it's raining too.
 ex: このアパートは駅に近いし、それに家賃も安い。 | Căn hộ này gần ga, hơn nữa tiền thuê lại rẻ. | This flat is near the station, and the rent is cheap too.
+
+## zu-ni | N4 | 〜ずに
+conn: Vない (bỏ ない) + ずに · する → せずに
+match: ずに
+vi: không … mà …, mà không …
+en: without …ing
+vi.e: Nghĩa giống ないで nhưng cứng hơn, hay gặp trong văn viết và truyện: 朝ご飯を食べずに出かけた, 何も言わずに帰った.
+en.e: Means the same as ないで but sounds more literary, common in writing and stories: 朝ご飯を食べずに出かけた, 何も言わずに帰った.
+vi.n: する thành せずに, không nói しずに: 勉強せずに試験を受けた.
+en.n: する becomes せずに, not しずに: 勉強せずに試験を受けた.
+ex: 彼は傘を持たずに出かけてしまった。 | Anh ấy ra ngoài mà không mang ô. | He went out without an umbrella.
+ex: 辞書を使わずに、この本を読んでみた。 | Tôi thử đọc cuốn sách này mà không dùng từ điển. | I tried reading this book without a dictionary.
+
+## sou-ni-naru | N4 | 〜そうになる
+conn: Vます (bỏ ます) + そうになる
+match: そうにな(る|っ|り)
+vi: suýt nữa thì …
+en: to almost …; to nearly …
+vi.e: Việc gần như đã xảy ra nhưng cuối cùng không: 階段で転びそうになった (suýt ngã ở cầu thang), 感動して泣きそうになった.
+en.e: Something almost happened but didn't: 階段で転びそうになった (I nearly fell on the stairs), 感動して泣きそうになった.
+vi.n: Thường dùng thể quá khứ そうになった. Không dùng cho việc mình chủ ý làm.
+en.n: Usually used in the past, そうになった. Not for things you do on purpose.
+ex: 電車で寝てしまって、駅を乗り過ごしそうになった。 | Tôi ngủ gật trên tàu, suýt nữa thì đi quá ga. | I dozed off on the train and nearly missed my stop.
+ex: 映画の最後で、思わず泣きそうになった。 | Đoạn cuối phim, tôi suýt bật khóc. | At the end of the film, I almost cried.
+
+## taku-naru | N4 | 〜たくなる
+conn: Vます (bỏ ます) + たくなる
+match: たくな(る|っ|り)
+vi: bỗng muốn …, thấy muốn …
+en: to start wanting to …; to feel like …ing
+vi.e: Mong muốn tự nhiên nảy ra do hoàn cảnh: 暑い日は冷たいビールが飲みたくなる, この歌を聞くと踊りたくなる.
+en.e: A wish that arises naturally from the situation: 暑い日は冷たいビールが飲みたくなる, この歌を聞くと踊りたくなる.
+vi.n: Là たい + なる. Hay đi với と hoặc たら: 写真を見たら、行きたくなった.
+en.n: It's たい + なる. Often paired with と or たら: 写真を見たら、行きたくなった.
+ex: 海の写真を見ると、旅行に行きたくなります。 | Cứ nhìn ảnh biển là tôi lại muốn đi du lịch. | Whenever I see photos of the sea, I feel like travelling.
+ex: 疲れて、全部やめたくなった。 | Mệt quá, tôi thấy muốn bỏ hết. | I was so tired I felt like quitting everything.
+
+## dewa-naku | N4 | 〜ではなく
+conn: N1 + ではなく + N2 · N1 + じゃなくて + N2
+alias: AではなくB / 〜ではなく、〜で / 〜じゃなくて
+match: ではなく|じゃなくて
+vi: không phải … mà là …
+en: not … but …
+vi.e: Phủ định một thứ để nói thứ đúng: 今日は月曜日ではなく、火曜日です. Văn nói dùng じゃなくて.
+en.e: Denies one thing to state the right one: 今日は月曜日ではなく、火曜日です. In speech use じゃなくて.
+vi.n: Đừng nhầm với くなくて / じゃなくて chỉ lý do; ở đây vế sau là điều đúng thay thế.
+en.n: Don't confuse it with the reason-giving negative; here the second part is the correct alternative.
+ex: これは塩ではなく、砂糖です。 | Đây không phải muối mà là đường. | This isn't salt, it's sugar.
+ex: 電話じゃなくて、メールで連絡してください。 | Đừng gọi điện, hãy liên lạc bằng email. | Please contact me by email, not by phone.
+
+## marude | N4 | まるで〜ようだ / みたいだ
+conn: まるで + N のよう / V・A（普通形） + よう / みたい
+alias: まるで〜ようだ / まるで〜みたい
+match: まるで
+vi: cứ như thể là …, y như …
+en: just like …; as if …
+vi.e: まるで nhấn mạnh sự so sánh: 彼女の部屋はまるでお城のようだ, まるで夢を見ているみたい.
+en.e: まるで strengthens a comparison: 彼女の部屋はまるでお城のようだ, まるで夢を見ているみたい.
+vi.n: Thực tế không phải vậy, chỉ giống thôi. Đoán thật sự thì dùng どうも〜ようだ.
+en.n: It isn't really so, it only looks like it. For a real guess use どうも〜ようだ.
+ex: 今日はまるで夏のように暑いですね。 | Hôm nay nóng y như mùa hè nhỉ. | It's as hot as summer today, isn't it?
+ex: 彼の日本語はまるで日本人みたいだ。 | Tiếng Nhật của anh ấy cứ như người Nhật. | His Japanese is just like a native speaker's.
+
+## you-ni-mieru | N4 | 〜ように見える
+conn: V / Aい（普通形） + ように見える · Aな + なように見える · N + のように見える
+match: ように見え|みたいに見え
+vi: trông như là …
+en: to look as if …; to appear …
+vi.e: Tả vẻ bề ngoài theo cảm nhận của người nhìn: 彼は疲れているように見える, あの雲は魚のように見える.
+en.e: Describes how something looks to the viewer: 彼は疲れているように見える, あの雲は魚のように見える.
+vi.n: そうだ đoán từ vẻ ngoài và hay dùng ngay lúc nói; ように見える nhấn vào "nhìn thì thấy vậy, thực tế chưa chắc".
+en.n: そうだ guesses from appearance; ように見える stresses "it looks that way, but may not be".
+ex: 彼女は若く見えるけど、もう五十歳だそうだ。 | Cô ấy trông trẻ nhưng nghe nói đã năm mươi tuổi. | She looks young, but apparently she's already fifty.
+ex: 遠くから見ると、あの岩は人の顔のように見える。 | Nhìn từ xa, tảng đá kia trông như mặt người. | From a distance, that rock looks like a human face.
+
+## ni-yotte | N4 | 〜によって (bị động: bởi ai)
+conn: N (người tạo ra) + によって + V (bị động)
+alias: 〜によって
+match: によって(書|作|建|発明|描|発見)
+vi: (được làm ra) bởi …
+en: by … (creator, in the passive)
+vi.e: Nêu người tạo ra tác phẩm, công trình trong câu bị động: この本は夏目漱石によって書かれた.
+en.e: Names the creator of a work or building in a passive sentence: この本は夏目漱石によって書かれた.
+vi.n: Với tác phẩm, phát minh, dùng によって chứ không dùng に: không nói 夏目漱石に書かれた.
+en.n: For works and inventions use によって, not に: not 夏目漱石に書かれた.
+ex: 電話はベルによって発明されました。 | Điện thoại được phát minh bởi Bell. | The telephone was invented by Bell.
+ex: このお寺は、有名な建築家によって建てられた。 | Ngôi chùa này được xây bởi một kiến trúc sư nổi tiếng. | This temple was built by a famous architect.
+
+## te-goran | N4 | 〜てごらん / 〜てみなさい
+conn: Vて + ごらん / みなさい
+alias: 〜てみなさい
+match: てごらん|でごらん|てみなさい|でみなさい
+vi: thử … xem nào (người lớn bảo trẻ)
+en: try …ing (said to a child or junior)
+vi.e: Lời bảo thân mật, nhẹ nhàng của người trên với trẻ em hay người dưới: ちょっと食べてごらん, 自分でやってみなさい.
+en.e: A warm, gentle instruction from an adult or senior to a child or junior: ちょっと食べてごらん, 自分でやってみなさい.
+vi.n: ごらん là kính ngữ của 見る nhưng ở đây chỉ dùng với người dưới. Không dùng với cấp trên.
+en.n: ごらん comes from the honorific for 見る, but here it's only used toward juniors. Never to a superior.
+ex: 空を見てごらん。きれいな虹だよ。 | Nhìn lên trời xem nào. Cầu vồng đẹp quá. | Look up at the sky. There's a beautiful rainbow.
+ex: わからなかったら、もう一度考えてみなさい。 | Nếu không hiểu thì thử nghĩ lại lần nữa xem. | If you don't understand, try thinking about it again.
+
+## te-kurete-arigatou | N4 | 〜てくれてありがとう
+conn: Vて + くれてありがとう · Vて + いただいてありがとうございます
+alias: 〜てくれて、ありがとう / 〜てくださって、ありがとうございます
+match: てくれてありがとう|でくれてありがとう|てくださってありがとう|ていただいてありがとう
+vi: cảm ơn vì đã …
+en: thank you for …ing
+vi.e: Cảm ơn ai đó vì việc họ đã làm cho mình: 来てくれてありがとう, 手伝ってくれてありがとう.
+en.e: Thanks someone for what they did for you: 来てくれてありがとう, 手伝ってくれてありがとう.
+vi.n: Lịch sự hơn: 〜てくださって、ありがとうございます. Không nói 来てありがとう (thiếu くれて).
+en.n: Politer: 〜てくださって、ありがとうございます. Don't say 来てありがとう without くれて.
+ex: 遠いところ、来てくれてありがとう。 | Cảm ơn cậu đã đến từ xa như vậy. | Thank you for coming all this way.
+ex: 話を聞いてくださって、ありがとうございました。 | Cảm ơn anh đã lắng nghe tôi. | Thank you for listening to me.
+
+## ni-niteiru | N4 | 〜に似ている
+conn: N + に似ている
+alias: 〜ににている
+match: に似て|ににて
+vi: giống …
+en: to look like …; to resemble …
+vi.e: Nói hai người, hai vật giống nhau: 娘は母親に似ている, この味は日本の料理に似ている.
+en.e: Says one person or thing resembles another: 娘は母親に似ている, この味は日本の料理に似ている.
+vi.n: Luôn dùng ている (trạng thái), không nói 母に似る khi tả sự giống hiện tại. Trước danh từ: 似ている人 hoặc 似た人.
+en.n: Use ている for the current state, not plain 似る. Before a noun: 似ている人 or 似た人.
+ex: 息子は父親によく似ています。 | Con trai rất giống bố. | My son looks a lot like his father.
+ex: この町の景色は、わたしの故郷に似ている。 | Phong cảnh thị trấn này giống quê tôi. | The scenery in this town reminds me of my hometown.
+
+## de-ippai | N4 | 〜でいっぱい
+conn: N + でいっぱい
+match: でいっぱい
+vi: đầy …, chật kín …
+en: full of …; packed with …
+vi.e: Một nơi hay một thứ đầy ắp người, đồ vật, cảm xúc: 駅は人でいっぱいだった, 胸が喜びでいっぱいです.
+en.e: A place or thing filled with people, objects or feelings: 駅は人でいっぱいだった, 胸が喜びでいっぱいです.
+vi.n: おなかがいっぱい là no bụng. いっぱい đứng một mình còn nghĩa là "nhiều": いっぱい食べた.
+en.n: おなかがいっぱい means "I'm full". On its own いっぱい also means "a lot": いっぱい食べた.
+ex: 週末の公園は家族連れでいっぱいでした。 | Công viên cuối tuần chật kín các gia đình. | The park was full of families at the weekend.
+ex: 頭の中が明日の試験のことでいっぱいだ。 | Trong đầu tôi toàn là chuyện bài thi ngày mai. | My head is full of tomorrow's exam.
+
+## to-kaite-aru | N4 | 〜と書いてある
+conn: Câu / N + と書いてある
+match: と書いてあ|と書いてい
+vi: có ghi là …
+en: it says …; it's written that …
+vi.e: Thuật lại nội dung viết trên biển báo, giấy tờ, thư: 入口に「禁煙」と書いてある.
+en.e: Reports what is written on a sign, paper or letter: 入口に「禁煙」と書いてある.
+vi.n: Hỏi "ở đây ghi gì?": ここに何と書いてありますか. Biển báo thì không dùng 言う.
+en.n: To ask what something says: ここに何と書いてありますか. For signs, don't use 言う.
+ex: この紙に、集合は九時だと書いてあります。 | Tờ giấy này ghi là tập trung lúc chín giờ. | This paper says we meet at nine.
+ex: 箱に「割れ物注意」と書いてある。 | Trên hộp có ghi "Hàng dễ vỡ". | The box says "Fragile".
+
+## soredemo | N4 | それでも
+conn: Câu 1。 + それでも + câu 2
+match: それでも
+vi: dù vậy, thế mà vẫn …
+en: even so; still
+vi.e: Nối hai câu khi kết quả không đổi dù có điều trước: 何度も失敗した。それでも、彼はあきらめなかった.
+en.e: Links two sentences when the result holds despite what came before: 何度も失敗した。それでも、彼はあきらめなかった.
+vi.n: Mạnh hơn でも ở đầu câu; nhấn ý chí kiên trì hoặc sự bất ngờ.
+en.n: Stronger than a sentence-initial でも; it stresses determination or surprise.
+ex: 雨が強くなった。それでも、試合は続いた。 | Mưa nặng hạt hơn. Dù vậy trận đấu vẫn tiếp tục. | The rain got heavier. Even so, the match went on.
+ex: 高いと思う。それでも、どうしても欲しい。 | Tôi thấy đắt. Thế mà vẫn rất muốn có. | I think it's expensive. Still, I really want it.
+
+## tokorode | N4 | ところで
+conn: ところで + câu (chuyển chủ đề)
+match: ところで、
+vi: nhân tiện, mà này
+en: by the way
+vi.e: Chuyển sang chủ đề mới trong cuộc nói chuyện: ところで、週末は何をしますか.
+en.e: Switches to a new topic in a conversation: ところで、週末は何をしますか.
+vi.n: Đừng nhầm với 〜たところで (N2, "dù có … cũng vô ích").
+en.n: Don't confuse it with 〜たところで (N2, "even if … it's no use").
+ex: ところで、この前の話はどうなりましたか。 | Mà này, chuyện hôm trước thế nào rồi? | By the way, what happened with what we talked about?
+ex: ところで、お昼はもう食べた？ | Nhân tiện, cậu ăn trưa chưa? | By the way, have you had lunch yet?
+
+## n-desu-ga | N4 | 〜んですが
+conn: V / Aい（普通形） + んですが · N / Aな + なんですが
+match: んですが|んですけど|のですが
+vi: … (rào đón trước khi nhờ, hỏi)
+en: … (softening lead-in before a request or question)
+vi.e: Nêu hoàn cảnh trước, rồi mới nhờ hay hỏi, rất tự nhiên và lịch sự: 道がわからないんですが、教えていただけませんか.
+en.e: States your situation first, then asks; very natural and polite: 道がわからないんですが、教えていただけませんか.
+vi.n: Vế sau thường bị bỏ, người nghe tự hiểu: すみません、ちょっと寒いんですが…(muốn đóng cửa sổ).
+en.n: The request is often left unsaid: すみません、ちょっと寒いんですが…(hinting at closing the window).
+ex: 日本語の発音を練習したいんですが、いい方法はありますか。 | Tôi muốn luyện phát âm tiếng Nhật, có cách nào hay không ạ? | I'd like to practise Japanese pronunciation; is there a good way?
+ex: すみません、このパソコンが動かないんですけど。 | Xin lỗi, cái máy tính này không chạy ạ. | Excuse me, this computer isn't working.
+
+## deshou-ka | N4 | 〜でしょうか
+conn: V / Aい（普通形） / N / Aな + でしょうか
+match: でしょうか
+vi: … không ạ? (hỏi lịch sự, nhẹ nhàng)
+en: … I wonder? / would it be …? (polite question)
+vi.e: Hỏi mềm và lịch sự hơn ですか, hay dùng với khách, cấp trên: すみません、駅はどちらでしょうか.
+en.e: A softer, more polite question than ですか, used with customers and bosses: すみません、駅はどちらでしょうか.
+vi.n: Cũng dùng để tự hỏi khi viết: 本当にそうでしょうか (thật sự là vậy sao?).
+en.n: In writing it can also be a rhetorical question: 本当にそうでしょうか (is that really so?).
+ex: 明日の会議は何時からでしょうか。 | Cuộc họp ngày mai bắt đầu từ mấy giờ ạ? | What time does tomorrow's meeting start?
+ex: この席、空いているでしょうか。 | Chỗ này còn trống không ạ? | Might this seat be free?
+
+## no-wo | N4 | 〜のを (danh từ hoá bằng の)
+conn: V（普通形） + のを + 忘れる / 見る / 手伝う / 待つ
+match: のを(忘|見|聞|手伝|待|やめ)
+vi: (việc) …
+en: (the act of) … (with の)
+vi.e: の biến cả mệnh đề thành tân ngữ: 電気を消すのを忘れた (quên tắt đèn), 子どもが遊んでいるのを見ていた.
+en.e: の turns a whole clause into an object: 電気を消すのを忘れた (I forgot to turn off the light), 子どもが遊んでいるのを見ていた.
+vi.n: Với các động từ cảm nhận (見る, 聞く) và 待つ, 手伝う thì dùng の, không dùng こと.
+en.n: With perception verbs (見る, 聞く) and 待つ, 手伝う, use の, not こと.
+ex: 出かける前に、窓を閉めるのを忘れないでね。 | Trước khi ra ngoài đừng quên đóng cửa sổ nhé. | Don't forget to close the window before you go out.
+ex: 母が料理を作るのを手伝いました。 | Tôi đã giúp mẹ nấu ăn. | I helped my mother cook.
+
+## to-iu-koto | N4 | 〜ということだ
+conn: Câu（普通形） + ということだ / ということは
+match: ということ
+vi: nghe nói là …; tức là …
+en: I hear that …; that means …
+vi.e: Truyền đạt thông tin (明日は休みだということです) hoặc kết luận ý nghĩa (つまり、来ないということ？).
+en.e: Passes on information (明日は休みだということです) or draws a conclusion (つまり、来ないということ？).
+vi.n: Nghĩa "nghe nói" gần với そうだ nhưng trang trọng hơn, hay dùng trong thông báo, tin tức.
+en.n: The "I hear" meaning is close to そうだ but more formal, common in announcements and news.
+ex: 部長は今日、会社に戻らないということです。 | Nghe nói hôm nay trưởng phòng không quay lại công ty. | I'm told the manager won't be back at the office today.
+ex: 返事がないということは、忙しいということだろう。 | Không trả lời tức là chắc đang bận. | No reply probably means they're busy.
+
+## to-itte-ita | N4 | 〜と言っていた
+conn: Câu（普通形） + と言っていた
+match: と言っていた|と言ってた|と言っていました
+vi: (ai đó) đã nói là …
+en: (someone) said that …
+vi.e: Truyền lại lời người khác đã nói: 田中さんは明日来ないと言っていました.
+en.e: Passes on what someone else said: 田中さんは明日来ないと言っていました.
+vi.n: Nhờ chuyển lời: 〜と伝えてください (hãy nói lại với … là …). Văn nói thân mật: 〜って言ってた.
+en.n: To ask someone to pass a message on: 〜と伝えてください. Casual: 〜って言ってた.
+ex: 母が、今日は晩ご飯がいらないと言っていました。 | Mẹ tôi nói là hôm nay không cần cơm tối. | My mother said she doesn't need dinner tonight.
+ex: 先生が、テストは来週だと言っていたよ。 | Thầy nói bài kiểm tra là tuần sau đấy. | The teacher said the test is next week.
+
+## kashira | N4 | 〜かしら
+conn: V / Aい（普通形） / N / Aな + かしら
+match: かしら
+vi: không biết … nhỉ (giọng nữ)
+en: I wonder … (feminine)
+vi.e: Giống かな, tự hỏi nhẹ nhàng, nhưng mang giọng nữ, hơi cổ điển: 明日は晴れるかしら.
+en.e: Like かな, a gentle wondering, but with a feminine, slightly old-fashioned tone: 明日は晴れるかしら.
+vi.n: Hay gặp trong truyện, phim với nhân vật nữ lớn tuổi hoặc tiểu thư. Ngày nay giới trẻ chủ yếu dùng かな.
+en.n: You'll hear it from older women or refined characters in stories and films. Young people mostly use かな.
+ex: あの人、どこへ行ったのかしら。 | Không biết người đó đi đâu rồi nhỉ. | I wonder where that person went.
+ex: このドレス、わたしに似合うかしら。 | Không biết bộ váy này có hợp với tôi không nhỉ. | I wonder if this dress suits me.
+
+## shuujoshi | N4 | 〜わ / 〜ぞ / 〜ぜ / 〜さ (trợ từ cuối câu)
+conn: Câu（普通形） + わ / ぞ / ぜ / さ
+match: (くぞ|るぞ|だぜ|るぜ|行くわ|いいわ)(。|！)
+vi: (sắc thái cuối câu trong hội thoại)
+en: sentence-final particles (casual tone)
+vi.e: Thêm sắc thái cho câu nói: わ (giọng nữ, nhẹ nhàng; ở Kansai cả nam cũng dùng), ぞ và ぜ (giọng nam, mạnh mẽ), さ (tự nhiên, xuề xoà). Gặp rất nhiều trong anime, phim.
+en.e: They add tone: わ (soft, feminine; in Kansai men use it too), ぞ and ぜ (strong, masculine), さ (casual, offhand). Very common in anime and films.
+vi.n: Đừng tự dùng ぞ, ぜ với người lạ hay cấp trên, nghe thô. Hiểu được khi xem phim là đủ.
+en.n: Don't use ぞ or ぜ with strangers or superiors; they sound rough. Understanding them in films is enough.
+ex: よし、行くぞ！ | Được, đi thôi! | Right, let's go!
+ex: わたしも一緒に行くわ。 | Em cũng đi cùng nhé. | I'll come with you too.
+
+## te-irassharu | N4 | 〜ていらっしゃる / 〜ております
+conn: Vて + いらっしゃる (tôn kính) · Vて + おります (khiêm nhường)
+match: ていらっしゃ|でいらっしゃ|ております|でおります
+vi: đang … (kính ngữ của ている)
+en: is …ing (honorific / humble ている)
+vi.e: ている của người trên thành ていらっしゃる: 社長は今、電話をしていらっしゃいます. ている của mình khi nói lịch sự thành ております: 東京に住んでおります.
+en.e: A superior's ている becomes ていらっしゃる: 社長は今、電話をしていらっしゃいます. Your own ている in polite speech becomes ております: 東京に住んでおります.
+vi.n: Thông báo nơi công cộng rất hay dùng ております: 本日は休業しております.
+en.n: Public notices often use ております: 本日は休業しております.
+ex: 先生は研究室で待っていらっしゃいます。 | Thầy đang đợi ở phòng nghiên cứu ạ. | The professor is waiting in the lab.
+ex: ご連絡をお待ちしております。 | Chúng tôi xin chờ liên lạc của quý khách. | We look forward to hearing from you.
+
+## jidoushi-tadoushi | N4 | 自動詞・他動詞 (tự động từ, tha động từ)
+conn: N + が + tự động từ (開く) · N + を + tha động từ (開ける)
+match: (が開く|を開ける|が閉ま|を閉め|が始ま|を始め|が止ま|を止め|が消え|を消し|が付い|を付け)
+vi: cặp tự động từ và tha động từ
+en: intransitive / transitive verb pairs
+vi.e: Nhiều động từ đi theo cặp: tự động từ (việc tự xảy ra, đi với が): ドアが開く; tha động từ (có người làm, đi với を): ドアを開ける. Ví dụ: 始まる / 始める, 消える / 消す, 止まる / 止める.
+en.e: Many verbs come in pairs: intransitive (it happens by itself, with が): ドアが開く; transitive (someone does it, with を): ドアを開ける. E.g. 始まる / 始める, 消える / 消す, 止まる / 止める.
+vi.n: 〜ている đi với tự động từ (ドアが開いている), 〜てある đi với tha động từ (ドアが開けてある).
+en.n: 〜ている goes with the intransitive (ドアが開いている); 〜てある with the transitive (ドアが開けてある).
+ex: 授業は九時に始まります。先生が授業を始めます。 | Buổi học bắt đầu lúc chín giờ. Thầy giáo bắt đầu buổi học. | Class starts at nine. The teacher starts the class.
+ex: 風で電気が消えた。わたしが電気を消した。 | Gió làm đèn tắt. Tôi đã tắt đèn. | The light went out in the wind. I turned off the light.
+
+## question-demo | N4 | 何でも・誰でも・いつでも
+conn: Từ để hỏi + でも
+alias: 何でも / 誰でも / いつでも / どこでも
+match: (何|なん|誰|だれ|いつ|どこ|どれ)でも
+vi: bất cứ cái gì, bất cứ ai, bất cứ lúc nào
+en: anything, anyone, any time
+vi.e: Từ để hỏi + でも nghĩa là "bất cứ … cũng được": 何でも食べます, いつでも電話してね, 誰でも参加できる.
+en.e: Question word + でも means "any … at all": 何でも食べます, いつでも電話してね, 誰でも参加できる.
+vi.n: Phân biệt: 何も〜ない (không gì cả) và 何でも (cái gì cũng được). 何か là "cái gì đó".
+en.n: Compare 何も〜ない (nothing), 何でも (anything at all) and 何か (something).
+ex: 困ったことがあったら、いつでも相談してください。 | Có chuyện gì khó khăn thì cứ bàn với tôi bất cứ lúc nào. | If you're ever in trouble, come and talk to me any time.
+ex: この店では、どれでも百円です。 | Ở cửa hàng này món nào cũng một trăm yên. | Everything in this shop is a hundred yen.
+
+## doremo | N4 | どれも・いつも・どこも (khẳng định)
+conn: Từ để hỏi + も + khẳng định
+alias: どれも / どこも / 誰も
+match: (どれ|どこ|どちら|どの[^、。]{1,4})も[^、。]{0,8}(い|だ|です)
+vi: cái nào cũng …, chỗ nào cũng …
+en: every …; all … (with a positive verb)
+vi.e: Với câu khẳng định, từ để hỏi + も nghĩa là "tất cả": どれもおいしい, 週末はどこも混んでいる.
+en.e: In a positive sentence, question word + も means "all of them": どれもおいしい, 週末はどこも混んでいる.
+vi.n: 誰も và 何も thường đi với phủ định (誰もいない). Khẳng định "mọi người" thì nói みんな.
+en.n: 誰も and 何も usually take a negative (誰もいない). For positive "everyone", say みんな.
+ex: この店のケーキはどれもおいしいです。 | Bánh ở tiệm này cái nào cũng ngon. | Every cake in this shop is delicious.
+ex: 連休中は、どこもたくさんの人で混んでいた。 | Trong kỳ nghỉ dài chỗ nào cũng đông nghịt người. | Everywhere was crowded during the long holiday.
+
+## ka-nanika | N4 | 〜か何か
+conn: N + か何か / か誰か / かどこか
+match: か何か|か誰か|かどこか
+vi: … hay cái gì đó
+en: … or something
+vi.e: Nêu ví dụ một cách mơ hồ, nhẹ nhàng: コーヒーか何か飲みませんか (uống cà phê hay gì đó không?).
+en.e: Gives a vague, soft example: コーヒーか何か飲みませんか (shall we have a coffee or something?).
+vi.n: Dùng để rủ rê, đề nghị mà không áp đặt một lựa chọn cụ thể.
+en.n: Handy for suggestions without pushing one specific choice.
+ex: 疲れたね。ジュースか何か飲もうか。 | Mệt nhỉ. Uống nước ép hay gì đó không? | I'm tired. Shall we have a juice or something?
+ex: 田中さんか誰かに聞いてみて。 | Thử hỏi anh Tanaka hay ai đó xem. | Try asking Tanaka or someone.
+
+## yaru | N4 | 〜をやる / 〜てやる
+conn: N + をやる · Vて + やる
+match: をやっ(た|て)|てやる|てやっ|でやる
+vi: cho (cây, con vật, người dưới); làm … cho
+en: to give (to plants, animals, juniors); to do … for
+vi.e: Dạng thân mật của あげる, dùng khi cho cây, con vật, hoặc người nhỏ hơn: 花に水をやる, 弟に本を読んでやった.
+en.e: A plain version of あげる, used when giving to plants, animals or juniors: 花に水をやる, 弟に本を読んでやった.
+vi.n: てやる còn mang ý thách thức, giận dữ trong anime: 絶対に勝ってやる！ (nhất định tao sẽ thắng!).
+en.n: In anime てやる also sounds defiant: 絶対に勝ってやる！ (I'll definitely win!).
+ex: 毎朝、庭の花に水をやります。 | Sáng nào tôi cũng tưới hoa trong vườn. | I water the flowers in the garden every morning.
+ex: 次は絶対に勝ってやる！ | Lần sau nhất định tao sẽ thắng! | Next time I'm definitely going to win!
+
+## teru-contraction | N4 | 〜てる / 〜てた (rút gọn của ている)
+conn: Vて + る (← ている) · Vて + た (← ていた)
+match: (って|んで|いて|して)(る|た)(?![いらな])
+vi: đang … (văn nói)
+en: is …ing (spoken short form of ている)
+vi.e: Trong hội thoại, い của ている thường bị nuốt: 何してるの？ (đang làm gì đấy?), 知ってる, 待ってた. Anime, phim dùng rất nhiều.
+en.e: In speech the い of ている is often dropped: 何してるの？ (what are you doing?), 知ってる, 待ってた. Anime and films use it constantly.
+vi.n: ておく → とく và てしまう → ちゃう cũng là kiểu rút gọn tương tự.
+en.n: ておく → とく and てしまう → ちゃう are similar contractions.
+ex: ねえ、今何してる？ | Này, đang làm gì đấy? | Hey, what are you doing right now?
+ex: ずっと待ってたんだよ。 | Tớ đợi cậu mãi đấy. | I've been waiting for you all this time.
+
+## to-ii | N4 | 〜といい / 〜といいですね
+conn: Vる / Aい / N・Aな + だ + といい
+alias: 〜といいな / 〜といいね / 〜ばいいのに
+match: といい(な|ね|です|けど)
+vi: mong là …, ước gì …
+en: I hope …; it would be nice if …
+vi.e: Bày tỏ mong muốn cho mình hoặc cho người khác: 明日晴れるといいですね, 早く元気になるといいな.
+en.e: Expresses a hope for yourself or someone else: 明日晴れるといいですね, 早く元気になるといいな.
+vi.n: Khác ばいい (chỉ cách làm). といいですね dùng để chúc người nghe: 試験に合格するといいですね.
+en.n: Not the same as ばいい (how to do something). といいですね wishes the listener well: 試験に合格するといいですね.
+ex: 旅行の日、晴れるといいですね。 | Mong ngày đi du lịch trời nắng nhỉ. | I hope it's sunny on the day of your trip.
+ex: 彼女が喜んでくれるといいな。 | Mong là cô ấy sẽ vui. | I hope she'll be happy with it.
+
+## de-ii | N4 | 〜でいい / 〜がいい
+conn: N + でいい (tạm được) · N + がいい (chọn hẳn)
+alias: 〜でいいです / 〜がいいです
+match: でいい(です|よ|。)|がいい(です|な|。)
+vi: … cũng được; … thì hơn
+en: … is fine; I'd prefer …
+vi.e: が nhấn sự lựa chọn mình thích: コーヒーがいいです (tôi muốn cà phê). で là "cái đó cũng được, không cần hơn": 水でいいです.
+en.e: が marks a real preference: コーヒーがいいです (I'd like coffee). で means "that'll do": 水でいいです.
+vi.n: Nói でいい với món người khác mời có thể nghe như miễn cưỡng; khi được mời nên nói がいい hoặc をお願いします.
+en.n: Answering an offer with でいい can sound grudging; say がいい or をお願いします instead.
+ex: 飲み物は何がいいですか。――お茶がいいです。 | Bạn muốn uống gì? – Tôi muốn trà. | What would you like to drink? – Tea, please.
+ex: 時間がないから、昼ご飯はパンでいい。 | Không có thời gian nên bữa trưa ăn bánh mì cũng được. | There's no time, so bread will do for lunch.

@@ -32,7 +32,7 @@ for (const f of readdirSync(srcDir).filter((x) => x.endsWith(".txt")).sort()) {
     const at = `${f}:${n + 1}`;
     const h = line.match(/^## ([a-z0-9-]+) \| (N[1-5]) \| (.+)$/);
     if (h) {
-      cur = { id: h[1], level: h[2], pattern: h[3].replace(/\s*\([^)]*[A-Za-zÀ-ỹ…][^)]*\)/g, "").trim(), conn: "", match: "", m: {}, e: {}, n: {}, ex: [], at };
+      cur = { id: h[1], level: h[2], pattern: h[3].replace(/\s*\([^)]*[A-Za-zÀ-ỹ…][^)]*\)/g, "").trim(), conn: "", match: "", alias: [], m: {}, e: {}, n: {}, ex: [], at };
       entries.push(cur);
       return;
     }
@@ -42,6 +42,7 @@ for (const f of readdirSync(srcDir).filter((x) => x.endsWith(".txt")).sort()) {
     const [, key, val] = kv;
     if (key === "conn") cur.conn = val;
     else if (key === "match") cur.match = val;
+    else if (key === "alias") cur.alias = val.split("/").map((s) => s.trim()).filter(Boolean);
     else if (key === "ex") {
       const [ja, vi, en] = val.split(" | ").map((s) => s.trim());
       if (!ja || !vi || !en) errors.push(`${at}: ví dụ cần "ja | vi | en"`);
@@ -106,7 +107,7 @@ for (const e of entries) {
 /* ---------- 3. furigana ---------- */
 const tok = await loadTokenizer();
 // Kuromoji hay đọc sai vài chữ trong câu ví dụ: ép cách đọc
-const FIXED = { 何時: "なんじ", 一日中: "いちにちじゅう", 世界中: "せかいじゅう", 会議中: "かいぎちゅう", 一番: "いちばん", 今日: "きょう", 明日: "あした", 昨日: "きのう", 上手: "じょうず", 下手: "へた", 一緒: "いっしょ", 大人: "おとな", 二匹: "にひき", 十分: "じゅっぷん", 一度: "いちど", 一時間: "いちじかん", 七時: "しちじ", 六時: "ろくじ", 九時: "くじ", 三時: "さんじ", 十一時: "じゅういちじ", 四月: "しがつ", 三月: "さんがつ", 来月: "らいげつ", 来週: "らいしゅう", 来年: "らいねん", 今度: "こんど", 日本語: "にほんご", 日本: "にほん", 何月: "なんがつ", 一年: "いちねん", 後: "あと", 辛: "から", 方: "ほう", が開いて: "があいて", 雨が降り: "あめがふり", 辛い物: "からいもの", 普通形: "ふつうけい", 一人: "ひとり", 開かな: "あかな", 八時: "はちじ", 八百年: "はっぴゃくねん", 夜中: "よなか", 来させる: "こさせる", 降りそう: "ふりそう", 音・: "おと・", 三時間: "さんじかん", の間: "のあいだ", る間: "るあいだ", "〜間": "〜あいだ", "+ 間": "+ あいだ", 今ご飯: "いまごはん", "/ 間に": "/ あいだに", 洗濯物: "せんたくもの", 一度も行: "いちどもい", 同じな店: "おなじなみせ", 目の角: "めのかど", 命令形: "めいれいけい", 午後: "ごご", 来られ: "こられ", 日本酒: "にほんしゅ", 米から: "こめから", 一週間: "いっしゅうかん" };
+const FIXED = { 何時: "なんじ", 一日中: "いちにちじゅう", 世界中: "せかいじゅう", 会議中: "かいぎちゅう", 一番: "いちばん", 今日: "きょう", 明日: "あした", 昨日: "きのう", 上手: "じょうず", 下手: "へた", 一緒: "いっしょ", 大人: "おとな", 二匹: "にひき", 十分: "じゅっぷん", 一度: "いちど", 一時間: "いちじかん", 七時: "しちじ", 六時: "ろくじ", 九時: "くじ", 三時: "さんじ", 十一時: "じゅういちじ", 四月: "しがつ", 三月: "さんがつ", 来月: "らいげつ", 来週: "らいしゅう", 来年: "らいねん", 今度: "こんど", 日本語: "にほんご", 日本: "にほん", 何月: "なんがつ", 一年: "いちねん", 後: "あと", 辛: "から", 方: "ほう", が開いて: "があいて", 雨が降り: "あめがふり", 辛い物: "からいもの", 普通形: "ふつうけい", 一人: "ひとり", 開かな: "あかな", 八時: "はちじ", 八百年: "はっぴゃくねん", 夜中: "よなか", 来させる: "こさせる", 降りそう: "ふりそう", 音・: "おと・", 三時間: "さんじかん", の間: "のあいだ", る間: "るあいだ", "〜間": "〜あいだ", "+ 間": "+ あいだ", 今ご飯: "いまごはん", "/ 間に": "/ あいだに", 洗濯物: "せんたくもの", 一度も行: "いちどもい", 同じな店: "おなじなみせ", 目の角: "めのかど", 命令形: "めいれいけい", 午後: "ごご", 来られ: "こられ", 日本酒: "にほんしゅ", 米から: "こめから", 一週間: "いっしゅうかん", 最後: "さいご", が開く: "があく", "(開く)": "(あく)" };
 const furi = (ja) => furigana(tok, ja, Object.fromEntries(Object.entries(FIXED).filter(([k]) => ja.includes(k) && !(k === "方" && !ja.includes("のほう")))));
 for (const e of entries) {
   const p = e.pattern.replace(/[〜～]/g, "");
@@ -132,6 +133,19 @@ for (const e of entries) {
 const hidden = JSON.parse(readFileSync(join(root, "content/hidden-stories.json"), "utf8"));
 const storyFree = (s) => s.free || s.series?.index === 1 || (!s.series && s.level === "N5");
 const norm = (p) => p.replace(/[〜～\s・]/g, "").split("/")[0];
+// Mọi cách viết của một mẫu (để nối thẻ Bài học và tra link): tách "/", bỏ chú thích trong ngoặc.
+// Giữ đồng bộ với patternKeys trong src/lib/grammar.ts.
+const patternKeys = (p) => {
+  const out = new Set();
+  for (const alt of p.split(/[/／]/)) {
+    const a = alt.replace(/[〜～\s・、，？?！!。]/g, "");
+    out.add(a.replace(/[(（][^)）]*[)）]/g, ""));
+    out.add(a.replace(/[(（]([ぁ-ん]+)[)）]/g, "$1").replace(/[(（][^)）]*[)）]/g, ""));
+  }
+  out.delete("");
+  return [...out];
+};
+const keysOf = (e) => new Set([e.pattern, ...e.alias].flatMap(patternKeys));
 const LV = { N5: 5, N4: 4, N3: 3, N2: 2, N1: 1 };
 const sources = [];
 for (const f of readdirSync(join(root, "content/stories")).filter((x) => x.endsWith(".json"))) {
@@ -158,6 +172,7 @@ function sceneOf(src, i) {
   };
 }
 for (const e of entries) {
+  e.keys = keysOf(e);
   const found = [];
   const seen = new Set();
   const add = (src, i, prio) => {
@@ -170,7 +185,7 @@ for (const e of entries) {
     found.push({ src, i, score });
   };
   for (const src of sources) {
-    for (const g of src.item.lesson?.grammarPoints ?? []) if (norm(g.pattern) === norm(e.pattern)) add(src, g.example, 1);
+    for (const g of src.item.lesson?.grammarPoints ?? []) if (patternKeys(g.pattern).some((k) => e.keys.has(k))) add(src, g.example, 1);
   }
   if (e.match) {
     const re = new RegExp(e.match);
@@ -260,7 +275,7 @@ writeFileSync(join(root, "content/grammar/built.json"), JSON.stringify(out));
 if (withAudio) writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + "\n");
 // Mẫu (đã chuẩn hoá) -> id, để thẻ "Bài học" trong truyện mở thẳng trang sổ ngữ pháp
 const links = {};
-for (const e of out) for (const alt of e.pattern.split("/")) links[norm(alt)] ??= e.id;
+for (const e of entries) for (const k of e.keys) links[k] ??= e.id;
 writeFileSync(join(root, "src/lib/grammar-links.json"), JSON.stringify(links) + "\n");
 mkdirSync(join(root, "public/grammar"), { recursive: true });
 for (const lang of LANGS) {
