@@ -7810,7 +7810,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep34-hinamatsuri.webp"
+  "cover": "/covers/mai-chan-ep34-hinamatsuri.webp",
+  "hidden": true,
+  "replacedBy": "maichan-31"
  },
  {
   "id": "the-recycle-shop",
@@ -7851,7 +7853,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep35-white-day.webp"
+  "cover": "/covers/mai-chan-ep35-white-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-32"
  },
  {
   "id": "mai-chan-ep36-hanami-picnic",
@@ -7864,7 +7868,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep36-hanami-picnic.webp"
+  "cover": "/covers/mai-chan-ep36-hanami-picnic.webp",
+  "hidden": true,
+  "replacedBy": "maichan-33"
  },
  {
   "id": "the-blood-donation",
@@ -7903,7 +7909,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep37-graduation-day.webp"
+  "cover": "/covers/mai-chan-ep37-graduation-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-34"
  },
  {
   "id": "mai-chan-ep38-new-school-year",
@@ -13559,6 +13567,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-30/chapter.mp3",
    "durationSec": 161.784
+  }
+ },
+ {
+  "id": "maichan-31",
+  "titles": {
+   "vi": "Mai-chan (31): Búp bê Hina của bà",
+   "en": "Mai-chan (31): Grandma Yamada's Hina Dolls",
+   "zh-Hans": "小麦（31）：奶奶的女儿节人偶",
+   "zh-Hant": "小麥（31）：奶奶的女兒節人偶",
+   "ko": "마이짱 (31): 할머니의 히나 인형",
+   "tl": "Mai-chan (31): Ang mga Hina Doll ni Lola",
+   "ne": "माई-चान (३१): हजुरआमाका हिना पुतली",
+   "id": "Mai-chan (31): Boneka Hina Milik Nenek",
+   "pt": "Mai-chan (31): As Bonecas Hina da Vovó",
+   "my": "မိုင်ချန် (၃၁): အဖွားရဲ့ ဟီနာ အရုပ်များ",
+   "th": "ไมจัง (31): ตุ๊กตาฮินะของคุณยาย"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-31.webp",
+  "series": {
+   "id": "maichan",
+   "index": 31
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-31/chapter.mp3",
+   "durationSec": 167.4
+  }
+ },
+ {
+  "id": "maichan-32",
+  "titles": {
+   "vi": "Mai-chan (32): Món quà đáp lễ của Bin",
+   "en": "Mai-chan (32): Bin's White Day Gift",
+   "zh-Hans": "小麦（32）：小斌的白色情人节回礼",
+   "zh-Hant": "小麥（32）：小斌的白色情人節回禮",
+   "ko": "마이짱 (32): 빈의 화이트데이 답례",
+   "tl": "Mai-chan (32): Ang Regalo ni Bin sa White Day",
+   "ne": "माई-चान (३२): बिनको ह्वाइट डे उपहार",
+   "id": "Mai-chan (32): Hadiah White Day dari Bin",
+   "pt": "Mai-chan (32): O Presente de White Day do Bin",
+   "my": "မိုင်ချန် (၃၂): ဘင်ရဲ့ ဝှိုက်ဒေး လက်ဆောင်",
+   "th": "ไมจัง (32): ของขวัญไวท์เดย์ของบิน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-32.webp",
+  "series": {
+   "id": "maichan",
+   "index": 32
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-32/chapter.mp3",
+   "durationSec": 167.208
+  }
+ },
+ {
+  "id": "maichan-33",
+  "titles": {
+   "vi": "Mai-chan (33): Ly nước có hoa anh đào",
+   "en": "Mai-chan (33): Cherry Blossom Juice",
+   "zh-Hans": "小麦（33）：飘着樱花的果汁",
+   "zh-Hant": "小麥（33）：飄著櫻花的果汁",
+   "ko": "마이짱 (33): 벚꽃 주스",
+   "tl": "Mai-chan (33): Juice na may Bulaklak ng Sakura",
+   "ne": "माई-चान (३३): फूल परेको जुस",
+   "id": "Mai-chan (33): Jus Bunga Sakura",
+   "pt": "Mai-chan (33): O Suco com Flor de Cerejeira",
+   "my": "မိုင်ချန် (၃၃): ချယ်ရီပန်း ဖျော်ရည်",
+   "th": "ไมจัง (33): น้ำผลไม้ดอกซากุระ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-33.webp",
+  "series": {
+   "id": "maichan",
+   "index": 33
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-33/chapter.mp3",
+   "durationSec": 167.232
+  }
+ },
+ {
+  "id": "maichan-34",
+  "titles": {
+   "vi": "Mai-chan (34): Phải, trái, phải!",
+   "en": "Mai-chan (34): Right, Left, Right!",
+   "zh-Hans": "小麦（34）：右、左、右！",
+   "zh-Hant": "小麥（34）：右、左、右！",
+   "ko": "마이짱 (34): 오른쪽, 왼쪽, 오른쪽!",
+   "tl": "Mai-chan (34): Kanan, Kaliwa, Kanan!",
+   "ne": "माई-चान (३४): दायाँ, बायाँ, दायाँ!",
+   "id": "Mai-chan (34): Kanan, Kiri, Kanan!",
+   "pt": "Mai-chan (34): Direita, Esquerda, Direita!",
+   "my": "မိုင်ချန် (၃၄): ညာ၊ ဘယ်၊ ညာ!",
+   "th": "ไมจัง (34): ขวา ซ้าย ขวา!"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-34.webp",
+  "series": {
+   "id": "maichan",
+   "index": 34
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-34/chapter.mp3",
+   "durationSec": 169.656
   }
  },
  {

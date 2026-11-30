@@ -1571,3 +1571,23 @@ Nhánh `claude/maichan-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn
 - Độ khó N5: tập 29 nhiều từ N3 (豆, 鬼, まく) nên gọi con quỷ là 大男 và hạn chế lặp, harder 18,6%.
 - Glossary maichan thêm 24 từ. Phrases sửa romaji/furigana: 角 (つの, không phải かく), 一歩/二歩, 一時間後, 一回 (いっかい), 三十八, かべ, はこ, おに, ふくろ, ポン.
 - Bìa: motif `mai27`–`mai30`.
+
+## Mai-chan v2 — đợt 8: tập 31–34 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch8`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-31 | Búp bê Hina của bà (おひなさま) | 40 | 791 | 2,8 phút | mai-chan-ep34-hinamatsuri |
+| maichan-32 | Món quà đáp lễ của Bin (「これ！」) | 40 | 792 | 2,8 phút | mai-chan-ep35-white-day |
+| maichan-33 | Ly nước có hoa anh đào (花のジュース) | 40 | 777 | 2,8 phút | mai-chan-ep36-hanami-picnic |
+| maichan-34 | Phải, trái, phải! (右、左、右！) | 40 | 790 | 2,8 phút | mai-chan-ep37-graduation-day |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 31: bà Yamada mời xem búp bê Hina có từ hồi bà còn nhỏ, giờ không ai xem nữa. Mai hứa năm nào cũng đến. Ăn chirashi-zushi, Mai kể Tết Trung thu rước đèn ở Việt Nam. Nghe "cất búp bê muộn thì lấy chồng muộn", sáng hôm sau Bin chạy sang giục bà cất ngay, tối lại nắm tay chị: 「お姉ちゃんは、ずっと、ここね。」
+  - 32: White Day. Bin đập heo lấy hai đồng 100 yên mua kẹo hình mèo cho Yuki, tập nói mãi, đến lúc gặp chỉ hét 「これ！」 rồi chạy trốn. Qua cửa phòng: 「チョコ、とけて、ごめんね。」 Mai: 「ビン、練習より、ずっと短かったね。」
+  - 33: ngắm hoa cùng nhà Linh. Bố đi giữ chỗ từ 6 giờ sáng rồi ngủ dang tay trên bạt xanh. Hai nhà đổi nửa cơm nắm lấy nửa bánh mì. Cánh hoa rơi vào ly nước của Bin, Linh chờ mãi, gió thổi bay tấm bạt và ly của Linh có ba cánh.
+  - 34: chị Saki lớp 6 cầm cờ vàng dẫn đoàn đi học tốt nghiệp. Mai viết thư 「いつも、ありがとう。」, nhận móc khóa hình lá cờ. Sáng hôm sau Mai tự sang đường "phải, trái, phải"; Bin hẹn tháng Tư cùng đi học (mở đường cho tập vào lớp 1).
+- Glossary maichan thêm 16 từ. Phrases sửa romaji/furigana: 一番上 (kuromoji đọc じょう), 三日 (みっか), 大きな木/木の下 (kuromoji đọc こ), ちらしずし, ちょきんばこ, 二まい, かえっこ, ふくろ, うしろ, なみだ, ぽろっと.
+- Bìa: motif `mai31`–`mai34`.
