@@ -7570,7 +7570,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep25-fire-drill.webp"
+  "cover": "/covers/mai-chan-ep25-fire-drill.webp",
+  "hidden": true,
+  "replacedBy": "maichan-23"
  },
  {
   "id": "mai-chan-ep26-picture-diary",
@@ -7583,7 +7585,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep26-picture-diary.webp"
+  "cover": "/covers/mai-chan-ep26-picture-diary.webp",
+  "hidden": true,
+  "replacedBy": "maichan-24"
  },
  {
   "id": "the-shoe-repair",
@@ -7622,7 +7626,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep27-helping-neighbor.webp"
+  "cover": "/covers/mai-chan-ep27-helping-neighbor.webp",
+  "hidden": true,
+  "replacedBy": "maichan-25"
  },
  {
   "id": "mai-chan-ep28-cooking-rice",
@@ -7635,7 +7641,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep28-cooking-rice.webp"
+  "cover": "/covers/mai-chan-ep28-cooking-rice.webp",
+  "hidden": true,
+  "replacedBy": "maichan-26"
  },
  {
   "id": "the-locked-out",
@@ -13293,6 +13301,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-22/chapter.mp3",
    "durationSec": 157.416
+  }
+ },
+ {
+  "id": "maichan-23",
+  "titles": {
+   "vi": "Mai-chan (23): Ô-ka-shi-mô!",
+   "en": "Mai-chan (23): Fire Drill: O-ka-shi-mo!",
+   "zh-Hans": "小麦（23）：火灾演习：不推不跑！",
+   "zh-Hant": "小麥（23）：火災演習：不推不跑！",
+   "ko": "마이짱 (23): 소방 훈련: 오카시모!",
+   "tl": "Mai-chan (23): Fire Drill: O-ka-shi-mo!",
+   "ne": "माई-चान (२३): आगो अभ्यास: ओ-का-शि-मो!",
+   "id": "Mai-chan (23): Latihan Kebakaran: O-ka-shi-mo!",
+   "pt": "Mai-chan (23): Simulado de Incêndio: O-ka-shi-mo!",
+   "my": "မိုင်ချန် (၂၃): မီးဘေး လေ့ကျင့်ခန်း: အို-ခ-ရှိ-မို!",
+   "th": "ไมจัง (23): ซ้อมหนีไฟ: โอะ-คะ-ชิ-โมะ!"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-23.webp",
+  "series": {
+   "id": "maichan",
+   "index": 23
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-23/chapter.mp3",
+   "durationSec": 156.576
+  }
+ },
+ {
+  "id": "maichan-24",
+  "titles": {
+   "vi": "Mai-chan (24): Cậu em trai màu vàng",
+   "en": "Mai-chan (24): My Yellow Little Brother",
+   "zh-Hans": "小麦（24）：黄色的弟弟",
+   "zh-Hant": "小麥（24）：黃色的弟弟",
+   "ko": "마이짱 (24): 노란 동생",
+   "tl": "Mai-chan (24): Ang Dilaw Kong Kapatid",
+   "ne": "माई-चान (२४): पहेँलो भाइ",
+   "id": "Mai-chan (24): Adikku yang Kuning",
+   "pt": "Mai-chan (24): Meu Irmãozinho Amarelo",
+   "my": "မိုင်ချန် (၂၄): အဝါရောင် မောင်လေး",
+   "th": "ไมจัง (24): น้องชายสีเหลือง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-24.webp",
+  "series": {
+   "id": "maichan",
+   "index": 24
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-24/chapter.mp3",
+   "durationSec": 148.992
+  }
+ },
+ {
+  "id": "maichan-25",
+  "titles": {
+   "vi": "Mai-chan (25): Chàng samurai cầm hành",
+   "en": "Mai-chan (25): The Leek Samurai",
+   "zh-Hans": "小麦（25）：大葱武士",
+   "zh-Hant": "小麥（25）：大蔥武士",
+   "ko": "마이짱 (25): 파 사무라이",
+   "tl": "Mai-chan (25): Ang Samurai na may Leeks",
+   "ne": "माई-चान (२५): प्याजको समुराई",
+   "id": "Mai-chan (25): Samurai Daun Bawang",
+   "pt": "Mai-chan (25): O Samurai do Alho-Poró",
+   "my": "မိုင်ချန် (၂၅): ကြက်သွန်မြိတ် ဆာမူရိုင်း",
+   "th": "ไมจัง (25): ซามูไรต้นหอม"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-25.webp",
+  "series": {
+   "id": "maichan",
+   "index": 25
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-25/chapter.mp3",
+   "durationSec": 164.664
+  }
+ },
+ {
+  "id": "maichan-26",
+  "titles": {
+   "vi": "Mai-chan (26): Đong nước bằng ngón tay",
+   "en": "Mai-chan (26): Measuring with a Finger",
+   "zh-Hans": "小麦（26）：用手指量水",
+   "zh-Hant": "小麥（26）：用手指量水",
+   "ko": "마이짱 (26): 손가락으로 재기",
+   "tl": "Mai-chan (26): Pagsukat gamit ang Daliri",
+   "ne": "माई-चान (२६): औंलाले नाप्ने",
+   "id": "Mai-chan (26): Mengukur dengan Jari",
+   "pt": "Mai-chan (26): Medindo com o Dedo",
+   "my": "မိုင်ချန် (၂၆): လက်ချောင်းနဲ့ တိုင်း",
+   "th": "ไมจัง (26): ตวงด้วยนิ้ว"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-26.webp",
+  "series": {
+   "id": "maichan",
+   "index": 26
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-26/chapter.mp3",
+   "durationSec": 161.208
   }
  },
  {
