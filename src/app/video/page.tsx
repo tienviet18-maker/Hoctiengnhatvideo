@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useLang } from "../../components/LangProvider";
-import { VIDEO_INDEX, formatDuration } from "../../lib/catalog.generated";
+import { RETIRED_VIDEOS, VIDEO_INDEX, formatDuration } from "../../lib/catalog.generated";
 import { SERIES, seriesOf } from "../../lib/series";
 import { pickText } from "../../lib/i18n";
 import type { JlptLevel, VideoCategory } from "../../lib/content-schema";
@@ -90,6 +90,7 @@ export default function VideoPage() {
 
   const continueVideo = useMemo(() => {
     const entries = Object.entries(progress)
+      .map(([id, p]) => [RETIRED_VIDEOS[id] ?? id, p] as const)
       .filter(([id]) => VIDEO_INDEX.some((v) => v.id === id))
       .sort((a, b) => b[1].updatedAt - a[1].updatedAt);
     if (!entries.length) return null;
