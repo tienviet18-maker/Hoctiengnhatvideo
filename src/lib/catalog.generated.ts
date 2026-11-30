@@ -8148,7 +8148,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep46-obon.webp"
+  "cover": "/covers/mai-chan-ep46-obon.webp",
+  "hidden": true,
+  "replacedBy": "maichan-43"
  },
  {
   "id": "the-secret-garden",
@@ -8174,7 +8176,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep47-summer-homework.webp"
+  "cover": "/covers/mai-chan-ep47-summer-homework.webp",
+  "hidden": true,
+  "replacedBy": "maichan-44"
  },
  {
   "id": "mai-chan-ep48-sea-trip",
@@ -8187,7 +8191,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep48-sea-trip.webp"
+  "cover": "/covers/mai-chan-ep48-sea-trip.webp",
+  "hidden": true,
+  "replacedBy": "maichan-45"
  },
  {
   "id": "a-little-princess",
@@ -8213,7 +8219,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep49-moon-viewing.webp"
+  "cover": "/covers/mai-chan-ep49-moon-viewing.webp",
+  "hidden": true,
+  "replacedBy": "maichan-46"
  },
  {
   "id": "mai-chan-ep50-future-dream",
@@ -13955,6 +13963,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-42/chapter.mp3",
    "durationSec": 155.976
+  }
+ },
+ {
+  "id": "maichan-43",
+  "titles": {
+   "vi": "Mai-chan (43): Bin nhảy múa lễ Obon",
+   "en": "Mai-chan (43): Bin's Bon Dance",
+   "zh-Hans": "小麦（43）：小斌跳盂兰盆舞",
+   "zh-Hant": "小麥（43）：小斌跳盂蘭盆舞",
+   "ko": "마이짱 (43): 빈의 본오도리",
+   "tl": "Mai-chan (43): Ang Bon Odori ni Bin",
+   "ne": "माई-चान (४३): बिनको बोन नाच",
+   "id": "Mai-chan (43): Tarian Bon Bin",
+   "pt": "Mai-chan (43): A Dança Bon do Bin",
+   "my": "မိုင်ချန် (၄၃): ဘင်ရဲ့ ဘွန်အက",
+   "th": "ไมจัง (43): บินเต้นรำบงโอโดริ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-43.webp",
+  "series": {
+   "id": "maichan",
+   "index": 43
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-43/chapter.mp3",
+   "durationSec": 172.32
+  }
+ },
+ {
+  "id": "maichan-44",
+  "titles": {
+   "vi": "Mai-chan (44): Bông hoa bìm bìm ngủ nướng",
+   "en": "Mai-chan (44): The Sleepy Morning Glory",
+   "zh-Hans": "小麦（44）：睡懒觉的牵牛花",
+   "zh-Hant": "小麥（44）：睡懶覺的牽牛花",
+   "ko": "마이짱 (44): 늦잠꾸러기 나팔꽃",
+   "tl": "Mai-chan (44): Ang Antuking Morning Glory",
+   "ne": "माई-चान (४४): निदाउने बिहानी फूल",
+   "id": "Mai-chan (44): Bunga Asagao yang Kesiangan",
+   "pt": "Mai-chan (44): A Ipomeia Dorminhoca",
+   "my": "မိုင်ချန် (၄၄): အိပ်ရေးမဝတဲ့ နံနက်ခင်းပန်း",
+   "th": "ไมจัง (44): ดอกผักบุ้งฝรั่งขี้เซา"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-44.webp",
+  "series": {
+   "id": "maichan",
+   "index": 44
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-44/chapter.mp3",
+   "durationSec": 167.088
+  }
+ },
+ {
+  "id": "maichan-45",
+  "titles": {
+   "vi": "Mai-chan (45): Dưa hấu ở đâu?",
+   "en": "Mai-chan (45): Which Way Is the Watermelon?",
+   "zh-Hans": "小麦（45）：西瓜在哪边？",
+   "zh-Hant": "小麥（45）：西瓜在哪邊？",
+   "ko": "마이짱 (45): 수박은 어느 쪽?",
+   "tl": "Mai-chan (45): Nasaan ang Pakwan?",
+   "ne": "माई-चान (४५): तरबुजा कता छ?",
+   "id": "Mai-chan (45): Semangkanya di Mana?",
+   "pt": "Mai-chan (45): Para Que Lado Está a Melancia?",
+   "my": "မိုင်ချန် (၄၅): ဖရဲသီး ဘယ်ဘက်မှာလဲ",
+   "th": "ไมจัง (45): แตงโมอยู่ทางไหน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-45.webp",
+  "series": {
+   "id": "maichan",
+   "index": 45
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-45/chapter.mp3",
+   "durationSec": 165.36
+  }
+ },
+ {
+  "id": "maichan-46",
+  "titles": {
+   "vi": "Mai-chan (46): Mười lăm viên bánh dango",
+   "en": "Mai-chan (46): Fifteen Moon Dumplings",
+   "zh-Hans": "小麦（46）：十五个赏月团子",
+   "zh-Hant": "小麥（46）：十五個賞月團子",
+   "ko": "마이짱 (46): 열다섯 개의 달맞이 경단",
+   "tl": "Mai-chan (46): Labinlimang Dango sa Buwan",
+   "ne": "माई-चान (४६): पन्ध्रवटा दाङ्गो",
+   "id": "Mai-chan (46): Lima Belas Dango Bulan",
+   "pt": "Mai-chan (46): Quinze Bolinhos da Lua",
+   "my": "မိုင်ချန် (၄၆): လပြည့်မုန့်လုံး ဆယ့်ငါးလုံး",
+   "th": "ไมจัง (46): ดังโงะสิบห้าลูก"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-46.webp",
+  "series": {
+   "id": "maichan",
+   "index": 46
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-46/chapter.mp3",
+   "durationSec": 163.92
   }
  },
  {

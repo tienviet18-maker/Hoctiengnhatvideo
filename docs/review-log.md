@@ -1631,3 +1631,23 @@ Nhánh `claude/maichan-v2-batch10`. Khối đăng ký "làm lại Mai-chan + vă
   - 42: Bin sợ nước vào mặt, nhắm mắt "úp mặt trong lòng". Thấy em bé nhỏ hơn bơi ở làn bên, Bin tự úp mặt, mở mắt thấy nước xanh lung linh. Tối về tập thổi bong bóng trong bồn tắm.
 - Glossary maichan thêm 15 từ. Phrases sửa romaji/furigana: 七日 (なのか), 二人の間 (あいだ), 雲の上, 一ぴき (いっぴき), 十一, 二十五, てるてるぼうず, なっちゃう, りんごあめ, ふくろ, 空いっぱい, ぶくぶくぶく.
 - Bìa: motif `mai39`–`mai42`.
+
+## Mai-chan v2 — đợt 11: tập 43–46 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch11`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-43 | Bin nhảy múa lễ Obon (ビンくんの、ぼんおどり) | 40 | 793 | 2,9 phút | mai-chan-ep46-obon |
+| maichan-44 | Bông hoa bìm bìm ngủ nướng (ねぼうの、あさがお) | 40 | 794 | 2,8 phút | mai-chan-ep47-summer-homework |
+| maichan-45 | Dưa hấu ở đâu? (すいかは、どっち？) | 40 | 741 | 2,8 phút | mai-chan-ep48-sea-trip |
+| maichan-46 | Mười lăm viên bánh dango (十五この、おだんご) | 40 | 785 | 2,7 phút | mai-chan-ep49-moon-viewing |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 43: hội múa Bon ở công viên. Bin múa ngược chiều mọi người; một bà cụ dạy Bin "vỗ, tiến hai, lùi một". Múa xong bà biến mất, Bin bảo bà "hơi giống bà ở Việt Nam" (dư âm nhẹ nhàng đúng tinh thần Obon).
+  - 44: nhật ký hoa bìm bìm, cả tháng chỉ vẽ lá, Bin đoán "hoa còn ngủ". Sáng cuối kỳ nghỉ ba bông tím nở, đúng lúc Mai ngủ gục trên bàn vì dồn bài tập: 「わたしも、さいごに、さいた！」
+  - 45: đi biển. Trò đập dưa hấu, cả nhà chỉ mỗi người một hướng, Bin đập trúng lâu đài cát rồi sóng cuốn đi luôn. Đến lượt Mai, Bin chỉ đường chuẩn từng bước. Về nhà vai Bin đỏ như dưa hấu.
+  - 46: ngắm trăng. Nặn 15 viên dango, Bin nặn người tuyết. Thỏ hay mèo trên mặt trăng? Bố kể Tết Trung thu ở Việt Nam với đèn ông sao; Bin ăn vụng một viên, mẹ bảo "cho trăng xem rồi thì ăn được".
+- Glossary maichan thêm 10 từ (大人, 日記, 本, ページ, 海, 回す, 東, 耳, 細い, バイバイ). Phrases sửa romaji/furigana: 入ろう (kuromoji đọc にゅう), しおの味 (kuromoji đọc み), はっぱの間 (あいだ), 十五/十五こ/十五日/十四こ, 三さつ, やぐら, あさがお, はっぱ, むらさき, さいごに, ねぼう, おだんご, すな, 食べてもいい.
+- Bìa: motif `mai43`–`mai46`.
