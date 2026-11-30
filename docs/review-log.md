@@ -1651,3 +1651,23 @@ Nhánh `claude/maichan-v2-batch11`. Khối đăng ký "làm lại Mai-chan + vă
   - 46: ngắm trăng. Nặn 15 viên dango, Bin nặn người tuyết. Thỏ hay mèo trên mặt trăng? Bố kể Tết Trung thu ở Việt Nam với đèn ông sao; Bin ăn vụng một viên, mẹ bảo "cho trăng xem rồi thì ăn được".
 - Glossary maichan thêm 10 từ (大人, 日記, 本, ページ, 海, 回す, 東, 耳, 細い, バイバイ). Phrases sửa romaji/furigana: 入ろう (kuromoji đọc にゅう), しおの味 (kuromoji đọc み), はっぱの間 (あいだ), 十五/十五こ/十五日/十四こ, 三さつ, やぐら, あさがお, はっぱ, むらさき, さいごに, ねぼう, おだんご, すな, 食べてもいい.
 - Bìa: motif `mai43`–`mai46`.
+
+## Mai-chan v2 — đợt 12: tập 47–50 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch12`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-47 | Cây cầu ngôn ngữ (ことばの、はし) | 40 | 795 | 2,8 phút | mai-chan-ep50-future-dream |
+| maichan-48 | Bốn người cùng kéo, hò dô! (四人で、せーの！) | 40 | 716 | 2,6 phút | mai-chan-ep51-sweet-potato |
+| maichan-49 | Cái cây biết nói (しゃべった木) | 40 | 782 | 2,8 phút | mai-chan-ep52-culture-festival |
+| maichan-50 | Chòm sao Bin (ビン座) | 40 | 703 | 2,6 phút | mai-chan-ep53-planetarium |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 47: bài văn "Khi em lớn lên". Mai chưa biết viết gì, Bin muốn làm "chủ tiệm ramen, phi hành gia và chó". Bà gọi video lúc Yuki sang chơi, Mai dịch cho hai người, rồi viết ước mơ làm "cây cầu ngôn ngữ".
+  - 48: đào khoai. Củ khoai to không chịu ra, Yuki, bạn bên cạnh, rồi cô giáo xếp hàng cùng kéo (mô-típ dân gian "củ cải khổng lồ"). Nướng khoai, Bin chia mãi đến khi phần mình nhỏ nhất: 「でも、いちばん、おいしい！」
+  - 49: lễ hội văn hoá. Mai đóng vai cái cây không có thoại nhưng thuộc hết lời của hoàng tử Takumi. Takumi quên lời, cái cây nhắc khẽ, chỉ Bin phát hiện: 「お姉ちゃんの木が、話した！」 Thêm giọng たくみ (Neural2-C, pitch +8).
+  - 50: cung thiên văn. Bin sợ tối, nắm chặt tay Mai; sao hiện ra, tay Bin thả lỏng. Bin tự đặt "chòm sao Bin" hình bát ramen, về nhà tìm được ngôi sao đầu tiên và từ đó không sợ tắt đèn.
+- Glossary maichan thêm 11 từ (犬, 外国, パイロット, 熱い, 文化, ステージ, 始まる, はっきり, 暗い, 電気, 北). Phrases sửa romaji/furigana: 日本語 (kuromoji đọc 語 là かたり), うちゅうの人 (kuromoji đọc じん), 土を (つち), ラーメンやさん, パンやさん, おいもほり, 赤むらさき, せーの, やきいも, ほかほか, うで, つくえ.
+- Bìa: motif `mai47`–`mai50`.
