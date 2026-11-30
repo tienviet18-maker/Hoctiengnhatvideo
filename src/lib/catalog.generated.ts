@@ -1941,6 +1941,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 121,
   "clipStart": 0,
   "clipEnd": 450
+ },
+ {
+  "id": "shinchan-the-script-mom-wrote",
+  "youtubeId": "UQCj4ejUOjg",
+  "titles": {
+   "vi": "Shin-chan: Kịch bản mẹ viết (trọn tập)",
+   "en": "Shin-chan: The script Mom wrote (full episode)",
+   "zh-Hans": "蜡笔小新：妈妈写的剧本（完整集）",
+   "zh-Hant": "蠟筆小新：媽媽寫的劇本（完整集）",
+   "ko": "짱구: 엄마가 쓴 시나리오 (전편)",
+   "tl": "Shin-chan: Ang iskrip ni Nanay (buong episode)",
+   "ne": "शिन-चान: आमाले लेखेको पटकथा (पूरा भाग)",
+   "id": "Shin-chan: Skenario tulisan Ibu (episode penuh)",
+   "pt": "Shin-chan: O roteiro da mamãe (episódio completo)",
+   "my": "ရှင်ချန်- အမေ ရေးတဲ့ ဇာတ်ညွှန်း (အပိုင်းအပြည့်)",
+   "th": "ชินจัง: บทที่แม่เขียน (เต็มตอน)"
+  },
+  "level": "N4",
+  "category": "anime",
+  "durationSec": 454,
+  "free": false,
+  "lineCount": 117,
+  "clipStart": 0,
+  "clipEnd": 440
  }
 ];
 
@@ -4040,7 +4064,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 11,
-  "cover": "/covers/hana-the-nose.webp"
+  "cover": "/covers/hana-the-nose.webp",
+  "hidden": true,
+  "replacedBy": "hana-1"
  },
  {
   "id": "sanmai-no-ofuda",
@@ -12566,6 +12592,37 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/mikan-1/chapter.mp3",
    "durationSec": 427.776
+  }
+ },
+ {
+  "id": "hana-1",
+  "titles": {
+   "vi": "Cái mũi",
+   "en": "The Nose",
+   "zh-Hans": "鼻子",
+   "zh-Hant": "鼻子",
+   "ko": "코",
+   "tl": "Ang Ilong",
+   "ne": "नाक",
+   "id": "Hidung",
+   "pt": "O Nariz",
+   "my": "နှာခေါင်း",
+   "th": "จมูก"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 79,
+  "cover": "/covers/hana-1.webp",
+  "series": {
+   "id": "hana",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/hana-1/chapter.mp3",
+   "durationSec": 496.176
   }
  },
  {

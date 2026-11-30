@@ -1319,3 +1319,18 @@ Nhánh `claude/famous-books-9`. Trọn bộ 3 tập N3, kệ `book-spirit` (bìa
 - Bìa: dòng phụ là tựa tiếng Việt ở cả 11 ngôn ngữ.
 - Giọng: Aoede kể; Yui Neural2-B 1.03/+2; ông Ravi Neural2-C 0.86/−6; chị Mori Neural2-B 1.0/−2.
 - Muse: id `life-chie-*` thuộc khối books.
+
+## Văn học Nhật v2 — đợt 7: 鼻 (Akutagawa) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| hana-1 | 鼻 (Cái mũi) | N3 | 79 | 2.446 | 8,3 phút | miễn phí (truyện một tập) |
+
+- Nguồn: 「鼻」 của Akutagawa Ryūnosuke (1916, mất 1927), public domain ở Nhật và Mỹ (xuất bản trước 1929). Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện: cái mũi năm sáu tấc, chuyện rơi vào bát cháo, soi gương, tìm người mũi dài, cách luộc và giẫm mũi, người đời cười nhiều hơn, đoạn bình "hai cảm xúc trái ngược" và cái kết mũi dài trở lại.
+- Thay gói cũ `hana-the-nose` (ẩn qua `content/hidden-stories.json`).
+- QC: TB 31,0 ký tự/câu, harder 9,4%, atLevel 30,6%.
+- Giọng: Aoede 0.88 kể; 内供 Neural2-C 0.92/−4; 弟子 Neural2-C/+3; 子ども Neural2-B 1.08/+9.
+- Bài học: 〜にちがいない / 〜ようになる / 〜のために / 〜まま; 5 câu hỏi, đáp án xoay vị trí.
+- Bìa: motif `hana` (sư mũi dài, mái chùa, chuông gió, lá thu), font Shippori Mincho B1.
