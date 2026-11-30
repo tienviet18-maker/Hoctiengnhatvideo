@@ -16717,6 +16717,138 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "src": "/audio/life-chie-3/chapter.mp3",
    "durationSec": 257.86
   }
+ },
+ {
+  "id": "life-yojo-1",
+  "titles": {
+   "vi": "Bài thể dục buổi sáng",
+   "en": "Morning Exercises",
+   "zh-Hans": "晨练",
+   "zh-Hant": "晨練",
+   "ko": "아침 체조",
+   "tl": "Ehersisyo sa Umaga",
+   "ne": "बिहानको व्यायाम",
+   "id": "Senam Pagi",
+   "pt": "Ginástica Matinal",
+   "my": "မနက်ခင်း လေ့ကျင့်ခန်း",
+   "th": "กายบริหารยามเช้า"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-yojo-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-yojo",
+   "index": 1
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-yojo-1/chapter.mp3",
+   "durationSec": 276.1
+  }
+ },
+ {
+  "id": "life-yojo-2",
+  "titles": {
+   "vi": "Ăn no tám phần",
+   "en": "Eighty Percent Full",
+   "zh-Hans": "八分饱",
+   "zh-Hant": "八分飽",
+   "ko": "배 8할",
+   "tl": "Walumpung Porsiyentong Busog",
+   "ne": "आठ भाग पेट",
+   "id": "Kenyang Delapan Puluh Persen",
+   "pt": "Oitenta Por Cento Satisfeito",
+   "my": "ဗိုက် ရှစ်ပုံ",
+   "th": "อิ่มแปดส่วน"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-yojo-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-yojo",
+   "index": 2
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-yojo-2/chapter.mp3",
+   "durationSec": 258.55
+  }
+ },
+ {
+  "id": "life-yojo-3",
+  "titles": {
+   "vi": "Ngâm chân buổi tối",
+   "en": "The Evening Foot Bath",
+   "zh-Hans": "夜晚泡脚",
+   "zh-Hant": "夜晚泡腳",
+   "ko": "밤의 족욕",
+   "tl": "Pagbababad ng Paa sa Gabi",
+   "ne": "रातको खुट्टा स्नान",
+   "id": "Rendam Kaki Malam Hari",
+   "pt": "O Escalda-Pés da Noite",
+   "my": "ညဘက် ခြေစိမ်",
+   "th": "แช่เท้ายามค่ำ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-yojo-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-yojo",
+   "index": 3
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-yojo-3/chapter.mp3",
+   "durationSec": 262.15
+  }
  }
 ];
 
