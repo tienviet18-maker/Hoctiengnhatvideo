@@ -1965,6 +1965,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 117,
   "clipStart": 0,
   "clipEnd": 440
+ },
+ {
+  "id": "takanotsume-the-smart-speaker-ep",
+  "youtubeId": "4TJwiGLVCb4",
+  "titles": {
+   "vi": "Taka no Tsume: Loa thông minh (tập 11)",
+   "en": "Eagle Talon: The smart speaker (ep. 11)",
+   "zh-Hans": "鹰之爪：智能音箱（第11集）",
+   "zh-Hant": "鷹之爪：智慧音箱（第11集）",
+   "ko": "매의 발톱: 스마트 스피커 (11화)",
+   "tl": "Eagle Talon: Ang smart speaker (ep. 11)",
+   "ne": "ईगल ट्यालोन: स्मार्ट स्पिकर (भाग ११)",
+   "id": "Eagle Talon: Speaker pintar (ep. 11)",
+   "pt": "Eagle Talon: O alto-falante inteligente (ep. 11)",
+   "my": "Eagle Talon: Smart speaker (အပိုင်း ၁၁)",
+   "th": "อีเกิลทาลอน: ลำโพงอัจฉริยะ (ตอน 11)"
+  },
+  "level": "N3",
+  "category": "anime",
+  "durationSec": 213,
+  "free": false,
+  "lineCount": 74,
+  "clipStart": 0,
+  "clipEnd": 195
  }
 ];
 
