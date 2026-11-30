@@ -1356,3 +1356,20 @@ Nhánh `claude/bungaku-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn
 - Giọng: Aoede 0.88 kể; 内供 Neural2-C 0.92/−4; 弟子 Neural2-C/+3; 子ども Neural2-B 1.08/+9.
 - Bài học: 〜にちがいない / 〜ようになる / 〜のために / 〜まま; 5 câu hỏi, đáp án xoay vị trí.
 - Bìa: motif `hana` (sư mũi dài, mái chùa, chuông gió, lá thu), font Shippori Mincho B1.
+
+## Văn học Nhật v2 — đợt 8: セロ弾きのゴーシュ (Miyazawa Kenji) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch8`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| goshu-1 | セロ弾きのゴーシュ (1): Con mèo và chim cu | N3 | 71 | 2.187 | 6,9 phút | miễn phí |
+| goshu-2 | セロ弾きのゴーシュ (2): Đêm hòa nhạc | N3 | 69 | 2.173 | 6,8 phút | VIP |
+
+- Nguồn: Miyazawa Kenji (mất 1933; truyện in 1934). Ở Nhật đã là public domain từ 1984, tức trước mốc 1996 của URAA, nên không được phục hồi bản quyền ở Mỹ; public domain ở cả hai nước. Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện:
+  - Tập 1: buổi tập bị mắng, đêm con mèo tam thể với bản "Săn hổ ở Ấn Độ" và que diêm quẹt lên lưỡi mèo, đêm chim cu học đô-rê-mi và ô kính vỡ.
+  - Tập 2: đêm lửng con gõ trống và phát hiện dây thứ hai bị chậm, đêm mẹ con chuột đồng được chữa bệnh trong thân đàn, buổi hòa nhạc với màn encore, và lời xin lỗi chim cu.
+- Thay gói cũ `sero-hiki-no-goshu` (N4, 12 câu), ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; ゴーシュ Neural2-C 1.0/0; 楽長 Neural2-C 1.05/−7; 三毛猫 Neural2-B 1.05/−3; かっこう Neural2-B 1.0/+6; 狸の子 Neural2-B 1.08/+10; 野ねずみ Neural2-B 1.02/+4.
+- Bài học: 〜てばかりいる / 〜といっても / 〜ようになりたい / 〜ているうちに; どんなに〜ても / 〜かもしれない / 〜たまま / 〜とくらべたら. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `goshu1` (đêm, cối xay nước, mèo tóe lửa, chim cu bên cửa kính vỡ) và `goshu2` (sân khấu, đèn rọi, lửng con và chuột). Font Zen Maru Gothic.
