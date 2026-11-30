@@ -19139,6 +19139,17 @@ export const STORY_INDEX: StoryIndexItem[] = [
  }
 ];
 
+/** Video cũ (clip) đã thay bằng bản trọn tập: id cũ -> id mới (trang /watch/<id cũ> tự chuyển, tiến độ được giữ) */
+export const RETIRED_VIDEOS: Record<string, string> = {
+  "teded-habits-what": "teded-why-its-so-hard",
+  "teded-habits-dopamine": "teded-why-its-so-hard",
+  "teded-habits-routine": "teded-why-its-so-hard",
+  "teded-habits-change": "teded-why-its-so-hard",
+  "peppa-shopping-list": "peppa-shopping-full-episode",
+  "peppa-shopping-cake": "peppa-shopping-full-episode",
+  "peppa-shopping-spaghetti": "peppa-shopping-full-episode"
+};
+
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
 export const LISTED_STORIES: StoryIndexItem[] = STORY_INDEX.filter((s) => !s.hidden);
 

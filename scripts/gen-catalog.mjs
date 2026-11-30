@@ -29,6 +29,9 @@ function load(kind, id) {
 // Gói cũ ẩn khỏi danh sách (content/hidden-stories.json): id cũ -> id thay thế, hoặc null = cho nghỉ, không có bản thay
 const hidden = JSON.parse(readFileSync(join(root, "content/hidden-stories.json"), "utf8"));
 delete hidden._note;
+// Gói video đã thay bằng bản trọn tập (content/retired-videos.json): id cũ -> id mới
+const retired = JSON.parse(readFileSync(join(root, "content/retired-videos.json"), "utf8"));
+delete retired._note;
 
 const videoIds = registeredIds("videos");
 const storyIds = registeredIds("stories");
@@ -127,6 +130,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = ${JSON.stringify(videos, null, 1)};
 
 export const STORY_INDEX: StoryIndexItem[] = ${JSON.stringify(stories, null, 1)};
 
+/** Video cũ (clip) đã thay bằng bản trọn tập: id cũ -> id mới (trang /watch/<id cũ> tự chuyển, tiến độ được giữ) */
+export const RETIRED_VIDEOS: Record<string, string> = ${JSON.stringify(retired, null, 2)};
+
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
 export const LISTED_STORIES: StoryIndexItem[] = STORY_INDEX.filter((s) => !s.hidden);
 
@@ -137,5 +143,11 @@ export function formatDuration(sec: number): string {
 }
 `;
 
+for (const [oldId, newId] of Object.entries(retired)) {
+  if (!videoIds.includes(newId)) {
+    console.error(`gen-catalog: retired-videos.json trỏ tới video không có: ${oldId} -> ${newId}`);
+    process.exit(1);
+  }
+}
 writeFileSync(join(root, "src/lib/catalog.generated.ts"), out);
 console.log(`gen-catalog: ${videos.length} video, ${stories.length} truyện (ẩn ${Object.keys(hidden).length}) -> src/lib/catalog.generated.ts`);

@@ -6,7 +6,7 @@
 - Mỗi dòng Whisper trong raw/ được ghép với dòng cũ trùng thời gian (≥50% đoạn ngắn hơn) → giữ nguyên ja, bản dịch,
   giải thích, từ vựng, cách đọc của gói cũ.
 - Ghi raw/<id>.ann.json (episode) và in các dòng còn thiếu bản dịch để Claude viết bổ sung (rồi chạy lại build.py).
-- In danh sách gói cũ cần gỡ (unregister.py) trước khi build gói trọn tập.
+- In danh sách gói cũ cần gỡ: `unregister.py --to <id trọn tập> <id cũ>...` (ghi content/retired-videos.json để link cũ tự chuyển).
 """
 import glob, json, os, re, sys
 
