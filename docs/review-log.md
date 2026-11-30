@@ -1840,3 +1840,9 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Mỗi mẫu: cách nối, bí danh, giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (191 file mới, 0 thiếu).
 - Dịch đủ 12 ngôn ngữ, cả 12 đều 424/424 mẫu. zh-Hant chuyển từ zh-Hans bằng bảng ký tự + cụm từ ngữ cảnh và chọn từ Đài Loan (計程車, 網路, 資訊…), rồi tự rà.
 - `npm run verify` xanh.
+
+## 2026-11-30 — Claude: giữ bản dựng dưới giới hạn 20.000 tệp của Cloudflare
+
+- Deploy 81d8a6a (Sổ ngữ pháp N4 + N3) bị Cloudflare từ chối: 20.360 tệp, gói Workers miễn phí tối đa 20.000 tệp mỗi phiên bản (lỗi 10304). Web vẫn chạy bản cũ.
+- `scripts/prune-out.mjs` (postbuild, sau gen-locked): bỏ out/audio/<id>/ của 183 truyện đã ẩn trong `content/hidden-stories.json` (1.649 tệp, đều đã có bản v2 thay). Link cũ vẫn mở được chữ, chỉ không còn audio. Đếm tổng tệp trong out/, dừng build nếu quá 19.500 để lỗi lộ ra ngay lúc build.
+- Sau khi bỏ: 18.711 tệp. Chỉ còn dư khoảng 800 tệp tới ngưỡng an toàn, nên Sổ ngữ pháp N2/N1 (~2.000 tệp) sẽ vượt. Việc tiếp theo bắt buộc: chuyển public/audio (~6.000 tệp còn lại) sang R2, hoặc nâng gói Workers Paid (Việt quyết định vì tốn tiền).
