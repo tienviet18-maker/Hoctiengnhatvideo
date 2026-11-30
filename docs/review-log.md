@@ -1411,6 +1411,24 @@ Nhánh `claude/famous-books-10`. Trọn bộ 3 tập N3, kệ `book-health` (bì
 - Giọng: Aoede 0.92 kể; Kaito Neural2-C 1.03; bà Lan Neural2-B 0.86/−5; anh Ishii Neural2-C 0.98/−3.
 - Muse: id `life-yojo-*` thuộc khối books.
 
+## Mục "Sách nổi tiếng" — đợt 11: 東方の師 (phỏng theo «Hành trình về phương Đông», Spalding 1924) — 30/11/2026
+
+Nhánh `claude/famous-books-11`. 4 tập N3, kệ `book-spirit` (bìa ghi 生きるヒント), chủ đề self-help, `register.mjs --block=books`. Người kể là "tôi", thành viên đoàn khảo sát 11 người sang Viễn Đông năm 1894.
+
+| id | Tựa | Nội dung | Câu | Audio | Truy cập |
+|---|---|---|---|---|---|
+| life-toho-1 | 街角の老人 | Chương I–II. Gặp Emil ở góc phố xem màn ảo thuật; chim bồ câu, bầy chó rừng; "cái tôi thật" bên trong; Emil hiện ra trong phòng khoá kín; ngày 22/12/1894 đến Potal, bài nói đêm Giáng sinh. | 46 | 4:38 | miễn phí |
+| life-toho-2 | コップの氷 | Chương III và một phần VI. Emil đến Asmah trước cả đoàn; Jast và Neprow; trưởng đoàn khen; cốc nước đóng băng; "điều mình gửi đi sẽ quay về"; nghi ngờ cũng được, miễn là giữ lòng mở. | 46 | 4:52 | VIP |
+| life-toho-3 | 眠る番人 | Chương IV. Jast dẫn đoàn qua rừng, gặp người nằm bất động lâu đến mức chim làm tổ trên tóc; các thầy nằm giữ làng khỏi hổ ăn thịt người; con hổ bước nhẹ qua chân; "người đứng đầu là người phục vụ"; đêm không ai ngủ, chỉ Jast ngủ say. | 46 | 4:54 | VIP |
+| life-toho-4 | 水の上を歩く | Chương VIII. Sông lũ rộng khoảng 600 m; 12 người, rồi 52 người đi trên mặt nước; đoàn đi đường vòng 4 ngày; trưởng đoàn hỏi "vì sao con người chỉ biết bò"; Jast: "bị trói hay tự do đúng như mình nghĩ", "họ không có sức mạnh hơn các anh dù một chút". | 46 | 5:23 | VIP |
+
+- Bản quyền: sách gốc tiếng Anh in ở Mỹ năm 1924, public domain ở Mỹ từ 2020; tác giả mất 1953 nên cũng hết hạn ở Nhật và Việt Nam. Claude viết lại từ bản gốc (archive.org), KHÔNG dùng bản dịch tiếng Việt «Hành trình về phương Đông» vì bản dịch còn bản quyền. Nhãn bìa "Phỏng theo".
+- Nội dung tâm linh được kể như lời kể của nhân vật trong sách, không khẳng định là sự thật.
+- Bìa: dòng phụ tiếng Việt là «Hành trình về phương Đông»; tiếng Trung và tiếng Hàn dùng tên dịch phổ biến; các ngôn ngữ khác ghi tên gốc tiếng Anh hoặc dịch nghĩa.
+- Giọng: Aoede 0.92 kể; Emil Neural2-C 0.88/−5; Jast Neural2-C 0.98/+1; trưởng đoàn Neural2-C 0.95/−2; bạn đồng hành Neural2-C 1.08/+4.
+- «Suối nguồn tâm linh»: bỏ (Việt 30/11: không rõ tác giả).
+- Muse: id `life-toho-*` thuộc khối books.
+
 ## Văn học Nhật v2 — đợt 10: おじいさんのランプ (Niimi Nankichi) — 30/11/2026
 
 Nhánh `claude/bungaku-v2-batch10`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".

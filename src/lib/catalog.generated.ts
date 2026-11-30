@@ -17943,6 +17943,182 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "src": "/audio/life-yojo-3/chapter.mp3",
    "durationSec": 262.15
   }
+ },
+ {
+  "id": "life-toho-1",
+  "titles": {
+   "vi": "Ông lão nơi góc phố",
+   "en": "The Old Man on the Street Corner",
+   "zh-Hans": "街角的老人",
+   "zh-Hant": "街角的老人",
+   "ko": "길모퉁이의 노인",
+   "tl": "Ang Matanda sa Kanto",
+   "ne": "गल्लीको कुनाका वृद्ध",
+   "id": "Lelaki Tua di Sudut Jalan",
+   "pt": "O Velho da Esquina",
+   "my": "လမ်းထောင့်က အဘိုးအို",
+   "th": "ชายชราที่หัวมุมถนน"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-toho-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-toho",
+   "index": 1
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-toho-1/chapter.mp3",
+   "durationSec": 277.68
+  }
+ },
+ {
+  "id": "life-toho-2",
+  "titles": {
+   "vi": "Cốc nước hoá băng",
+   "en": "The Glass of Ice",
+   "zh-Hans": "一杯冰",
+   "zh-Hant": "一杯冰",
+   "ko": "컵 속의 얼음",
+   "tl": "Ang Baso ng Yelo",
+   "ne": "गिलासको बरफ",
+   "id": "Segelas Es",
+   "pt": "O Copo de Gelo",
+   "my": "ရေခဲဖန်ခွက်",
+   "th": "แก้วน้ำแข็ง"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-toho-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-toho",
+   "index": 2
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-toho-2/chapter.mp3",
+   "durationSec": 292.08
+  }
+ },
+ {
+  "id": "life-toho-3",
+  "titles": {
+   "vi": "Người gác ngủ say",
+   "en": "The Sleeping Guardian",
+   "zh-Hans": "沉睡的守护者",
+   "zh-Hant": "沉睡的守護者",
+   "ko": "잠든 파수꾼",
+   "tl": "Ang Natutulog na Tagapagbantay",
+   "ne": "सुतेका पहरेदार",
+   "id": "Penjaga yang Tertidur",
+   "pt": "O Guardião Adormecido",
+   "my": "အိပ်နေတဲ့ အစောင့်",
+   "th": "ผู้พิทักษ์ที่หลับใหล"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-toho-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-toho",
+   "index": 3
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-toho-3/chapter.mp3",
+   "durationSec": 293.93
+  }
+ },
+ {
+  "id": "life-toho-4",
+  "titles": {
+   "vi": "Đi trên mặt nước",
+   "en": "Walking on the Water",
+   "zh-Hans": "在水上行走",
+   "zh-Hant": "在水上行走",
+   "ko": "물 위를 걷다",
+   "tl": "Paglakad sa Ibabaw ng Tubig",
+   "ne": "पानीमाथि हिँड्नु",
+   "id": "Berjalan di Atas Air",
+   "pt": "Andar sobre as Águas",
+   "my": "ရေပေါ် လမ်းလျှောက်ခြင်း",
+   "th": "เดินบนน้ำ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-toho-4.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-toho",
+   "index": 4
+  },
+  "shelf": "book-spirit",
+  "audioTrack": {
+   "src": "/audio/life-toho-4/chapter.mp3",
+   "durationSec": 323.45
+  }
  }
 ];
 
