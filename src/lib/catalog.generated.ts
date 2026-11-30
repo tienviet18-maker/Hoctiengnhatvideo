@@ -7409,7 +7409,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep21-zoo.webp"
+  "cover": "/covers/mai-chan-ep21-zoo.webp",
+  "hidden": true,
+  "replacedBy": "maichan-19"
  },
  {
   "id": "mai-chan-ep22-baking-cookies",
@@ -7422,7 +7424,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep22-baking-cookies.webp"
+  "cover": "/covers/mai-chan-ep22-baking-cookies.webp",
+  "hidden": true,
+  "replacedBy": "maichan-20"
  },
  {
   "id": "the-moving-day",
@@ -7461,7 +7465,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep23-tulip-bulbs.webp"
+  "cover": "/covers/mai-chan-ep23-tulip-bulbs.webp",
+  "hidden": true,
+  "replacedBy": "maichan-21"
  },
  {
   "id": "mai-chan-ep24-mochi-pounding",
@@ -7474,7 +7480,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep24-mochi-pounding.webp"
+  "cover": "/covers/mai-chan-ep24-mochi-pounding.webp",
+  "hidden": true,
+  "replacedBy": "maichan-22"
  },
  {
   "id": "the-lost-umbrella",
@@ -13113,6 +13121,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-18/chapter.mp3",
    "durationSec": 162.552
+  }
+ },
+ {
+  "id": "maichan-19",
+  "titles": {
+   "vi": "Mai-chan (19): Chú gấu trúc buồn ngủ",
+   "en": "Mai-chan (19): The Sleepy Panda",
+   "zh-Hans": "小麦（19）：爱睡觉的熊猫",
+   "zh-Hant": "小麥（19）：愛睡覺的熊貓",
+   "ko": "마이짱 (19): 졸린 판다",
+   "tl": "Mai-chan (19): Ang Antuking Panda",
+   "ne": "माई-चान (१९): निदाउने पाण्डा",
+   "id": "Mai-chan (19): Panda yang Mengantuk",
+   "pt": "Mai-chan (19): O Panda Dorminhoco",
+   "my": "မိုင်ချန် (၁၉): အိပ်ငိုက်နေတဲ့ ပန်ဒါ",
+   "th": "ไมจัง (19): แพนด้าขี้เซา"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-19.webp",
+  "series": {
+   "id": "maichan",
+   "index": 19
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-19/chapter.mp3",
+   "durationSec": 143.4
+  }
+ },
+ {
+  "id": "maichan-20",
+  "titles": {
+   "vi": "Mai-chan (20): Chú khủng long cháy đen",
+   "en": "Mai-chan (20): The Burnt Dinosaur Cookie",
+   "zh-Hans": "小麦（20）：烤焦的恐龙饼干",
+   "zh-Hant": "小麥（20）：烤焦的恐龍餅乾",
+   "ko": "마이짱 (20): 까맣게 탄 공룡 쿠키",
+   "tl": "Mai-chan (20): Ang Sunog na Dinosaur",
+   "ne": "माई-चान (२०): जलेको डाइनोसर बिस्कुट",
+   "id": "Mai-chan (20): Kue Dinosaurus Gosong",
+   "pt": "Mai-chan (20): O Biscoito de Dinossauro Queimado",
+   "my": "မိုင်ချန် (၂၀): တူးသွားတဲ့ ဒိုင်နိုဆော ကွတ်ကီး",
+   "th": "ไมจัง (20): คุกกี้ไดโนเสาร์ไหม้"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-20.webp",
+  "series": {
+   "id": "maichan",
+   "index": 20
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-20/chapter.mp3",
+   "durationSec": 149.496
+  }
+ },
+ {
+  "id": "maichan-21",
+  "titles": {
+   "vi": "Mai-chan (21): Bông tulip trồng ngược",
+   "en": "Mai-chan (21): The Upside-Down Tulip",
+   "zh-Hans": "小麦（21）：倒着种的郁金香",
+   "zh-Hant": "小麥（21）：倒著種的鬱金香",
+   "ko": "마이짱 (21): 거꾸로 심은 튤립",
+   "tl": "Mai-chan (21): Ang Baligtad na Tulip",
+   "ne": "माई-चान (२१): उल्टो रोपिएको ट्युलिप",
+   "id": "Mai-chan (21): Tulip yang Terbalik",
+   "pt": "Mai-chan (21): A Tulipa de Cabeça para Baixo",
+   "my": "မိုင်ချန် (၂၁): ဇောက်ထိုး စိုက်ထားတဲ့ ကျူးလစ်",
+   "th": "ไมจัง (21): ทิวลิปกลับหัว"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-21.webp",
+  "series": {
+   "id": "maichan",
+   "index": 21
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-21/chapter.mp3",
+   "durationSec": 164.496
+  }
+ },
+ {
+  "id": "maichan-22",
+  "titles": {
+   "vi": "Mai-chan (22): Giã bánh mochi",
+   "en": "Mai-chan (22): Pounding Mochi",
+   "zh-Hans": "小麦（22）：捣年糕",
+   "zh-Hant": "小麥（22）：搗年糕",
+   "ko": "마이짱 (22): 떡메치기",
+   "tl": "Mai-chan (22): Pagbayo ng Mochi",
+   "ne": "माई-चान (२२): मोची कुट्ने",
+   "id": "Mai-chan (22): Menumbuk Mochi",
+   "pt": "Mai-chan (22): Batendo Mochi",
+   "my": "မိုင်ချန် (၂၂): မိုချီ ထုခြင်း",
+   "th": "ไมจัง (22): ตำโมจิ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-22.webp",
+  "series": {
+   "id": "maichan",
+   "index": 22
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-22/chapter.mp3",
+   "durationSec": 157.416
   }
  },
  {
