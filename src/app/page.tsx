@@ -10,6 +10,7 @@ import { pickText } from "../lib/i18n";
 import { SERIES, seriesOf } from "../lib/series";
 import { recommendFirst } from "../lib/shelves";
 import HeaderAccount from "../components/HeaderAccount";
+import InstallApp from "../components/InstallApp";
 import HeaderLanguage from "../components/LanguagePicker";
 import {
   ACTIVITY_KEY,
@@ -187,6 +188,7 @@ export default function HomePage() {
           <HeaderAccount />
         </span>
       </header>
+      <InstallApp />
 
       <h1 style={{ fontSize: 22, fontWeight: 800, letterSpacing: "-.02em", lineHeight: 1.25, marginTop: 14 }}>
         {greet}

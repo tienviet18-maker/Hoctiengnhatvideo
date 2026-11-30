@@ -1790,3 +1790,11 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Banner "Đang hot" của truyện không dùng ảnh bìa (luôn `img: null`) mà in 8 chữ đầu tên tiếng Việt theo chiều dọc, nên ra "Người gá", "Đi trên" trên nền trống. Nay dùng bìa thật: nền là bìa phóng to làm mờ, bên phải là bìa rõ như cuốn sách; tên truyện chừa chỗ, không bị đè. Mọi truyện đang hiện (600/600) đều có bìa.
 - Thẻ "Tiếp tục / Bắt đầu từ đây" là ô màu trống: nay hiện bìa truyện (hoặc ảnh video).
 - Thêm mục "Đang đọc và xem dở" ngay dưới thẻ Tiếp tục: tối đa 8 bài gần nhất (truyện + video), có ảnh, cấp độ, % và thanh tiến độ, bài đã xong ghi "Đã xong". Lấy từ tiến độ đã lưu (đồng bộ theo tài khoản khi đăng nhập). Thẻ Tiếp tục ưu tiên bài còn dở thay vì bài vừa xong. Chuỗi mới đủ 12 ngôn ngữ.
+
+## 2026-11-30 — Claude: nút "Cài ứng dụng" (PWA)
+
+- Việt hỏi "miraigo chưa làm cài ứng dụng à" (ViBJT đã có). Trước đây không có manifest, iPhone "Thêm vào MH chính" chỉ ra một dấu trang thường.
+- `src/app/manifest.ts` (static → /manifest.webmanifest): tên "MiraiGo: Học tiếng Nhật", short_name MiraiGo, standalone, theme #133865, icon 192/512 + maskable từ logo gốc của Việt (`public/icon-*.png`). Layout thêm `appleWebApp` + theme-color.
+- `src/components/InstallApp.tsx`: nút dưới đầu trang chủ. Chrome/Edge/Android: bấm là hiện hộp cài của trình duyệt (beforeinstallprompt). iPhone/iPad: mở hướng dẫn 3 bước (Chia sẻ → Thêm vào MH chính → Thêm). Tự ẩn khi đã cài (display-mode standalone) hoặc trình duyệt không hỗ trợ.
+- Không thêm service worker: Chrome hiện không bắt buộc SW để cài, và tránh rủi ro cache nội dung VIP / bản cũ sau mỗi lần deploy.
+- Chuỗi mới dịch đủ 12 ngôn ngữ (`install.*`). `npm run verify` xanh; chụp kiểm khổ iPhone 14: nút hiện, hướng dẫn mở đúng.
