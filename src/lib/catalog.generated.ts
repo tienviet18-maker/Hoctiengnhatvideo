@@ -1989,6 +1989,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 74,
   "clipStart": 0,
   "clipEnd": 195
+ },
+ {
+  "id": "takanotsume-footprints-ep-8",
+  "youtubeId": "muujAm9641I",
+  "titles": {
+   "vi": "Taka no Tsume: Dấu chân (tập 8)",
+   "en": "Eagle Talon: Footprints (ep. 8)",
+   "zh-Hans": "鹰之爪：足迹（第8集）",
+   "zh-Hant": "鷹之爪：足跡（第8集）",
+   "ko": "매의 발톱: 발자국 (8화)",
+   "tl": "Eagle Talon: Mga yapak (ep. 8)",
+   "ne": "ईगल ट्यालोन: पाइलाको छाप (भाग ८)",
+   "id": "Eagle Talon: Jejak kaki (ep. 8)",
+   "pt": "Eagle Talon: Pegadas (ep. 8)",
+   "my": "Eagle Talon: ခြေရာ (အပိုင်း ၈)",
+   "th": "อีเกิลทาลอน: รอยเท้า (ตอน 8)"
+  },
+  "level": "N3",
+  "category": "anime",
+  "durationSec": 200,
+  "free": false,
+  "lineCount": 63,
+  "clipStart": 0,
+  "clipEnd": 188
  }
 ];
 
