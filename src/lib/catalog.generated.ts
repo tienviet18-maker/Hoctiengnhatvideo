@@ -7924,7 +7924,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep38-new-school-year.webp"
+  "cover": "/covers/mai-chan-ep38-new-school-year.webp",
+  "hidden": true,
+  "replacedBy": "maichan-35"
  },
  {
   "id": "the-sim-card",
@@ -7963,7 +7965,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep39-childrens-day.webp"
+  "cover": "/covers/mai-chan-ep39-childrens-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-36"
  },
  {
   "id": "mai-chan-ep40-mothers-day",
@@ -7976,7 +7980,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep40-mothers-day.webp"
+  "cover": "/covers/mai-chan-ep40-mothers-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-37"
  },
  {
   "id": "the-water-leak",
@@ -8015,7 +8021,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep41-fathers-day.webp"
+  "cover": "/covers/mai-chan-ep41-fathers-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-38"
  },
  {
   "id": "mai-chan-ep42-rainy-season",
@@ -13691,6 +13699,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-34/chapter.mp3",
    "durationSec": 169.656
+  }
+ },
+ {
+  "id": "maichan-35",
+  "titles": {
+   "vi": "Mai-chan (35): Bin vào lớp Một",
+   "en": "Mai-chan (35): Bin's First Day of School",
+   "zh-Hans": "小麦（35）：小斌上一年级",
+   "zh-Hant": "小麥（35）：小斌上一年級",
+   "ko": "마이짱 (35): 빈, 1학년이 되다",
+   "tl": "Mai-chan (35): Unang Araw ni Bin sa Paaralan",
+   "ne": "माई-चान (३५): बिन कक्षा एकमा",
+   "id": "Mai-chan (35): Bin Masuk Kelas Satu",
+   "pt": "Mai-chan (35): Bin no Primeiro Ano",
+   "my": "မိုင်ချန် (၃၅): ဘင် ပထမတန်း ရောက်ပြီ",
+   "th": "ไมจัง (35): บินเข้า ป.1"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-35.webp",
+  "series": {
+   "id": "maichan",
+   "index": 35
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-35/chapter.mp3",
+   "durationSec": 163.704
+  }
+ },
+ {
+  "id": "maichan-36",
+  "titles": {
+   "vi": "Mai-chan (36): Con cá chép giấy của Bin",
+   "en": "Mai-chan (36): Bin's Paper Carp",
+   "zh-Hans": "小麦（36）：小斌的纸鲤鱼旗",
+   "zh-Hant": "小麥（36）：小斌的紙鯉魚旗",
+   "ko": "마이짱 (36): 빈의 종이 잉어",
+   "tl": "Mai-chan (36): Ang Papel na Karpa ni Bin",
+   "ne": "माई-चान (३६): बिनको कागजको माछा",
+   "id": "Mai-chan (36): Ikan Koi Kertas Bin",
+   "pt": "Mai-chan (36): A Carpa de Papel do Bin",
+   "my": "မိုင်ချန် (၃၆): ဘင့် စက္ကူငါး",
+   "th": "ไมจัง (36): ปลาคาร์ปกระดาษของบิน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-36.webp",
+  "series": {
+   "id": "maichan",
+   "index": 36
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-36/chapter.mp3",
+   "durationSec": 166.464
+  }
+ },
+ {
+  "id": "maichan-37",
+  "titles": {
+   "vi": "Mai-chan (37): Hai trăm năm mươi yên",
+   "en": "Mai-chan (37): Two Hundred Fifty Yen",
+   "zh-Hans": "小麦（37）：二百五十日元",
+   "zh-Hant": "小麥（37）：二百五十日元",
+   "ko": "마이짱 (37): 250엔",
+   "tl": "Mai-chan (37): Dalawang Daan at Limampung Yen",
+   "ne": "माई-चान (३७): दुई सय पचास येन",
+   "id": "Mai-chan (37): Dua Ratus Lima Puluh Yen",
+   "pt": "Mai-chan (37): Duzentos e Cinquenta Ienes",
+   "my": "မိုင်ချန် (၃၇): ယန်း နှစ်ရာငါးဆယ်",
+   "th": "ไมจัง (37): สองร้อยห้าสิบเยน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-37.webp",
+  "series": {
+   "id": "maichan",
+   "index": 37
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-37/chapter.mp3",
+   "durationSec": 166.896
+  }
+ },
+ {
+  "id": "maichan-38",
+  "titles": {
+   "vi": "Mai-chan (38): Bức tranh bụng bố",
+   "en": "Mai-chan (38): Dad's Big Tummy",
+   "zh-Hans": "小麦（38）：爸爸的肚子",
+   "zh-Hant": "小麥（38）：爸爸的肚子",
+   "ko": "마이짱 (38): 아빠의 배",
+   "tl": "Mai-chan (38): Ang Tiyan ni Tatay",
+   "ne": "माई-चान (३८): बुबाको पेट",
+   "id": "Mai-chan (38): Perut Ayah",
+   "pt": "Mai-chan (38): A Barriga do Papai",
+   "my": "မိုင်ချန် (၃၈): အဖေ့ဗိုက်",
+   "th": "ไมจัง (38): พุงของพ่อ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-38.webp",
+  "series": {
+   "id": "maichan",
+   "index": 38
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-38/chapter.mp3",
+   "durationSec": 155.184
   }
  },
  {
