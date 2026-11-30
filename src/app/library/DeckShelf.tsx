@@ -87,7 +87,7 @@ export default function DeckShelf({ deck }: { deck: DeckCard[] }) {
           );
         })}
       </div>
-      <div style={{ display: "flex", gap: 10, overflowX: "auto", margin: "10px -20px 0", padding: "2px 20px 6px", scrollPaddingLeft: 20, scrollSnapType: "x mandatory" }}>
+      <div key={rows.map((d) => d.id).join()} style={{ display: "flex", gap: 10, overflowX: "auto", margin: "10px -20px 0", padding: "2px 20px 6px", scrollPaddingLeft: 20, scrollSnapType: "x proximity" }}>
         {rows.map((d) => {
           const n = added.get(d.id) ?? 0;
           const done = n >= d.count;

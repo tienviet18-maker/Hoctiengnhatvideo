@@ -1814,3 +1814,4 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Việt chê tab Ôn tập kéo dài. Đổi thứ tự: thẻ ôn hôm nay lên đầu, mục tiêu hôm nay thành một hàng nhỏ.
 - Bộ thẻ có sẵn: chip theo nhóm (Công sở, Ngữ pháp, Kính ngữ), mỗi nhóm là hàng thẻ nhỏ cuộn ngang với thanh tiến độ và nút +10; bộ hợp cấp người học đứng đầu ("Gợi ý cho bạn"), bộ đã thêm hết xuống cuối.
 - Từ đã lưu: chỉ hiện 3 từ mới nhất, "Xem tất cả" mở cả danh sách kèm ô tìm.
+- Sửa sau khi lên web (bên deploy báo): hàng bộ thẻ mở ra bị cuộn lệch, thẻ "Gợi ý cho bạn" khuất bên trái (dựng lại hàng khi thứ tự đổi, snap proximity); bấm +10 xong số thẻ đến hạn chưa cập nhật tới khi tải lại (cập nhật "bây giờ" khi số thẻ đổi).
