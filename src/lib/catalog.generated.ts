@@ -1941,6 +1941,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 121,
   "clipStart": 0,
   "clipEnd": 450
+ },
+ {
+  "id": "shinchan-the-script-mom-wrote",
+  "youtubeId": "UQCj4ejUOjg",
+  "titles": {
+   "vi": "Shin-chan: Kịch bản mẹ viết (trọn tập)",
+   "en": "Shin-chan: The script Mom wrote (full episode)",
+   "zh-Hans": "蜡笔小新：妈妈写的剧本（完整集）",
+   "zh-Hant": "蠟筆小新：媽媽寫的劇本（完整集）",
+   "ko": "짱구: 엄마가 쓴 시나리오 (전편)",
+   "tl": "Shin-chan: Ang iskrip ni Nanay (buong episode)",
+   "ne": "शिन-चान: आमाले लेखेको पटकथा (पूरा भाग)",
+   "id": "Shin-chan: Skenario tulisan Ibu (episode penuh)",
+   "pt": "Shin-chan: O roteiro da mamãe (episódio completo)",
+   "my": "ရှင်ချန်- အမေ ရေးတဲ့ ဇာတ်ညွှန်း (အပိုင်းအပြည့်)",
+   "th": "ชินจัง: บทที่แม่เขียน (เต็มตอน)"
+  },
+  "level": "N4",
+  "category": "anime",
+  "durationSec": 454,
+  "free": false,
+  "lineCount": 117,
+  "clipStart": 0,
+  "clipEnd": 440
  }
 ];
 
@@ -4040,7 +4064,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 11,
-  "cover": "/covers/hana-the-nose.webp"
+  "cover": "/covers/hana-the-nose.webp",
+  "hidden": true,
+  "replacedBy": "hana-1"
  },
  {
   "id": "sanmai-no-ofuda",
@@ -12569,6 +12595,37 @@ export const STORY_INDEX: StoryIndexItem[] = [
   }
  },
  {
+  "id": "hana-1",
+  "titles": {
+   "vi": "Cái mũi",
+   "en": "The Nose",
+   "zh-Hans": "鼻子",
+   "zh-Hant": "鼻子",
+   "ko": "코",
+   "tl": "Ang Ilong",
+   "ne": "नाक",
+   "id": "Hidung",
+   "pt": "O Nariz",
+   "my": "နှာခေါင်း",
+   "th": "จมูก"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 79,
+  "cover": "/covers/hana-1.webp",
+  "series": {
+   "id": "hana",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/hana-1/chapter.mp3",
+   "durationSec": 496.176
+  }
+ },
+ {
   "id": "furusato-vn-kieu-1",
   "titles": {
    "vi": "Truyện Kiều (1): Tiết Thanh minh",
@@ -16377,6 +16434,138 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/life-hana-3/chapter.mp3",
    "durationSec": 272.86
+  }
+ },
+ {
+  "id": "life-jikan-1",
+  "titles": {
+   "vi": "Sổ chi tiêu thời gian",
+   "en": "The Time Budget",
+   "zh-Hans": "时间的账本",
+   "zh-Hant": "時間的帳本",
+   "ko": "시간 가계부",
+   "tl": "Ang Talaan ng Oras",
+   "ne": "समयको हिसाबकिताब",
+   "id": "Buku Kas Waktu",
+   "pt": "O Orçamento do Tempo",
+   "my": "အချိန်စာရင်း",
+   "th": "บัญชีรายจ่ายของเวลา"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-1.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 1
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-1/chapter.mp3",
+   "durationSec": 260.42
+  }
+ },
+ {
+  "id": "life-jikan-2",
+  "titles": {
+   "vi": "Can đảm để từ chối",
+   "en": "The Courage to Say No",
+   "zh-Hans": "拒绝的勇气",
+   "zh-Hant": "拒絕的勇氣",
+   "ko": "거절할 용기",
+   "tl": "Ang Tapang na Tumanggi",
+   "ne": "अस्वीकार गर्ने साहस",
+   "id": "Berani Menolak",
+   "pt": "A Coragem de Dizer Não",
+   "my": "ငြင်းရဲတဲ့ သတ္တိ",
+   "th": "กล้าที่จะปฏิเสธ"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-2.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 2
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-2/chapter.mp3",
+   "durationSec": 275.47
+  }
+ },
+ {
+  "id": "life-jikan-3",
+  "titles": {
+   "vi": "Một tiếng để thảnh thơi",
+   "en": "The Empty Hour",
+   "zh-Hans": "留白的一小时",
+   "zh-Hant": "留白的一小時",
+   "ko": "여백의 한 시간",
+   "tl": "Ang Bakanteng Isang Oras",
+   "ne": "खाली एक घण्टा",
+   "id": "Satu Jam yang Lapang",
+   "pt": "A Hora em Branco",
+   "my": "လွတ်လပ်တဲ့ တစ်နာရီ",
+   "th": "หนึ่งชั่วโมงที่ว่างไว้"
+  },
+  "level": "N3",
+  "topic": "self-help",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 46,
+  "cover": "/covers/life-jikan-3.webp",
+  "coverLangs": [
+   "vi",
+   "en",
+   "zh-Hans",
+   "zh-Hant",
+   "ko",
+   "tl",
+   "ne",
+   "id",
+   "pt",
+   "my",
+   "th"
+  ],
+  "series": {
+   "id": "life-jikan",
+   "index": 3
+  },
+  "shelf": "book-health",
+  "audioTrack": {
+   "src": "/audio/life-jikan-3/chapter.mp3",
+   "durationSec": 280.73
   }
  }
 ];
