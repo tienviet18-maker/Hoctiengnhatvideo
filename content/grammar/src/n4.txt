@@ -63,6 +63,7 @@ ex: 母がお弁当を作ってくれた。 | Mẹ đã làm cơm hộp cho tôi
 
 ## te-morau | N4 | 〜てもらう
 conn: N + に + Vて + もらう
+alias: Aに〜てもらう
 match: てもら|でもら
 vi: được (ai đó) làm … cho
 en: to have someone do … (for me)
@@ -99,6 +100,7 @@ ex: この荷物、ちょっと持ってもらえませんか。 | Chị cầm g
 
 ## te-kuremasen-ka | N4 | 〜てくれませんか / 〜てくれない？
 conn: Vて + くれませんか / くれない？
+alias: 〜てくれないか
 match: てくれません|でくれません|てくれない？|でくれない？
 vi: … giúp mình được không?
 en: will you … for me?
@@ -147,7 +149,7 @@ ex: 使ったら、そこに置いておいてください。 | Dùng xong thì 
 
 ## te-shimau | N4 | 〜てしまう / 〜ちゃう
 conn: Vて + しまう
-alias: 〜ちゃった / 〜ちゃう
+alias: 〜ちゃった / 〜ちゃう / 〜てしまおう / 〜てしまいました
 match: てしま|でしま|ちゃっ|ちゃう|じゃっ|じゃう
 vi: lỡ …, … mất rồi; làm xong hẳn
 en: to end up …; to finish completely
@@ -297,6 +299,7 @@ ex: 明日は早く起きよう。 | Mai mình sẽ dậy sớm. | I'll get up e
 
 ## you-to-omou | N4 | 〜ようと思う
 conn: V (thể ý chí) + と思う
+alias: 〜（よ）うと
 match: (よう|おう|こう|そう|とう|のう|ぼう|もう|ろう|ごう)と思(う|っ|い)
 vi: tôi định …, tôi đang nghĩ sẽ …
 en: I'm thinking of …; I plan to …
@@ -309,7 +312,7 @@ ex: 今夜は早く寝ようと思っている。 | Tối nay tôi định đi n
 
 ## you-to-suru | N4 | 〜ようとする
 conn: V (thể ý chí) + とする
-alias: 〜ようとすると / 〜ようとしたら
+alias: 〜ようとすると / 〜ようとしたら / 〜ようとしている / 〜ようとして / 〜ようとしても
 match: (よう|おう|こう|そう|とう|のう|ぼう|もう|ろう|ごう)と(し|する)
 vi: định …, sắp … thì; cố …
 en: to be about to …; to try to …
@@ -358,6 +361,7 @@ ex: この部屋では靴を脱ぐことになっています。 | Theo quy đ�
 
 ## you-ni-naru | N4 | 〜ようになる
 conn: Vる / Vない（なく） + ようになる
+alias: 〜ようになりたい / 〜ば〜ようになる
 match: ようにな(る|っ|り)
 vi: trở nên (có thể) …, dần dần đã …
 en: to come to …; to become able to …
@@ -370,6 +374,7 @@ ex: 息子は自分で起きるようになった。 | Con trai tôi đã tự d
 
 ## you-ni-suru | N4 | 〜ようにする
 conn: Vる / Vない + ようにする
+alias: 〜ないようにする / 〜ないように気をつける
 match: ようにし(て|ま|た|よう)|ようにする
 vi: cố gắng (để) …, chú ý …
 en: to make sure to …; to try to …
@@ -395,6 +400,7 @@ ex: よく見えるように、前の席に座りました。 | Tôi ngồi gh�
 
 ## you-ni-iu | N4 | 〜ように言う
 conn: Vる / Vない + ように + 言う / 頼む
+alias: 〜ように命じる / 〜ように頼む
 match: ように(言|頼|伝|注意)
 vi: bảo (ai) hãy …, dặn …
 en: to tell someone to …
@@ -419,7 +425,7 @@ ex: 明日、晴れますように。 | Mong ngày mai trời nắng. | I hope i
 
 ## tame-ni | N4 | 〜ために (mục đích)
 conn: Vる / Nの + ために
-alias: 〜ため
+alias: 〜ため / 〜ための / 〜のために / 〜のためなら / Vるため（に）
 match: ために|ための
 vi: để …, vì (lợi ích của) …
 en: in order to …; for the sake of …
@@ -507,7 +513,7 @@ ex: わからないときは、先生に聞けばいい。 | Khi không hiểu t
 
 ## tara-dou | N4 | 〜たらどうですか
 conn: Vた + らどうですか / らどう？
-alias: 〜たら
+alias: 〜たら / 〜てみたらどうですか
 match: たらどう|だらどう
 vi: … thử xem sao?, sao không …?
 en: why don't you …?
@@ -619,6 +625,7 @@ ex: 明日テストだから、勉強しなきゃ。 | Mai thi rồi, phải h�
 
 ## te-mo-kamawanai | N4 | 〜てもかまわない
 conn: Vて / Aくて + もかまわない · N / Aな + でもかまわない
+alias: 〜ても構わない
 match: てもかまわ|でもかまわ|てもかまいません|でもかまいません
 vi: … cũng không sao
 en: it's fine if …; I don't mind …
@@ -643,7 +650,7 @@ ex: まだ食べちゃだめだよ。 | Chưa được ăn đâu. | You can't ea
 
 ## passive | N4 | 〜られる (bị động)
 conn: V nhóm 1: 〜う → 〜われる · nhóm 2: 〜る → 〜られる · する → される · 来る → 来られる
-alias: 〜られる（受け身）
+alias: 〜られる（受け身） / 〜に〜される（受身）
 match: (われ|かれ|され|たれ|まれ|ばれ|られ|がれ)(た|る|ます|まし)
 vi: bị …, được …
 en: to be …ed (passive)
@@ -668,6 +675,7 @@ ex: 夜中に隣の人に騒がれて、眠れなかった。 | Nửa đêm hàn
 
 ## causative | N4 | 〜させる (sai khiến)
 conn: V nhóm 1: 〜う → 〜わせる · nhóm 2: 〜る → 〜させる · する → させる · 来る → 来させる
+alias: （人）に〜させる / 〜せる・〜させる（使役） / 〜させ、〜よう
 match: (わせ|かせ|させ|たせ|ませ|ばせ|らせ|がせ)(る|た|ます|まし|て)(?!ん)
 vi: bắt (ai) làm …, cho (ai) làm …
 en: to make / let someone do …
@@ -692,6 +700,7 @@ ex: 少し考えさせてもらえませんか。 | Cho tôi suy nghĩ thêm m�
 
 ## causative-passive | N4 | 〜させられる (bị bắt làm)
 conn: V nhóm 1: 〜う → 〜わされる / 〜わせられる · nhóm 2: 〜る → 〜させられる · する → させられる
+alias: 〜される（使役受身）
 match: させられ|わされ|かされ|たされ|まされ|らされ|がされ|ばされ
 vi: bị bắt phải …
 en: to be made to … (against one's will)
@@ -717,6 +726,7 @@ ex: 彼はいつも楽しそうに働いている。 | Anh ấy lúc nào cũng 
 
 ## sou-hearsay | N4 | 〜そうだ (nghe nói)
 conn: V / Aい（普通形） + そうだ · N / Aな + だそうだ
+alias: 〜そうです（伝聞） / 〜によると〜そうです
 match: (るそう|たそう|いそう|だそう|ないそう)です
 vi: nghe nói …, nghe đâu …
 en: I hear that …; apparently …
@@ -793,7 +803,7 @@ ex: あの人、どこかで会ったことがあるかも。 | Người kia kh�
 
 ## hazu | N4 | 〜はずだ
 conn: V / Aい（普通形） + はずだ · Aな + なはずだ · N + のはずだ
-alias: 〜はず / 〜はずです / 〜ば、〜はずだ
+alias: 〜はず / 〜はずです / 〜ば、〜はずだ / 〜はずなのに / 〜はずだった
 match: はずだ|はずです|はずな|はずの
 vi: chắc chắn là …, lẽ ra …
 en: should …; is supposed to …
@@ -806,6 +816,7 @@ ex: 鍵はかばんに入れたはずなのに、ない。 | Chắc chắn đã 
 
 ## hazu-ga-nai | N4 | 〜はずがない
 conn: V / Aい（普通形） + はずがない · Aな + なはずがない · N + のはずがない
+alias: 〜はずはない
 match: はずがな|はずはな
 vi: không thể nào …
 en: there's no way …; it can't be …
@@ -929,6 +940,7 @@ ex: 彼の字は小さくて読みにくい。 | Chữ anh ấy nhỏ nên khó 
 
 ## kata | N4 | 〜方 (cách làm)
 conn: Vます (bỏ ます) + 方
+alias: Vます形＋方（かた）
 match: (し|べ|い|み|き|り|ち|び|ぎ)方(を|が|は|も|、)
 vi: cách …
 en: how to …; way of …ing
@@ -966,7 +978,7 @@ ex: みんなが食べ終わるまで待ちましょう。 | Hãy đợi đến 
 
 ## tsuzukeru | N4 | 〜続ける
 conn: Vます (bỏ ます) + 続ける
-alias: 〜つづける
+alias: 〜つづける / Vます形＋続ける
 match: (し|べ|い|み|き|り|ち|び|ぎ|え|け|め|れ)続け
 vi: tiếp tục …, … mãi
 en: to keep …ing; to continue …
@@ -991,6 +1003,7 @@ ex: 晴れていたのに、雨が降り出した。 | Đang nắng thế mà tr
 
 ## tokoro-da | N4 | 〜ところだ
 conn: Vる / Vている / Vた + ところだ
+alias: 〜ところです / 〜ていたところだ / 〜てきたところでした
 match: ところ(だ|です|でした|だった)
 vi: sắp …, đang …, vừa mới …
 en: about to …; in the middle of …; just …ed
@@ -1015,7 +1028,7 @@ ex: さっき食べたばかりなのに、もうおなかがすいた。 | Vừ
 
 ## bakari | N4 | 〜ばかり (toàn là)
 conn: N + ばかり · Vて + ばかりいる
-alias: 〜てばかりいる / 〜てばかり
+alias: 〜てばかりいる / 〜てばかり / Aばかり / 〜ばかりで / 〜てばかりいないで
 match: (て|で)ばかり|ばかり(食|飲|見|言|して)
 vi: toàn là …, chỉ toàn …
 en: nothing but …; always …ing
@@ -1041,6 +1054,7 @@ ex: 電車に乗っている間、ずっと本を読んでいた。 | Suốt lú
 
 ## uchi-ni | N4 | 〜うちに
 conn: Vる / Vない / Aい / Aな / Nの + うちに
+alias: 〜ているうちに / 〜のうちに
 match: うちに
 vi: trong lúc còn …, nhân lúc …
 en: while (still) …; before … (changes)
@@ -1065,7 +1079,7 @@ ex: 結婚するまでに、料理が上手になりたい。 | Trước khi cư
 
 ## mama | N4 | 〜まま
 conn: Vた / Vない / Aい / Aな / Nの + まま
-alias: 〜たまま
+alias: 〜たまま / 〜のまま / 〜たままにしておく / このままでは
 match: まま
 vi: cứ để nguyên …, giữ nguyên …
 en: as it is; leaving … unchanged
@@ -1102,6 +1116,7 @@ ex: 雨の場合、試合は中止です。 | Trường hợp mưa, trận đấ
 
 ## shika-nai | N4 | 〜しか〜ない
 conn: N + しか + Vない
+alias: 〜ことしか〜ない
 match: しか[^、。]{0,10}(ない|ません|なかっ)
 vi: chỉ … (mà thôi)
 en: only …; nothing but …
@@ -1188,6 +1203,7 @@ ex: 母の優しさを忘れません。 | Tôi không quên sự dịu dàng c�
 
 ## tagaru | N4 | 〜たがる
 conn: Vます (bỏ ます) + たがる
+alias: 〜たがらない
 match: たが(る|って|り|らな)
 vi: (người khác) muốn …
 en: (someone else) wants to …
@@ -1224,6 +1240,7 @@ ex: がんばれ！あと少しだ！ | Cố lên! Sắp tới rồi! | Come on!
 
 ## na-prohibition | N4 | 〜な (cấm)
 conn: Vる + な
+alias: Vるな
 match: (るな|くな|すな|うな|つな)[！。]
 vi: không được …! (cấm mạnh)
 en: don't …! (blunt prohibition)
@@ -1261,6 +1278,7 @@ ex: 外国語を話すことは難しいけど、楽しい。 | Nói ngoại ng�
 
 ## no-wa | N4 | 〜のは〜だ
 conn: V / Aい（普通形） + のは + N + だ
+alias: 〜のは、Aだ
 match: のは[^、。]{1,12}(です|だ)
 vi: cái (mà) … là …
 en: the one who / thing that … is …
@@ -1430,6 +1448,7 @@ ex: 果物なら、りんごとかみかんとかが好きです。 | Trái cây
 
 ## de-kara-material | N4 | 〜で作る / 〜から作る
 conn: N (nguyên liệu) + で / から + 作る
+alias: 〜でできている
 match: (で|から)(作|でき)(られ|る|た|て|ま)
 vi: làm bằng …, làm từ …
 en: made of …; made from …
@@ -1553,7 +1572,7 @@ ex: 疲れて、全部やめたくなった。 | Mệt quá, tôi thấy muốn 
 
 ## dewa-naku | N4 | 〜ではなく
 conn: N1 + ではなく + N2 · N1 + じゃなくて + N2
-alias: AではなくB / 〜ではなく、〜で / 〜じゃなくて
+alias: AではなくB / 〜ではなく、〜で / 〜じゃなくて / 〜のは、AではなくBだ / AのではなくB / AじゃなくてB
 match: ではなく|じゃなくて
 vi: không phải … mà là …
 en: not … but …
@@ -1566,7 +1585,7 @@ ex: 電話じゃなくて、メールで連絡してください。 | Đừng g�
 
 ## marude | N4 | まるで〜ようだ / みたいだ
 conn: まるで + N のよう / V・A（普通形） + よう / みたい
-alias: まるで〜ようだ / まるで〜みたい
+alias: まるで〜ようだ / まるで〜みたい / まるで〜ように / まるで〜のようだ
 match: まるで
 vi: cứ như thể là …, y như …
 en: just like …; as if …
@@ -1727,6 +1746,7 @@ ex: 母が料理を作るのを手伝いました。 | Tôi đã giúp mẹ nấ
 
 ## to-iu-koto | N4 | 〜ということだ
 conn: Câu（普通形） + ということだ / ということは
+alias: 〜ということです
 match: ということ
 vi: nghe nói là …; tức là …
 en: I hear that …; that means …
@@ -1775,6 +1795,7 @@ ex: わたしも一緒に行くわ。 | Em cũng đi cùng nhé. | I'll come wit
 
 ## te-irassharu | N4 | 〜ていらっしゃる / 〜ております
 conn: Vて + いらっしゃる (tôn kính) · Vて + おります (khiêm nhường)
+alias: 〜てまいります
 match: ていらっしゃ|でいらっしゃ|ております|でおります
 vi: đang … (kính ngữ của ている)
 en: is …ing (honorific / humble ている)
@@ -1837,6 +1858,7 @@ ex: 田中さんか誰かに聞いてみて。 | Thử hỏi anh Tanaka hay ai �
 
 ## yaru | N4 | 〜をやる / 〜てやる
 conn: N + をやる · Vて + やる
+alias: 〜てやろう
 match: をやっ(た|て)|てやる|てやっ|でやる
 vi: cho (cây, con vật, người dưới); làm … cho
 en: to give (to plants, animals, juniors); to do … for

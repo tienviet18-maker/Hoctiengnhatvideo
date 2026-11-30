@@ -1832,3 +1832,11 @@ Còn mở (cần nội dung, không phải lỗi code):
 - `build.mjs`: thêm alias/patternKeys; `src/lib/grammar-keys.ts` + `LessonPanel.tsx` link điểm ngữ pháp của bài sang trang mẫu khớp.
 - Điểm ngữ pháp trong bài chưa có trang (sẽ vào N3): わけがない, と言われている, だって, なんて, おかげで/せいで, ば〜ほど, っけ, てみせる, だらけ, にしては, んじゃなかった, きれない.
 - `npm run verify` xanh. Chưa chụp kiểm cỡ điện thoại ở bản này (công cụ chụp bị chặn trong phiên); trang dùng lại khung của N5 đã kiểm.
+
+## 2026-12-01 — Sổ ngữ pháp N3 (đợt 3)
+
+- Thêm 191 mẫu N3 (`content/grammar/src/n3.txt`), tổng sổ 424 mẫu (N5 80, N4 153, N3 191). Rà phủ đủ nhóm わけ/こと/もの, phỏng đoán chắc chắn (に違いない, に決まっている, はずがない…), mức độ (ほど/くらい/さえ/こそ), nhấn mạnh và hạ thấp (なんか/なんて/だって/まで), thêm ý (だけでなく/ばかりか/うえに), nguyên nhân tốt–xấu (おかげで/せいで/ため), nhượng bộ (くせに/ながらも/にしては/わりに/にしても), thời điểm (たとたん/最中に/途中で/ついでに/ところに), biến đổi (につれて/にしたがって/一方だ), hậu tố động từ (かける/きる/直す/合う/込む/っぱなし), tính chất (がち/気味/っぽい/だらけ/向け), cảm xúc (てたまらない/てしかたがない/ずにはいられない), trích dẫn và định nghĩa (ということは/というのは/といっても/といえば/とは), trợ từ ghép (によって/に対して/にとって/として/をもとに/をきっかけに/を通して…), phó từ đi với phủ định (なかなか/決して/二度と/ろくに/別に) và phó từ thái độ (せっかく/どうせ/さすが/つい/まさか/やはり), hậu tố 的/化/性.
+- Gồm đủ 12 điểm ngữ pháp bài học còn thiếu trang ghi ở đợt N4 (わけがない, と言われている, だって, なんて, おかげで/せいで, ば〜ほど, っけ, てみせる, だらけ, にしては, んじゃなかった, きれない).
+- Mỗi mẫu: cách nối, bí danh, giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (191 file mới, 0 thiếu).
+- Dịch đủ 12 ngôn ngữ, cả 12 đều 424/424 mẫu. zh-Hant chuyển từ zh-Hans bằng bảng ký tự + cụm từ ngữ cảnh và chọn từ Đài Loan (計程車, 網路, 資訊…), rồi tự rà.
+- `npm run verify` xanh.
