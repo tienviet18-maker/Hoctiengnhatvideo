@@ -2037,6 +2037,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 141,
   "clipStart": 0,
   "clipEnd": 389
+ },
+ {
+  "id": "annnews-autumn-leaves-reach-tokyo",
+  "youtubeId": "xYZ3tALPvFU",
+  "titles": {
+   "vi": "Tin tức ANN: Lá đỏ đến Tokyo, trời ấm như tháng 10",
+   "en": "ANN News: Autumn leaves reach Tokyo, October-like warmth",
+   "zh-Hans": "ANN新闻：红叶抵达东京，暖如10月",
+   "zh-Hant": "ANN新聞：紅葉抵達東京，暖如10月",
+   "ko": "ANN 뉴스: 단풍 도쿄 도착, 10월 같은 따뜻함",
+   "tl": "ANN Balita: Taglagas na dahon sa Tokyo, init ng Oktubre",
+   "ne": "ANN समाचार: टोकियोमा शरदका पात, अक्टोबरजस्तो न्यानो",
+   "id": "Berita ANN: Daun musim gugur tiba di Tokyo, hangat seperti Oktober",
+   "pt": "Notícias ANN: Folhas de outono em Tóquio, calor de outubro",
+   "my": "ANN သတင်း: တိုကျိုကို ရွက်နီရောက်၊ အောက်တိုဘာလို နွေး",
+   "th": "ข่าว ANN: ใบไม้เปลี่ยนสีถึงโตเกียว อุ่นเหมือนตุลาคม"
+  },
+  "level": "N2",
+  "category": "news",
+  "durationSec": 172,
+  "free": false,
+  "lineCount": 18,
+  "clipStart": 0,
+  "clipEnd": 172
  }
 ];
 
