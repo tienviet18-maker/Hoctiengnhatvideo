@@ -7255,7 +7255,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep16-dad-cooks-pho.webp"
+  "cover": "/covers/mai-chan-ep16-dad-cooks-pho.webp",
+  "hidden": true,
+  "replacedBy": "maichan-15"
  },
  {
   "id": "the-train-etiquette",
@@ -7309,7 +7311,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep18-new-year-card.webp"
+  "cover": "/covers/mai-chan-ep18-new-year-card.webp",
+  "hidden": true,
+  "replacedBy": "maichan-16"
  },
  {
   "id": "the-onsen-trip",
@@ -7349,7 +7353,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep19-christmas.webp"
+  "cover": "/covers/mai-chan-ep19-christmas.webp",
+  "hidden": true,
+  "replacedBy": "maichan-17"
  },
  {
   "id": "mai-chan-ep20-year-end-clean",
@@ -7362,7 +7368,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep20-year-end-clean.webp"
+  "cover": "/covers/mai-chan-ep20-year-end-clean.webp",
+  "hidden": true,
+  "replacedBy": "maichan-18"
  },
  {
   "id": "the-year-end-party",
@@ -12981,6 +12989,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-14/chapter.mp3",
    "durationSec": 152.952
+  }
+ },
+ {
+  "id": "maichan-15",
+  "titles": {
+   "vi": "Mai-chan (15): Nồi phở của bố",
+   "en": "Mai-chan (15): Dad's Pho",
+   "zh-Hans": "小麦（15）：爸爸的河粉",
+   "zh-Hant": "小麥（15）：爸爸的河粉",
+   "ko": "마이짱 (15): 아빠의 쌀국수",
+   "tl": "Mai-chan (15): Ang Pho ni Tatay",
+   "ne": "माई-चान (१५): बुबाको फो",
+   "id": "Mai-chan (15): Pho Buatan Ayah",
+   "pt": "Mai-chan (15): O Pho do Papai",
+   "my": "မိုင်ချန် (၁၅): အဖေ့ရဲ့ ဖိုး",
+   "th": "ไมจัง (15): เฝอของพ่อ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-15.webp",
+  "series": {
+   "id": "maichan",
+   "index": 15
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-15/chapter.mp3",
+   "durationSec": 164.28
+  }
+ },
+ {
+  "id": "maichan-16",
+  "titles": {
+   "vi": "Mai-chan (16): Con cừu-dê",
+   "en": "Mai-chan (16): The Sheep-Goat",
+   "zh-Hans": "小麦（16）：绵羊山羊",
+   "zh-Hant": "小麥（16）：綿羊山羊",
+   "ko": "마이짱 (16): 양염소",
+   "tl": "Mai-chan (16): Ang Tupa-Kambing",
+   "ne": "माई-चान (१६): भेडा-बाख्रा",
+   "id": "Mai-chan (16): Domba-Kambing",
+   "pt": "Mai-chan (16): A Ovelha-Cabra",
+   "my": "မိုင်ချန် (၁၆): သိုး-ဆိတ်",
+   "th": "ไมจัง (16): แกะแพะ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-16.webp",
+  "series": {
+   "id": "maichan",
+   "index": 16
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-16/chapter.mp3",
+   "durationSec": 165.816
+  }
+ },
+ {
+  "id": "maichan-17",
+  "titles": {
+   "vi": "Mai-chan (17): Tấm bản đồ gửi ông già Noel",
+   "en": "Mai-chan (17): A Map for Santa",
+   "zh-Hans": "小麦（17）：给圣诞老人的地图",
+   "zh-Hant": "小麥（17）：給聖誕老人的地圖",
+   "ko": "마이짱 (17): 산타에게 보내는 지도",
+   "tl": "Mai-chan (17): Mapa para kay Santa",
+   "ne": "माई-चान (१७): सान्ताका लागि नक्सा",
+   "id": "Mai-chan (17): Peta untuk Sinterklas",
+   "pt": "Mai-chan (17): Um Mapa para o Papai Noel",
+   "my": "မိုင်ချန် (၁၇): ဆန်တာအတွက် မြေပုံ",
+   "th": "ไมจัง (17): แผนที่ถึงซานต้า"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-17.webp",
+  "series": {
+   "id": "maichan",
+   "index": 17
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-17/chapter.mp3",
+   "durationSec": 166.032
+  }
+ },
+ {
+  "id": "maichan-18",
+  "titles": {
+   "vi": "Mai-chan (18): Tổng vệ sinh cuối năm",
+   "en": "Mai-chan (18): The Big Year-End Cleaning",
+   "zh-Hans": "小麦（18）：年末大扫除",
+   "zh-Hant": "小麥（18）：年末大掃除",
+   "ko": "마이짱 (18): 연말 대청소",
+   "tl": "Mai-chan (18): Malaking Linis sa Katapusan ng Taon",
+   "ne": "माई-चान (१८): वर्षान्तको ठूलो सरसफाइ",
+   "id": "Mai-chan (18): Bersih-Bersih Akhir Tahun",
+   "pt": "Mai-chan (18): A Grande Faxina de Fim de Ano",
+   "my": "မိုင်ချန် (၁၈): နှစ်ကုန် အိမ်သန့်ရှင်းရေး",
+   "th": "ไมจัง (18): ทำความสะอาดใหญ่ส่งท้ายปี"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-18.webp",
+  "series": {
+   "id": "maichan",
+   "index": 18
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-18/chapter.mp3",
+   "durationSec": 162.552
   }
  },
  {

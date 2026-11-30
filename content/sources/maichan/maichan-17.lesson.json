@@ -1,0 +1,180 @@
+{
+ "grammarPoints": [
+  {
+   "pattern": "〜かな",
+   "example": 2,
+   "meaning": {
+    "vi": "Không biết ~ nhỉ (tự hỏi). 来られるかな = không biết có đến được không.",
+    "en": "I wonder ~. 来られるかな = I wonder if he can come.",
+    "zh-Hans": "……吗（自问）。来られるかな＝能来吗。",
+    "ko": "~할까? 올 수 있을까?",
+    "tl": "~ kaya? Makakapunta kaya?",
+    "ne": "~ होला? आउन सक्लान्?",
+    "id": "~ ya? Bisa datang tidak, ya?",
+    "pt": "Será que ~? Será que consegue vir?",
+    "my": "~ လားမသိ။ လာနိုင်မလား။",
+    "th": "~ นะ มาได้ไหมนะ"
+   }
+  },
+  {
+   "pattern": "〜そう",
+   "example": 8,
+   "meaning": {
+    "vi": "Trông có vẻ ~. かなしそう = trông buồn.",
+    "en": "Looks ~. かなしそう = looks sad.",
+    "zh-Hans": "看起来……。かなしそう＝看起来很难过。",
+    "ko": "~해 보이다. 슬퍼 보인다.",
+    "tl": "Mukhang ~. Mukhang malungkot.",
+    "ne": "~ देखिनु। दुःखी देखिन्छ।",
+    "id": "Tampak ~. Tampak sedih.",
+    "pt": "Parece ~. Parece triste.",
+    "my": "~ ပုံရ။ ဝမ်းနည်းပုံရတယ်။",
+    "th": "ดู ~ ดูเศร้า"
+   }
+  },
+  {
+   "pattern": "〜たら",
+   "example": 18,
+   "meaning": {
+    "vi": "Nếu ~ thì. おなかがすいたら = nếu bị đói.",
+    "en": "If/when ~. おなかがすいたら = if he gets hungry.",
+    "zh-Hans": "如果……的话。おなかがすいたら＝如果肚子饿了。",
+    "ko": "~면. 배고프면.",
+    "tl": "Kung ~. Kung magutom.",
+    "ne": "~ भने। भोक लाग्यो भने।",
+    "id": "Kalau ~. Kalau lapar.",
+    "pt": "Se ~. Se ficar com fome.",
+    "my": "~ ရင်။ ဗိုက်ဆာရင်။",
+    "th": "ถ้า ~ ถ้าหิว"
+   }
+  },
+  {
+   "pattern": "〜だけ",
+   "example": 31,
+   "meaning": {
+    "vi": "Chỉ ~. 一まいだけ = chỉ một cái.",
+    "en": "Only ~. 一まいだけ = only one.",
+    "zh-Hans": "只……。一まいだけ＝只有一块。",
+    "ko": "~만. 한 개만.",
+    "tl": "~ lang. Isa lang.",
+    "ne": "~ मात्र। एउटा मात्र।",
+    "id": "Hanya ~. Hanya satu.",
+    "pt": "Só ~. Só um.",
+    "my": "~ ပဲ။ တစ်ချပ်ပဲ။",
+    "th": "แค่ ~ แค่ชิ้นเดียว"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "ja": "ビンくんは、どうして元気がありませんでしたか。",
+   "choices": [
+    "おなかがすいたから",
+    "かぜをひいたから",
+    "家に、えんとつがないから",
+    "おもちゃがないから"
+   ],
+   "answer": 2,
+   "explain": {
+    "vi": "Câu 4: vì nhà không có ống khói.",
+    "en": "Sentence 4: because there is no chimney.",
+    "zh-Hans": "第4句：因为家里没有烟囱。",
+    "ko": "4번 문장: 집에 굴뚝이 없어서.",
+    "tl": "Pangungusap 4: walang tsimenea.",
+    "ne": "वाक्य ४: घरमा चिम्नी नभएकाले।",
+    "id": "Kalimat 4: karena tidak ada cerobong.",
+    "pt": "Frase 4: porque não há chaminé.",
+    "my": "ဝါကျ ၄: မီးခိုးခေါင်းတိုင် မရှိလို့။",
+    "th": "ประโยค 4: เพราะบ้านไม่มีปล่องไฟ"
+   }
+  },
+  {
+   "ja": "マイちゃんの家は、アパートの何かいですか。",
+   "choices": [
+    "五かい",
+    "三かい",
+    "二かい",
+    "十かい"
+   ],
+   "answer": 0,
+   "explain": {
+    "vi": "Câu 5: tầng năm.",
+    "en": "Sentence 5: fifth floor.",
+    "zh-Hans": "第5句：五楼。",
+    "ko": "5번 문장: 5층.",
+    "tl": "Pangungusap 5: ikalimang palapag.",
+    "ne": "वाक्य ५: पाँचौँ तला।",
+    "id": "Kalimat 5: lantai lima.",
+    "pt": "Frase 5: quinto andar.",
+    "my": "ဝါကျ ၅: ငါးထပ်။",
+    "th": "ประโยค 5: ชั้นห้า"
+   }
+  },
+  {
+   "ja": "二人は、げんかんに何をおきましたか。",
+   "choices": [
+    "地図とケーキ",
+    "手紙とりんご",
+    "くつしたとおかし",
+    "地図、牛乳、クッキー"
+   ],
+   "answer": 3,
+   "explain": {
+    "vi": "Câu 18: bản đồ, sữa và bánh quy.",
+    "en": "Sentence 18: the map, milk and cookies.",
+    "zh-Hans": "第18句：地图、牛奶和饼干。",
+    "ko": "18번 문장: 지도, 우유, 쿠키.",
+    "tl": "Pangungusap 18: mapa, gatas at cookies.",
+    "ne": "वाक्य १८: नक्सा, दूध र बिस्कुट।",
+    "id": "Kalimat 18: peta, susu, dan kue.",
+    "pt": "Frase 18: mapa, leite e biscoitos.",
+    "my": "ဝါကျ ၁၈: မြေပုံ၊ နွားနို့၊ ကွတ်ကီး။",
+    "th": "ประโยค 18: แผนที่ นม และคุกกี้"
+   }
+  },
+  {
+   "ja": "夜、げんかんにいたのは、だれですか。",
+   "choices": [
+    "赤い服のサンタさん",
+    "ねまきのお父さん",
+    "お母さん",
+    "ビンくん"
+   ],
+   "answer": 1,
+   "explain": {
+    "vi": "Câu 25: là bố mặc đồ ngủ.",
+    "en": "Sentence 25: Dad in pajamas.",
+    "zh-Hans": "第25句：穿睡衣的爸爸。",
+    "ko": "25번 문장: 잠옷 차림의 아빠.",
+    "tl": "Pangungusap 25: si Tatay na nakapantulog.",
+    "ne": "वाक्य २५: सुत्ने लुगामा बुबा।",
+    "id": "Kalimat 25: Ayah berpiyama.",
+    "pt": "Frase 25: o papai de pijama.",
+    "my": "ဝါကျ ၂၅: ညဝတ်နဲ့ အဖေ။",
+    "th": "ประโยค 25: พ่อในชุดนอน"
+   }
+  },
+  {
+   "ja": "新しい手紙の字は、だれの字にそっくりでしたか。",
+   "choices": [
+    "お母さん",
+    "ビンくん",
+    "お父さん",
+    "先生"
+   ],
+   "answer": 2,
+   "explain": {
+    "vi": "Câu 37: giống hệt chữ của bố.",
+    "en": "Sentence 37: just like Dad's handwriting.",
+    "zh-Hans": "第37句：跟爸爸的字一模一样。",
+    "ko": "37번 문장: 아빠 글씨와 똑같다.",
+    "tl": "Pangungusap 37: kamukha ng sulat ni Tatay.",
+    "ne": "वाक्य ३७: बुबाको अक्षरजस्तै।",
+    "id": "Kalimat 37: persis tulisan Ayah.",
+    "pt": "Frase 37: igual à letra do papai.",
+    "my": "ဝါကျ ၃၇: အဖေ့လက်ရေးနဲ့ တူတယ်။",
+    "th": "ประโยค 37: เหมือนลายมือพ่อ"
+   }
+  }
+ ]
+}

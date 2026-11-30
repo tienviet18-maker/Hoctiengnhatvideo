@@ -1469,3 +1469,25 @@ Nhánh `claude/maichan-v2-batch3`. Khối đăng ký "làm lại Mai-chan + văn
 - Bài học: 4 điểm ngữ pháp và 5 câu hỏi mỗi tập, vị trí đáp án được xoay.
 - Bìa: motif `mai11`–`mai14`. Glossary maichan thêm 27 từ N5.
 - Romaji: thêm phrases cho はっぱ, なみだ, なかないよ; thêm tên ゆき ở tập 12 để viết hoa Yukichan.
+
+## Mai-chan v2 — đợt 4: tập 15–18 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch4`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Đây là sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-15 | Nồi phở của bố (おばあちゃんの味) | 40 | 788 | 2,7 phút | mai-chan-ep16-dad-cooks-pho |
+| maichan-16 | Con cừu-dê (ひつヤギ) | 40 | 786 | 2,8 phút | mai-chan-ep18-new-year-card |
+| maichan-17 | Tấm bản đồ gửi ông già Noel (サンタさんへの地図) | 40 | 798 | 2,8 phút | mai-chan-ep19-christmas |
+| maichan-18 | Tổng vệ sinh cuối năm (ぴかぴか大そうじ) | 40 | 776 | 2,7 phút | mai-chan-ep20-year-end-clean |
+
+- Cả 4 tập là N5, VIP. Tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 15: bố nấu phở theo cuốn sổ của bà. Bà cụ Yamada hàng xóm ăn cùng. Bin cho quá nhiều ớt. Bố rưng rưng: 「……おばあちゃんの味だ。」
+  - 16: thiệp năm mới. Năm con cừu (Nhật) hay con dê (Việt)? Mai vẽ "ひつヤギ". Bà gọi điện: 「二つの国のまん中にいる、かわいい子。」
+  - 17: nhà ở tầng 5 không có ống khói, hai chị em vẽ bản đồ cho ông già Noel. Mai thấy bố mặc đồ ngủ ăn bánh quy, nhưng giữ bí mật cho em.
+  - 18: dọn nhà ngày 30/12. Tìm thấy bút chì, tiền, xe của Bin, thư cũ của bà, bài tập mất từ mùa xuân. Bin lau cửa sổ càng bẩn hơn. Tối ăn 年こしそば.
+- Câu 38 tập 15 đổi lời để không trùng một câu trong `tamcam-2`.
+- Glossary maichan thêm 20 từ N5.
+- Romaji/furigana: sửa 来られる (こられる, trước đó tách sai thành きた) và thêm phrases ほね, とうがらし, つの, げんかん, ねまき, そうじ, つくえ, しゅくだい, はこ.
+- Bìa: motif `mai15`–`mai18`.
