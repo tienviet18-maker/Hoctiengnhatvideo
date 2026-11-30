@@ -1737,3 +1737,10 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - Glossary maichan thêm 9 từ (パーティー, エプロン, マイク, レジ, 約束, 野菜, バス, 乗る, 機械). Phrases sửa romaji/furigana: なみだ, ひみつって, こな, うわあ, 歩くんだ (kuromoji đọc 歩 là あゆみ), ふくろ, ただいま, 作ってもいい, 十分 (じゅっぷん), 三十分, 六つ, 四本, 七本, 五万こ, 台所, 味, その間.
 - Tập 63 bỏ 『』 lồng trong 「」 ở hai câu Bin đọc vở (romaji bị lặp dấu ngoặc).
 - Bìa: motif `mai59`–`mai63`.
+
+## 2026-11-30 — Claude: cho Google lập chỉ mục (Việt bật), thêm sitemap
+
+- Tách cờ: `SEARCH_INDEXING = true` (mới, `src/lib/firebase-config.ts`) cho robots.txt, sitemap.xml và thẻ robots của layout; `PRELAUNCH = true` giữ nguyên, chỉ còn khoá nút mua VIP. Việt bật lập chỉ mục 30/11, chưa mở bán.
+- `src/app/sitemap.ts` (static): trang chủ, /video, /books, /paths, các lộ trình, mọi video, mọi truyện đang hiện (truyện ẩn vẫn noindex, không vào sitemap) — 727 URL ở bản build thử. robots.txt trỏ tới sitemap.
+- Khi mở bán (PRELAUNCH = false): cập nhật trang MiraiGo trên vimai.jp (vimai-ecosystem: seed, overlays, D1) cho khớp.
+- Build trong sandbox không tải được font Google (mạng chặn); QC, test, typecheck, lint xanh; build thử với font tạm thay thế xanh. Cần chạy `npm run verify` + `npx wrangler deploy` trên máy có mạng.
