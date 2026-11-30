@@ -4064,7 +4064,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 11,
-  "cover": "/covers/hana-the-nose.webp"
+  "cover": "/covers/hana-the-nose.webp",
+  "hidden": true,
+  "replacedBy": "hana-1"
  },
  {
   "id": "sanmai-no-ofuda",
@@ -12590,6 +12592,37 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/mikan-1/chapter.mp3",
    "durationSec": 427.776
+  }
+ },
+ {
+  "id": "hana-1",
+  "titles": {
+   "vi": "Cái mũi",
+   "en": "The Nose",
+   "zh-Hans": "鼻子",
+   "zh-Hant": "鼻子",
+   "ko": "코",
+   "tl": "Ang Ilong",
+   "ne": "नाक",
+   "id": "Hidung",
+   "pt": "O Nariz",
+   "my": "နှာခေါင်း",
+   "th": "จมูก"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 79,
+  "cover": "/covers/hana-1.webp",
+  "series": {
+   "id": "hana",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/hana-1/chapter.mp3",
+   "durationSec": 496.176
   }
  },
  {
