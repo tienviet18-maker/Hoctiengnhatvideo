@@ -841,6 +841,7 @@ import v2LifeJikan3 from "../../content/stories/life-jikan-3.json";
 import v2LifeChie1 from "../../content/stories/life-chie-1.json";
 import v2LifeChie2 from "../../content/stories/life-chie-2.json";
 import v2LifeChie3 from "../../content/stories/life-chie-3.json";
+import v2LifeYojo1 from "../../content/stories/life-yojo-1.json";
 // --- hết kệ S sách nổi tiếng: import ---
 
 export const VIDEOS: VideoContent[] = [
@@ -1685,6 +1686,7 @@ export const STORIES: StoryContent[] = [
   v2LifeChie1 as unknown as StoryContent,
   v2LifeChie2 as unknown as StoryContent,
   v2LifeChie3 as unknown as StoryContent,
+  v2LifeYojo1 as unknown as StoryContent,
   // --- hết kệ S sách nổi tiếng ---
 ];
 
