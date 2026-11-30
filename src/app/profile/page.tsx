@@ -4,10 +4,11 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useLang } from "../../components/LangProvider";
+import { LanguageOptions } from "../../components/LanguagePicker";
 import Paywall from "../../components/Paywall";
 import AccountCard from "../../components/AccountCard";
 import { useAccount } from "../../lib/account";
-import { LANGUAGE_CODES, LANGUAGE_NAMES, pickText } from "../../lib/i18n";
+import { LANGUAGE_NAMES, pickText } from "../../lib/i18n";
 import { VIMAI_APPS, writeReviewUrl } from "../../lib/vimai";
 
 const RESET_LABEL = { vi: "Làm lại từ đầu (xoá dữ liệu trên máy này)", en: "Start over (clear data on this device)" };
@@ -151,20 +152,7 @@ export default function ProfilePage() {
           >
             <div aria-hidden style={{ width: 36, height: 4, borderRadius: 2, background: "var(--border)", margin: "4px auto 10px" }} />
             <div style={{ fontSize: 16, fontWeight: 700, padding: "0 20px 8px" }}>{ui.profile.language}</div>
-            {LANGUAGE_CODES.map((code) => (
-              <button
-                key={code}
-                type="button"
-                onClick={() => {
-                  updateProfile({ lang: code });
-                  setLangOpen(false);
-                }}
-                style={{ ...row, padding: "0 20px", fontWeight: code === lang ? 700 : 500, background: code === lang ? "#EAF0F8" : "transparent" }}
-              >
-                {LANGUAGE_NAMES[code]}
-                {code === lang && <span style={{ marginLeft: "auto", color: "var(--navy)", fontWeight: 800 }}>✓</span>}
-              </button>
-            ))}
+            <LanguageOptions onPicked={() => setLangOpen(false)} />
           </div>
         </div>
       )}
