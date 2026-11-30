@@ -4118,7 +4118,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "aozora-adapted",
   "free": true,
   "sentenceCount": 12,
-  "cover": "/covers/sero-hiki-no-goshu.webp"
+  "cover": "/covers/sero-hiki-no-goshu.webp",
+  "hidden": true,
+  "replacedBy": "goshu-1"
  },
  {
   "id": "yamanashi",
@@ -12607,7 +12609,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Hidung",
    "pt": "O Nariz",
    "my": "နှာခေါင်း",
-   "th": "จมูก"
+   "th": "จมูก",
+   "si": "නාසය"
   },
   "level": "N3",
   "topic": "classic-literature",
@@ -12623,6 +12626,68 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/hana-1/chapter.mp3",
    "durationSec": 496.176
+  }
+ },
+ {
+  "id": "goshu-1",
+  "titles": {
+   "vi": "Gauche chơi cello (1): Con mèo và chim cu",
+   "en": "Gauche the Cellist (1): The Cat and the Cuckoo",
+   "zh-Hans": "大提琴手高修（1）：猫和布谷鸟",
+   "zh-Hant": "大提琴手高修（1）：貓和布穀鳥",
+   "ko": "첼로 켜는 고슈 (1): 고양이와 뻐꾸기",
+   "tl": "Si Gauche na Cellist (1): Ang Pusa at ang Kukuk",
+   "ne": "सेलोवादक गोश (१): बिरालो र कोइली",
+   "id": "Gauche si Pemain Selo (1): Kucing dan Burung Kukuk",
+   "pt": "Gauche, o Violoncelista (1): O Gato e o Cuco",
+   "my": "တယောကြီးတီးသူ ဂေါ်ရှူ (၁): ကြောင်နဲ့ ဥဩငှက်",
+   "th": "โกชนักเชลโล (1): แมวกับนกกาเหว่า"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": true,
+  "sentenceCount": 71,
+  "cover": "/covers/goshu-1.webp",
+  "series": {
+   "id": "goshu",
+   "index": 1
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/goshu-1/chapter.mp3",
+   "durationSec": 416.736
+  }
+ },
+ {
+  "id": "goshu-2",
+  "titles": {
+   "vi": "Gauche chơi cello (2): Đêm hòa nhạc",
+   "en": "Gauche the Cellist (2): The Concert",
+   "zh-Hans": "大提琴手高修（2）：音乐会之夜",
+   "zh-Hant": "大提琴手高修（2）：音樂會之夜",
+   "ko": "첼로 켜는 고슈 (2): 음악회",
+   "tl": "Si Gauche na Cellist (2): Ang Konsiyerto",
+   "ne": "सेलोवादक गोश (२): संगीत कार्यक्रम",
+   "id": "Gauche si Pemain Selo (2): Malam Konser",
+   "pt": "Gauche, o Violoncelista (2): O Concerto",
+   "my": "တယောကြီးတီးသူ ဂေါ်ရှူ (၂): ဂီတပွဲ",
+   "th": "โกชนักเชลโล (2): คืนคอนเสิร์ต"
+  },
+  "level": "N3",
+  "topic": "classic-literature",
+  "source": "aozora-adapted",
+  "free": false,
+  "sentenceCount": 69,
+  "cover": "/covers/goshu-2.webp",
+  "series": {
+   "id": "goshu",
+   "index": 2
+  },
+  "shelf": "literature",
+  "audioTrack": {
+   "src": "/audio/goshu-2/chapter.mp3",
+   "durationSec": 409.08
   }
  },
  {
@@ -14427,7 +14492,7 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "shelf": "ghost",
   "audioTrack": {
    "src": "/audio/mystery-hoichi-1/chapter.mp3",
-   "durationSec": 355.78
+   "durationSec": 362.11
   }
  },
  {
@@ -14459,7 +14524,7 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "shelf": "ghost",
   "audioTrack": {
    "src": "/audio/mystery-hoichi-2/chapter.mp3",
-   "durationSec": 371.71
+   "durationSec": 373.54
   }
  },
  {
@@ -14864,7 +14929,7 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "shelf": "mystery",
   "audioTrack": {
    "src": "/audio/mystery-nisen-3/chapter.mp3",
-   "durationSec": 459.38
+   "durationSec": 459.14
   }
  },
  {
@@ -15462,6 +15527,99 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/furusato-vn-tatden-2/chapter.mp3",
    "durationSec": 300.312
+  }
+ },
+ {
+  "id": "mystery-rokuro-1",
+  "titles": {
+   "vi": "Rokuro-kubi (1): Ngôi nhà trong núi",
+   "en": "Rokuro-Kubi (1): The House in the Mountains",
+   "zh-Hans": "辘轳首（一）：山中的房子",
+   "zh-Hant": "轆轤首（一）：山中的房子",
+   "ko": "로쿠로쿠비 (1): 산속의 집",
+   "tl": "Rokuro-kubi (1): Ang Bahay sa Bundok",
+   "ne": "रोकुरो-कुबी (१): पहाडको घर",
+   "id": "Rokuro-kubi (1): Rumah di Pegunungan",
+   "pt": "Rokuro-kubi (1): A Casa nas Montanhas",
+   "my": "ရိုကူရိုကူဘိ (၁): တောင်ပေါ်က အိမ်",
+   "th": "โรคุโระคุบิ (1): บ้านในภูเขา"
+  },
+  "level": "N3",
+  "topic": "classic-ghost",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 51,
+  "cover": "/covers/mystery-rokuro-1.webp",
+  "series": {
+   "id": "mystery-rokuro",
+   "index": 1
+  },
+  "shelf": "ghost",
+  "audioTrack": {
+   "src": "/audio/mystery-rokuro-1/chapter.mp3",
+   "durationSec": 351
+  }
+ },
+ {
+  "id": "mystery-rokuro-2",
+  "titles": {
+   "vi": "Rokuro-kubi (2): Cái đầu trên tay áo",
+   "en": "Rokuro-Kubi (2): The Head on the Sleeve",
+   "zh-Hans": "辘轳首（二）：袖子上的头",
+   "zh-Hant": "轆轤首（二）：袖子上的頭",
+   "ko": "로쿠로쿠비 (2): 소매의 머리",
+   "tl": "Rokuro-kubi (2): Ang Ulo sa Manggas",
+   "ne": "रोकुरो-कुबी (२): बाहुलामा टाउको",
+   "id": "Rokuro-kubi (2): Kepala di Lengan Jubah",
+   "pt": "Rokuro-kubi (2): A Cabeça na Manga",
+   "my": "ရိုကူရိုကူဘိ (၂): လက်ပေါ်က ခေါင်း",
+   "th": "โรคุโระคุบิ (2): หัวบนแขนเสื้อ"
+  },
+  "level": "N3",
+  "topic": "classic-ghost",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 49,
+  "cover": "/covers/mystery-rokuro-2.webp",
+  "series": {
+   "id": "mystery-rokuro",
+   "index": 2
+  },
+  "shelf": "ghost",
+  "audioTrack": {
+   "src": "/audio/mystery-rokuro-2/chapter.mp3",
+   "durationSec": 354.77
+  }
+ },
+ {
+  "id": "mystery-chawan-1",
+  "titles": {
+   "vi": "Trong chén trà",
+   "en": "In a Cup of Tea",
+   "zh-Hans": "茶碗之中",
+   "zh-Hant": "茶碗之中",
+   "ko": "찻잔 속",
+   "tl": "Sa Loob ng Tasa ng Tsaa",
+   "ne": "चियाको कपभित्र",
+   "id": "Di Dalam Cangkir Teh",
+   "pt": "Dentro de uma Xícara de Chá",
+   "my": "လက်ဖက်ရည်ခွက်ထဲမှာ",
+   "th": "ในถ้วยชา"
+  },
+  "level": "N3",
+  "topic": "classic-ghost",
+  "source": "original",
+  "free": true,
+  "sentenceCount": 47,
+  "cover": "/covers/mystery-chawan-1.webp",
+  "series": {
+   "id": "mystery-chawan",
+   "index": 1
+  },
+  "shelf": "ghost",
+  "audioTrack": {
+   "src": "/audio/mystery-chawan-1/chapter.mp3",
+   "durationSec": 318.6
   }
  },
  {
@@ -16467,7 +16625,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Buku Kas Waktu",
    "pt": "O Orçamento do Tempo",
    "my": "အချိန်စာရင်း",
-   "th": "บัญชีรายจ่ายของเวลา"
+   "th": "บัญชีรายจ่ายของเวลา",
+   "si": "කාල අයවැය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16511,7 +16670,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Berani Menolak",
    "pt": "A Coragem de Dizer Não",
    "my": "ငြင်းရဲတဲ့ သတ္တိ",
-   "th": "กล้าที่จะปฏิเสธ"
+   "th": "กล้าที่จะปฏิเสธ",
+   "si": "බැහැ කියන්න ධෛර්යය"
   },
   "level": "N3",
   "topic": "self-help",
@@ -16555,7 +16715,8 @@ export const STORY_INDEX: StoryIndexItem[] = [
    "id": "Satu Jam yang Lapang",
    "pt": "A Hora em Branco",
    "my": "လွတ်လပ်တဲ့ တစ်နာရီ",
-   "th": "หนึ่งชั่วโมงที่ว่างไว้"
+   "th": "หนึ่งชั่วโมงที่ว่างไว้",
+   "si": "හිස් පැය"
   },
   "level": "N3",
   "topic": "self-help",
