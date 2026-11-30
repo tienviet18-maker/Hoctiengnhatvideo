@@ -8036,7 +8036,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep42-rainy-season.webp"
+  "cover": "/covers/mai-chan-ep42-rainy-season.webp",
+  "hidden": true,
+  "replacedBy": "maichan-39"
  },
  {
   "id": "the-noisy-neighbor",
@@ -8075,7 +8077,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep43-tanabata.webp"
+  "cover": "/covers/mai-chan-ep43-tanabata.webp",
+  "hidden": true,
+  "replacedBy": "maichan-40"
  },
  {
   "id": "mai-chan-ep44-summer-festival",
@@ -8088,7 +8092,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep44-summer-festival.webp"
+  "cover": "/covers/mai-chan-ep44-summer-festival.webp",
+  "hidden": true,
+  "replacedBy": "maichan-41"
  },
  {
   "id": "the-aircon-cleaning",
@@ -8127,7 +8133,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep45-pool-day.webp"
+  "cover": "/covers/mai-chan-ep45-pool-day.webp",
+  "hidden": true,
+  "replacedBy": "maichan-42"
  },
  {
   "id": "mai-chan-ep46-obon",
@@ -13823,6 +13831,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-38/chapter.mp3",
    "durationSec": 155.184
+  }
+ },
+ {
+  "id": "maichan-39",
+  "titles": {
+   "vi": "Mai-chan (39): Mười một con búp bê cầu nắng",
+   "en": "Mai-chan (39): Eleven Teru-Teru Bozu",
+   "zh-Hans": "小麦（39）：十一个晴天娃娃",
+   "zh-Hant": "小麥（39）：十一個晴天娃娃",
+   "ko": "마이짱 (39): 열한 개의 데루데루보즈",
+   "tl": "Mai-chan (39): Labing-isang Teru-Teru Bozu",
+   "ne": "माई-चान (३९): एघारवटा तेरु-तेरु बोजु",
+   "id": "Mai-chan (39): Sebelas Boneka Teru-Teru",
+   "pt": "Mai-chan (39): Onze Teru-Teru Bozu",
+   "my": "မိုင်ချန် (၃၉): တဲရုတဲရုဘိုဇု ဆယ့်တစ်ရုပ်",
+   "th": "ไมจัง (39): ตุ๊กตาไล่ฝนสิบเอ็ดตัว"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-39.webp",
+  "series": {
+   "id": "maichan",
+   "index": 39
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-39/chapter.mp3",
+   "durationSec": 163.224
+  }
+ },
+ {
+  "id": "maichan-40",
+  "titles": {
+   "vi": "Mai-chan (40): Gặp nhau trên mây",
+   "en": "Mai-chan (40): Above the Clouds",
+   "zh-Hans": "小麦（40）：在云的上面",
+   "zh-Hant": "小麥（40）：在雲的上面",
+   "ko": "마이짱 (40): 구름 위에서",
+   "tl": "Mai-chan (40): Sa Itaas ng Ulap",
+   "ne": "माई-चान (४०): बादलमाथि",
+   "id": "Mai-chan (40): Di Atas Awan",
+   "pt": "Mai-chan (40): Acima das Nuvens",
+   "my": "မိုင်ချန် (၄၀): တိမ်ပေါ်မှာ",
+   "th": "ไมจัง (40): บนเมฆ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-40.webp",
+  "series": {
+   "id": "maichan",
+   "index": 40
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-40/chapter.mp3",
+   "durationSec": 170.4
+  }
+ },
+ {
+  "id": "maichan-41",
+  "titles": {
+   "vi": "Mai-chan (41): Chú cá vàng tên \"Takoyaki\"",
+   "en": "Mai-chan (41): A Goldfish Named Takoyaki",
+   "zh-Hans": "小麦（41）：名叫\"章鱼烧\"的金鱼",
+   "zh-Hant": "小麥（41）：名叫\"章魚燒\"的金魚",
+   "ko": "마이짱 (41): 금붕어 \"다코야키\"",
+   "tl": "Mai-chan (41): Ang Goldfish na si Takoyaki",
+   "ne": "माई-चान (४१): \"ताकोयाकी\" नामको सुनौलो माछा",
+   "id": "Mai-chan (41): Ikan Mas Bernama Takoyaki",
+   "pt": "Mai-chan (41): Um Peixinho Chamado Takoyaki",
+   "my": "မိုင်ချန် (၄၁): \"တာကိုယာကီ\" ရွှေငါးလေး",
+   "th": "ไมจัง (41): ปลาทองชื่อทาโกยากิ"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-41.webp",
+  "series": {
+   "id": "maichan",
+   "index": 41
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-41/chapter.mp3",
+   "durationSec": 160.296
+  }
+ },
+ {
+  "id": "maichan-42",
+  "titles": {
+   "vi": "Mai-chan (42): Dưới nước màu xanh",
+   "en": "Mai-chan (42): Blue Under the Water",
+   "zh-Hans": "小麦（42）：水里是蓝色的",
+   "zh-Hant": "小麥（42）：水裡是藍色的",
+   "ko": "마이짱 (42): 물속은 파래",
+   "tl": "Mai-chan (42): Asul sa Ilalim ng Tubig",
+   "ne": "माई-चान (४२): पानीमुनि निलो",
+   "id": "Mai-chan (42): Di Dalam Air Itu Biru",
+   "pt": "Mai-chan (42): Debaixo d’Água É Azul",
+   "my": "မိုင်ချန် (၄၂): ရေအောက်က အပြာရောင်",
+   "th": "ไมจัง (42): ใต้น้ำเป็นสีฟ้า"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-42.webp",
+  "series": {
+   "id": "maichan",
+   "index": 42
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-42/chapter.mp3",
+   "durationSec": 155.976
   }
  },
  {
