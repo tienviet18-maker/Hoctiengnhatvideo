@@ -1591,3 +1591,23 @@ Nhánh `claude/maichan-v2-batch8`. Khối đăng ký "làm lại Mai-chan + văn
   - 34: chị Saki lớp 6 cầm cờ vàng dẫn đoàn đi học tốt nghiệp. Mai viết thư 「いつも、ありがとう。」, nhận móc khóa hình lá cờ. Sáng hôm sau Mai tự sang đường "phải, trái, phải"; Bin hẹn tháng Tư cùng đi học (mở đường cho tập vào lớp 1).
 - Glossary maichan thêm 16 từ. Phrases sửa romaji/furigana: 一番上 (kuromoji đọc じょう), 三日 (みっか), 大きな木/木の下 (kuromoji đọc こ), ちらしずし, ちょきんばこ, 二まい, かえっこ, ふくろ, うしろ, なみだ, ぽろっと.
 - Bìa: motif `mai31`–`mai34`.
+
+## Mai-chan v2 — đợt 9: tập 35–38 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch9`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-35 | Bin vào lớp Một (ぼくのランドセル) | 40 | 761 | 2,7 phút | mai-chan-ep38-new-school-year |
+| maichan-36 | Con cá chép giấy của Bin (四つの魚) | 40 | 713 | 2,8 phút | mai-chan-ep39-childrens-day |
+| maichan-37 | Hai trăm năm mươi yên (二百五十円) | 40 | 762 | 2,8 phút | mai-chan-ep40-mothers-day |
+| maichan-38 | Bức tranh bụng bố (お父さんのおなか) | 40 | 706 | 2,6 phút | mai-chan-ep41-fathers-day |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 35: nối tiếp tập 34. Bin đeo cặp to hơn người, khóc ở cổng trường vì lớp chị ở tầng 3. Giờ ra chơi Mai chạy xuống thì Bin đã vui với bạn mới và Yuki cùng lớp, người hơi buồn lại là Mai. Về nhà Bin đòi đi đầu rồi quên "phải, trái, phải".
+  - 36: cờ cá chép chỉ có 3 con (bố, mẹ, con) nên hai chị em giành con xanh. Mai cùng Bin vẽ con cá giấy riêng; Bin cắn thử lá kashiwa-mochi, đội lá xương bồ làm samurai. Bố treo cá giấy lên trên cùng: 「小さくても、いちばん元気だよ！」
+  - 37: hai chị em góp 250 yên mua cẩm chướng 300 yên, cô bán hoa đưa bông cành ngắn. Bin hái thêm hoa vàng ven đường, thiệp viết 「おかあさん、だいすき。おこらないで。」 Tối đó mẹ nấu cà ri: 「母の日なのに、ぼくたちが、もらっちゃった！」
+  - 38: vẽ bố ngủ gật trên sofa, tranh của Bin bụng bố to đùng. Rửa xe, Bin xịt nước vào mặt bố, cả nhà ướt sũng. Bố dán tranh cạnh bàn, sáng hôm sau ăn ít "để khỏi giống bụng trong tranh", tối lại ăn hai miếng bánh.
+- Glossary maichan thêm 15 từ. Phrases sửa romaji/furigana: 角 (かど), 五日 (いつか), 三百円 (さんびゃく), 二百五十円, 魚の目 (kuromoji đọc うお), いちばん上 (じょう), こいのぼり, はっぱ, さむらい, 気持ちいい, ははは, つくえ, かべ, うしろ.
+- Bìa: motif `mai35`–`mai38`.
