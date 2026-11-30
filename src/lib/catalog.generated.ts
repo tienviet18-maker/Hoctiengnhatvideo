@@ -7682,7 +7682,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep29-ice-skating.webp"
+  "cover": "/covers/mai-chan-ep29-ice-skating.webp",
+  "hidden": true,
+  "replacedBy": "maichan-27"
  },
  {
   "id": "mai-chan-ep30-letter-to-santa",
@@ -7695,7 +7697,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep30-letter-to-santa.webp"
+  "cover": "/covers/mai-chan-ep30-letter-to-santa.webp",
+  "hidden": true,
+  "replacedBy": "maichan-17"
  },
  {
   "id": "the-laundromat",
@@ -7735,7 +7739,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep31-new-year-shrine.webp"
+  "cover": "/covers/mai-chan-ep31-new-year-shrine.webp",
+  "hidden": true,
+  "replacedBy": "maichan-28"
  },
  {
   "id": "mai-chan-ep32-setsubun",
@@ -7748,7 +7754,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep32-setsubun.webp"
+  "cover": "/covers/mai-chan-ep32-setsubun.webp",
+  "hidden": true,
+  "replacedBy": "maichan-29"
  },
  {
   "id": "the-wrong-train",
@@ -7787,7 +7795,9 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "source": "original",
   "free": true,
   "sentenceCount": 8,
-  "cover": "/covers/mai-chan-ep33-valentine.webp"
+  "cover": "/covers/mai-chan-ep33-valentine.webp",
+  "hidden": true,
+  "replacedBy": "maichan-30"
  },
  {
   "id": "mai-chan-ep34-hinamatsuri",
@@ -13425,6 +13435,130 @@ export const STORY_INDEX: StoryIndexItem[] = [
   "audioTrack": {
    "src": "/audio/maichan-26/chapter.mp3",
    "durationSec": 161.208
+  }
+ },
+ {
+  "id": "maichan-27",
+  "titles": {
+   "vi": "Mai-chan (27): Trượt băng cùng chim cánh cụt",
+   "en": "Mai-chan (27): Skating with a Penguin",
+   "zh-Hans": "小麦（27）：和企鹅一起滑冰",
+   "zh-Hant": "小麥（27）：和企鵝一起滑冰",
+   "ko": "마이짱 (27): 펭귄이랑 스케이트",
+   "tl": "Mai-chan (27): Pag-iisketing Kasama ang Penguin",
+   "ne": "माई-चान (२७): पेंगुइनसँग स्केटिङ",
+   "id": "Mai-chan (27): Berseluncur dengan Penguin",
+   "pt": "Mai-chan (27): Patinando com o Pinguim",
+   "my": "မိုင်ချန် (၂၇): ပင်ဂွင်းနဲ့ စကိတ်စီး",
+   "th": "ไมจัง (27): เล่นสเก็ตกับเพนกวิน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-27.webp",
+  "series": {
+   "id": "maichan",
+   "index": 27
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-27/chapter.mp3",
+   "durationSec": 146.76
+  }
+ },
+ {
+  "id": "maichan-28",
+  "titles": {
+   "vi": "Mai-chan (28): Quẻ xăm xui của Bin",
+   "en": "Mai-chan (28): Bin's Unlucky Fortune",
+   "zh-Hans": "小麦（28）：小斌抽到了凶签",
+   "zh-Hant": "小麥（28）：小斌抽到了兇籤",
+   "ko": "마이짱 (28): 빈의 흉 운세",
+   "tl": "Mai-chan (28): Ang Malas na Kapalaran ni Bin",
+   "ne": "माई-चान (२८): बिनको अशुभ भाग्य",
+   "id": "Mai-chan (28): Ramalan Sial Bin",
+   "pt": "Mai-chan (28): A Sorte Ruim do Bin",
+   "my": "မိုင်ချန် (၂၈): ဘင်ရဲ့ ကံဆိုးစာ",
+   "th": "ไมจัง (28): ใบเซียมซีโชคร้ายของบิน"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-28.webp",
+  "series": {
+   "id": "maichan",
+   "index": 28
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-28/chapter.mp3",
+   "durationSec": 152.112
+  }
+ },
+ {
+  "id": "maichan-29",
+  "titles": {
+   "vi": "Mai-chan (29): Ông quỷ đêm Setsubun",
+   "en": "Mai-chan (29): The Setsubun Ogre",
+   "zh-Hans": "小麦（29）：节分之夜的鬼",
+   "zh-Hant": "小麥（29）：節分之夜的鬼",
+   "ko": "마이짱 (29): 세츠분 밤의 도깨비",
+   "tl": "Mai-chan (29): Ang Ogre ng Setsubun",
+   "ne": "माई-चान (२९): सेत्सुबुनको राक्षस",
+   "id": "Mai-chan (29): Raksasa Malam Setsubun",
+   "pt": "Mai-chan (29): O Ogro do Setsubun",
+   "my": "မိုင်ချန် (၂၉): ဆက်ဆုဘွန်ညရဲ့ ဘီလူး",
+   "th": "ไมจัง (29): ยักษ์คืนเซ็ตสึบุง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-29.webp",
+  "series": {
+   "id": "maichan",
+   "index": 29
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-29/chapter.mp3",
+   "durationSec": 173.04
+  }
+ },
+ {
+  "id": "maichan-30",
+  "titles": {
+   "vi": "Mai-chan (30): Viên sô-cô-la trong túi quần",
+   "en": "Mai-chan (30): Chocolate in My Pocket",
+   "zh-Hans": "小麦（30）：口袋里的巧克力",
+   "zh-Hant": "小麥（30）：口袋裡的巧克力",
+   "ko": "마이짱 (30): 주머니 속 초콜릿",
+   "tl": "Mai-chan (30): Tsokolate sa Aking Bulsa",
+   "ne": "माई-चान (३०): खल्तीको चकलेट",
+   "id": "Mai-chan (30): Cokelat di Saku",
+   "pt": "Mai-chan (30): O Chocolate no Bolso",
+   "my": "မိုင်ချန် (၃၀): အိတ်ကပ်ထဲက ချောကလက်",
+   "th": "ไมจัง (30): ช็อกโกแลตในกระเป๋ากางเกง"
+  },
+  "level": "N5",
+  "topic": "daily-life-japan",
+  "source": "original",
+  "free": false,
+  "sentenceCount": 40,
+  "cover": "/covers/maichan-30.webp",
+  "series": {
+   "id": "maichan",
+   "index": 30
+  },
+  "shelf": "life-series",
+  "audioTrack": {
+   "src": "/audio/maichan-30/chapter.mp3",
+   "durationSec": 161.784
   }
  },
  {

@@ -1532,3 +1532,24 @@ Nhánh `claude/maichan-v2-batch6`. Khối đăng ký "làm lại Mai-chan + văn
   - 26: Mai tự nấu cơm lần đầu, đong nước bằng đốt ngón tay theo cách bà nội ở Việt Nam dạy. Bố cũng từng được dạy y như vậy.
 - Glossary maichan thêm 27 từ. Phrases sửa romaji/furigana: さかの下 (kuromoji đọc もと), 次の日曜日 (tránh tách 次の日 + 曜日), つくえ, きかい, じゅんび, しゅくだい, きょうりゅう, しゅやく, かたな, さむらい, かべ, まご, なっちゃう.
 - Bìa: motif `mai23`–`mai26`.
+
+## Mai-chan v2 — đợt 7: tập 27–30 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-27 | Trượt băng cùng chim cánh cụt (ペンギンと、いっしょ) | 40 | 660 | 2,4 phút | mai-chan-ep29-ice-skating |
+| maichan-28 | Quẻ xăm xui của Bin (ぼくの「凶」) | 40 | 708 | 2,5 phút | mai-chan-ep31-new-year-shrine |
+| maichan-29 | Ông quỷ đêm Setsubun (外！ 外！) | 40 | 783 | 2,9 phút | mai-chan-ep32-setsubun |
+| maichan-30 | Viên sô-cô-la trong túi quần (ポケットのチョコ) | 40 | 771 | 2,7 phút | mai-chan-ep33-valentine |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`. Tập cũ `mai-chan-ep30-letter-to-santa` (thư gửi ông già Noel) trùng chủ đề với `maichan-17` (bản đồ cho ông già Noel) nên được ẩn và trỏ về tập 17.
+- Nội dung:
+  - 27: bố khoe hồi nhỏ trượt giỏi rồi ngã đầu tiên. Bin đẩy "chim cánh cụt" tập trượt lướt vèo vèo, Mai ngã nhiều lần rồi tự trượt được. Bố nhờ Mai làm cô giáo: 「はじめは、ペンギンからね。」
+  - 28: Mai dẫn Linh đi đền lần đầu (cổng torii, rửa tay, đồng 5 yên "go-en"). Bin ước to "muốn có game", rút phải quẻ 凶, buộc lên cây: 「ぼくの、よくないの、木にあげた！」
+  - 29: Setsubun. Một "gã to lớn" mặt đỏ có sừng xông vào, Bin sợ rồi dũng cảm ném đậu. Bố về, trên tóc còn dính một hạt đậu. Bin đưa bố ba hạt của mình để "khỏe lại".
+  - 30: Valentine kiểu Nhật (con gái tặng, "tomo-choco"); Linh kể ở Việt Nam con trai hay tặng hoa. Yuki tặng Bin sô-cô-la nhỏ, Bin tiếc không ăn, để trong túi quần nên chảy hết. Trong hộp có mẩu giấy của Yuki: 「チョコより、こっちが、うれしい。」
+- Độ khó N5: tập 29 nhiều từ N3 (豆, 鬼, まく) nên gọi con quỷ là 大男 và hạn chế lặp, harder 18,6%.
+- Glossary maichan thêm 24 từ. Phrases sửa romaji/furigana: 角 (つの, không phải かく), 一歩/二歩, 一時間後, 一回 (いっかい), 三十八, かべ, はこ, おに, ふくろ, ポン.
+- Bìa: motif `mai27`–`mai30`.
