@@ -2742,3 +2742,289 @@ vi.n: 存じ上げる dùng cho người: 先生のお名前は存じ上げて�
 en.n: 存じ上げる is for people: 先生のお名前は存じ上げております. 存じません = I don't know.
 ex: 申し訳ございません、その件は存じません。 | Xin lỗi, tôi không biết việc đó. | I'm sorry, I'm not aware of that matter.
 ex: 明日お届けできるかと存じます。 | Tôi nghĩ có thể giao hàng vào ngày mai. | I believe we can deliver it tomorrow.
+
+## sate | N2 | さて
+conn: さて、〜
+alias: さてと / さては
+match: ^さて|。さて|さて、
+vi: nào, giờ thì (chuyển ý)
+en: well now; now then
+vi.e: Chuyển sang chủ đề hay hành động mới: さて、次の議題に移りましょう (nào, chuyển sang vấn đề tiếp theo). さてと (tự nhủ khi bắt đầu việc).
+en.e: Moves on to a new topic or action: さて、次の議題に移りましょう (now then, let's move on to the next item). さてと (said to oneself when starting something).
+vi.n: Khác ところで (N4): さて dùng khi chuyển theo trình tự, ところで khi đổi đột ngột.
+en.n: Unlike ところで (N4): さて moves on in sequence; ところで changes topic abruptly.
+ex: さて、そろそろ出かけようか。 | Nào, sắp đến lúc đi rồi nhỉ. | Well, shall we get going?
+ex: 以上が説明です。さて、何か質問はありますか。 | Phần giải thích đến đây là hết. Giờ thì có câu hỏi nào không? | That's the explanation. Now, are there any questions?
+
+## aruiwa | N2 | あるいは / または / もしくは
+conn: N1 + あるいは + N2 / 文、あるいは文
+alias: または / もしくは / ないし
+match: あるいは|または|もしくは|ないしは
+vi: hoặc là
+en: or; or else
+vi.e: Nêu lựa chọn, văn viết: 電話あるいはメールで連絡してください (hãy liên lạc bằng điện thoại hoặc email). あるいは cũng có nghĩa "có lẽ": あるいは雨かもしれない.
+en.e: Gives alternatives, in writing: 電話あるいはメールで連絡してください (please contact us by phone or email). あるいは can also mean "perhaps": あるいは雨かもしれない.
+vi.n: もしくは là văn bản, quy định. または phổ biến nhất.
+en.n: もしくは is for documents and rules. または is the most common.
+ex: 申込書は、郵送または窓口で受け付けます。 | Đơn đăng ký nhận qua bưu điện hoặc tại quầy. | Applications are accepted by post or at the counter.
+ex: 本人、もしくは家族の方がお越しください。 | Xin mời đương sự hoặc người nhà đến. | Please come in person or send a family member.
+
+## katsu | N2 | かつ / および / ならびに
+conn: N1 + および + N2 / A + かつ + A
+alias: および / ならびに / 且つ
+match: かつ|および|及び|ならびに|並びに
+vi: và, đồng thời (văn viết)
+en: and; as well as (formal)
+vi.e: Nối hai yếu tố một cách trang trọng: 東京および大阪 (Tokyo và Osaka). 安全かつ快適な旅 (chuyến đi an toàn và thoải mái).
+en.e: Joins two items formally: 東京および大阪 (Tokyo and Osaka). 安全かつ快適な旅 (a safe and comfortable trip).
+vi.n: かつ thường nối tính từ, tính chất; および nối danh từ. Văn bản, thông báo.
+en.n: かつ usually joins qualities; および joins nouns. Documents and notices.
+ex: 住所および電話番号を記入してください。 | Xin ghi địa chỉ và số điện thoại. | Please fill in your address and phone number.
+ex: 作業は迅速かつ正確に行うこと。 | Công việc phải làm nhanh chóng và chính xác. | Work must be done quickly and accurately.
+
+## tsuite-wa | N2 | ついては
+conn: 文。ついては、〜
+alias: つきましては(kính ngữ)
+match: ついては|つきましては
+vi: vì vậy (nên), nhân đó
+en: accordingly; in connection with this
+vi.e: Nêu tình hình rồi đưa ra đề nghị, yêu cầu: 来月説明会を開きます。ついては、出欠をお知らせください (tháng sau tổ chức buổi giới thiệu, vì vậy xin cho biết có tham dự không).
+en.e: States a situation, then a request: 来月説明会を開きます。ついては、出欠をお知らせください (we'll hold a briefing next month; accordingly, please let us know if you'll attend).
+vi.n: Văn thư, email công việc. つきましては lịch sự hơn.
+en.n: Letters and business email. つきましては is politer.
+ex: 工事を行います。つきましては、ご協力をお願いいたします。 | Chúng tôi sẽ thi công. Vì vậy, rất mong quý vị hợp tác. | We'll be carrying out construction work; we therefore ask for your cooperation.
+ex: 新しい部署ができた。ついては、担当者を決めたい。 | Đã có phòng ban mới, nên tôi muốn chọn người phụ trách. | A new department has been set up, so I'd like to choose someone to run it.
+
+## shikamo | N2 | しかも / そのうえ
+conn: 文。しかも、〜 / A、しかもB
+alias: そのうえ / おまけに
+match: しかも|そのうえ|その上|おまけに
+vi: hơn nữa, lại còn
+en: what's more; moreover
+vi.e: Thêm một điểm cùng chiều, thường mạnh hơn: この店は安くて、しかもおいしい (quán này rẻ, lại còn ngon).
+en.e: Adds a further point in the same direction: この店は安くて、しかもおいしい (this place is cheap, and what's more it's delicious).
+vi.n: おまけに là văn nói, hay dùng cho chuyện xấu chồng chất.
+en.n: おまけに is spoken, often for piling-up bad luck.
+ex: 道に迷い、おまけに雨まで降ってきた。 | Lạc đường, lại còn mưa nữa. | We got lost, and on top of that it started to rain.
+ex: 彼は頭がよく、しかも努力家だ。 | Anh ấy thông minh, hơn nữa lại chăm chỉ. | He's smart, and on top of that he's a hard worker.
+
+## tsumari | N2 | つまり
+conn: 文。つまり、〜 / A、つまりB
+alias: すなわち / 要は
+match: つまり|要は
+vi: tức là, nói cách khác
+en: in other words; that is
+vi.e: Nói lại, tóm gọn ý trước: 母の兄、つまり私のおじ (anh của mẹ, tức là cậu tôi). つまり、反対ということですね (tức là anh phản đối, đúng không).
+en.e: Restates or sums up: 母の兄、つまり私のおじ (my mother's brother, that is, my uncle). つまり、反対ということですね (so you're against it, then).
+vi.n: Văn nói lẫn viết. 要は gần 要するに.
+en.n: Spoken and written. 要は is close to 要するに.
+ex: 彼は来ないと言った。つまり、計画は中止だ。 | Anh ấy nói không đến. Tức là kế hoạch bị hủy. | He said he isn't coming. In other words, the plan is off.
+ex: 要は、やる気があるかどうかだ。 | Vấn đề chính là có quyết tâm hay không. | The point is whether you're motivated or not.
+
+## hatashite | N2 | 果たして
+conn: 果たして + 〜だろうか / 〜か
+alias: 果たして〜た
+match: 果たして
+vi: liệu có thật, quả nhiên
+en: I wonder if really; just as expected
+vi.e: (1) Nghi ngờ: 果たして彼の話は本当だろうか (liệu chuyện anh ta kể có thật không). (2) Đúng như dự đoán: 果たして結果は予想通りだった (quả nhiên kết quả như dự đoán).
+en.e: (1) Doubt: 果たして彼の話は本当だろうか (I wonder if his story is really true). (2) Just as expected: 果たして結果は予想通りだった (sure enough, the result was as predicted).
+vi.n: Nghĩa (1) phổ biến hơn. Văn viết.
+en.n: Sense (1) is more common. Written style.
+ex: この方法で、果たして問題は解決するのだろうか。 | Với cách này, liệu vấn đề có được giải quyết không? | Will this method really solve the problem?
+ex: 果たして、明日の天気はどうなるだろう。 | Không biết rốt cuộc thời tiết ngày mai sẽ ra sao. | I wonder what the weather will actually be like tomorrow.
+
+## angai | N2 | 案外
+conn: 案外 + A / V / 案外な
+alias: 意外と / 思ったより
+match: 案外
+vi: không ngờ, hóa ra
+en: unexpectedly; surprisingly
+vi.e: Khác với điều đã nghĩ: 難しいと思ったが、案外簡単だった (tưởng khó, hóa ra dễ không ngờ).
+en.e: Different from what you thought: 難しいと思ったが、案外簡単だった (I thought it'd be hard, but it was surprisingly easy).
+vi.n: Gần 意外と, nhẹ hơn.
+en.n: Close to 意外と, a little lighter.
+ex: 初めて納豆を食べたが、案外おいしかった。 | Lần đầu ăn natto, hóa ra cũng ngon. | I tried natto for the first time; it was surprisingly good.
+ex: 心配していたが、試験は案外うまくいった。 | Tôi đã lo, nhưng kỳ thi hóa ra lại suôn sẻ. | I was worried, but the exam went better than expected.
+
+## seizei | N2 | せいぜい
+conn: せいぜい + 数量 / せいぜい + V
+alias: 多くても
+match: せいぜい
+vi: nhiều lắm thì, cùng lắm; cố gắng hết sức
+en: at most; do one's best
+vi.e: (1) Giới hạn trên, không nhiều: 来る人はせいぜい十人だろう (người đến cùng lắm mười người). (2) Cố hết sức trong giới hạn: せいぜい頑張って (ráng hết sức nhé, có khi mỉa mai).
+en.e: (1) An upper limit, not much: 来る人はせいぜい十人だろう (ten people at most will come). (2) Do what you can: せいぜい頑張って (do your best; can be sarcastic).
+vi.n: Nghĩa (1) phổ biến. Hàm ý "không nhiều".
+en.n: Sense (1) is common. Implies "not much".
+ex: 一日に読めるのは、せいぜい二十ページだ。 | Một ngày đọc được nhiều lắm là hai mươi trang. | I can read twenty pages a day at most.
+ex: アルバイトの給料は、せいぜい月五万円です。 | Lương làm thêm cùng lắm năm vạn yên một tháng. | Part-time pay is fifty thousand yen a month at most.
+
+## sukunakutomo | N2 | 少なくとも
+conn: 少なくとも + 数量 / 少なくとも〜は
+alias: 最低でも / 少なくても
+match: 少なくとも|少なくても
+vi: ít nhất
+en: at least
+vi.e: Giới hạn dưới: 少なくとも一日一時間は勉強する (ít nhất mỗi ngày học một tiếng). 少なくとも私は知らない (ít ra thì tôi không biết).
+en.e: A lower limit: 少なくとも一日一時間は勉強する (I study at least an hour a day). 少なくとも私は知らない (I don't know, at least).
+vi.n: Ngược với せいぜい.
+en.n: The opposite of せいぜい.
+ex: 駅まで、少なくとも三十分はかかる。 | Đến ga mất ít nhất ba mươi phút. | It takes at least thirty minutes to the station.
+ex: 少なくとも、一度は謝るべきだ。 | Ít nhất cũng nên xin lỗi một lần. | You should at least apologise once.
+
+## ichigai-ni | N2 | 一概に〜ない
+conn: 一概に + 〜とは言えない / 〜ない
+alias: 一概には言えない
+match: 一概に
+vi: không thể vơ đũa cả nắm, không thể nói chung chung
+en: can't generalise that; not necessarily
+vi.e: Không thể kết luận một cách chung chung: 高い物が良いとは一概に言えない (không thể nói chung chung là đồ đắt thì tốt).
+en.e: You can't make a blanket statement: 高い物が良いとは一概に言えない (you can't simply say expensive things are better).
+vi.n: Hầu như luôn đi với 言えない.
+en.n: Almost always with 言えない.
+ex: 若者は本を読まないとは、一概には言えない。 | Không thể vơ đũa cả nắm là giới trẻ không đọc sách. | You can't generalise that young people don't read.
+ex: どちらが正しいか、一概には決められない。 | Không thể quyết đơn giản bên nào đúng. | It's hard to say outright which one is right.
+
+## naniyori | N2 | 何より / 何よりも
+conn: 何より(も) + A / 何よりだ
+alias: 何よりも / 何よりのN
+match: 何より
+vi: hơn hết, quý nhất
+en: above all; more than anything
+vi.e: Nhấn mạnh điều quan trọng nhất: 何より健康が大切だ (hơn hết là sức khỏe quan trọng). お元気で何よりです (khỏe mạnh là quý nhất rồi).
+en.e: Stresses what matters most: 何より健康が大切だ (health matters above all). お元気で何よりです (I'm so glad you're well).
+vi.n: 何よりだ = thật tốt, thật mừng.
+en.n: 何よりだ = that's the best news.
+ex: 家族がみんな無事で、何よりだった。 | Cả nhà bình an là quý nhất. | The best thing was that the whole family was safe.
+ex: この仕事で何よりも大切なのは、信頼だ。 | Điều quan trọng hơn hết trong công việc này là lòng tin. | What matters most in this job is trust.
+
+## akumademo | N2 | あくまで(も)
+conn: あくまで(も) + V / N
+alias: あくまでも〜だ
+match: あくまで
+vi: đến cùng; chỉ là, suy cho cùng
+en: to the end; strictly; merely
+vi.e: (1) Kiên quyết đến cùng: あくまで反対する (phản đối đến cùng). (2) Giới hạn: これはあくまで私の意見です (đây chỉ là ý kiến của tôi thôi).
+en.e: (1) Persisting to the end: あくまで反対する (oppose to the bitter end). (2) Limiting: これはあくまで私の意見です (this is merely my opinion).
+vi.n: Nghĩa (2) rất hay dùng để rào trước.
+en.n: Sense (2) is very common as a hedge.
+ex: 彼はあくまでも自分の考えを変えなかった。 | Anh ấy kiên quyết không đổi suy nghĩ đến cùng. | He refused to change his mind to the very end.
+ex: この数字は、あくまで予想です。 | Con số này chỉ là dự đoán thôi. | These figures are strictly an estimate.
+
+## imasara | N2 | 今さら / 今更
+conn: 今さら + V / 今さら〜ても
+alias: 今になって / 今さらながら
+match: 今さら|今更|いまさら
+vi: bây giờ mới (thì đã muộn)
+en: now, after all this time; it's too late now
+vi.e: Đã quá muộn để làm điều đó: 今さら謝っても遅い (bây giờ mới xin lỗi thì muộn rồi).
+en.e: It's too late for that now: 今さら謝っても遅い (it's too late to apologise now).
+vi.n: Thường đi với ても, hàm ý tiêu cực.
+en.n: Often with ても; negative tone.
+ex: 今さら計画を変えることはできない。 | Bây giờ mới đổi kế hoạch thì không được nữa. | We can't change the plan at this stage.
+ex: 今さらそんなことを言われても困る。 | Giờ mới nói thế thì tôi biết làm sao. | It doesn't help to tell me that now.
+
+## iza | N2 | いざ / いざとなると
+conn: いざ + V / いざとなると / いざという時
+alias: いざとなったら / いざという時
+match: いざ
+vi: khi đến lúc thật sự
+en: when it comes to the crunch
+vi.e: Khi thời điểm quan trọng thật sự đến: いざとなると何も言えなかった (đến lúc thật thì chẳng nói được gì). いざという時のために (để phòng lúc cần).
+en.e: When the moment actually comes: いざとなると何も言えなかった (when it came to it, I couldn't say a thing). いざという時のために (for an emergency).
+vi.n: Đi với となると (N2), という時.
+en.n: Used with となると (N2), という時.
+ex: いざという時のために、水を買っておこう。 | Mua sẵn nước để phòng lúc cần. | Let's buy some water for emergencies.
+ex: 練習ではできたのに、いざ本番になると緊張した。 | Lúc tập thì làm được, đến khi diễn thật lại run. | I could do it in practice, but when the real thing came I froze.
+
+## naosara | N2 | なおさら
+conn: なおさら + A / V
+alias: 尚更 / ますます(N3)
+match: なおさら|尚更
+vi: lại càng
+en: all the more
+vi.e: Có thêm lý do nên mức độ càng tăng: 理由を聞いたら、なおさら行きたくなった (nghe lý do xong lại càng muốn đi).
+en.e: With an extra reason, the degree rises further: 理由を聞いたら、なおさら行きたくなった (hearing why made me want to go all the more).
+vi.n: Gần まして / ますます.
+en.n: Close to まして / ますます.
+ex: 寒い日は、温かい料理がなおさらおいしい。 | Ngày lạnh, món ăn nóng lại càng ngon. | On cold days, hot food tastes all the better.
+ex: だめだと言われると、なおさらやりたくなる。 | Bị bảo không được thì lại càng muốn làm. | Being told no makes me want to do it all the more.
+
+## katsute | N2 | かつて
+conn: かつて + Vた / かつてない
+alias: 嘗て / 昔
+match: かつて
+vi: từng, trước đây
+en: once; formerly
+vi.e: Một thời điểm trong quá khứ: ここはかつて港町だった (nơi đây từng là thị trấn cảng). かつてない (chưa từng có).
+en.e: At some time in the past: ここはかつて港町だった (this was once a port town). かつてない (unprecedented).
+vi.n: Văn viết. かつてない + N = chưa từng có.
+en.n: Written. かつてない + N = never before seen.
+ex: 彼女はかつて有名な歌手だった。 | Cô ấy từng là một ca sĩ nổi tiếng. | She was once a famous singer.
+ex: 今年の夏は、かつてない暑さだった。 | Mùa hè năm nay nóng chưa từng có. | This summer was hotter than ever before.
+
+## izure | N2 | いずれ
+conn: いずれ + V / いずれにしても
+alias: いずれにせよ / いずれ又
+match: いずれ
+vi: sớm muộn gì; dù sao
+en: sooner or later; either way
+vi.e: (1) Một lúc nào đó trong tương lai: いずれわかる (sớm muộn sẽ hiểu). (2) Cái nào: いずれの方法 (phương pháp nào). いずれにしても = dù sao đi nữa.
+en.e: (1) At some point in future: いずれわかる (you'll understand eventually). (2) Which: いずれの方法 (either method). いずれにしても = either way.
+vi.n: Văn viết, trang trọng hơn どちら, いつか.
+en.n: Written; more formal than どちら or いつか.
+ex: 本当のことは、いずれわかるだろう。 | Sự thật sớm muộn gì cũng sẽ lộ ra. | The truth will come out sooner or later.
+ex: いずれにしても、明日までに返事をください。 | Dù sao thì xin trả lời trước mai. | Either way, please reply by tomorrow.
+
+## ittan | N2 | いったん
+conn: いったん + V / いったん〜と
+alias: 一旦
+match: いったん|一旦
+vi: tạm thời; một khi đã
+en: once; for the moment
+vi.e: (1) Tạm dừng một lúc: いったん家に帰る (tạm về nhà đã). (2) Một khi đã … thì: いったん始めたら、最後までやる (một khi đã bắt đầu thì làm đến cùng).
+en.e: (1) For a moment: いったん家に帰る (go home for now). (2) Once…: いったん始めたら、最後までやる (once you start, see it through).
+vi.n: Khác いったい (rốt cuộc).
+en.n: Not the same as いったい (on earth).
+ex: 会議はいったん休憩にします。 | Cuộc họp tạm nghỉ một lát. | We'll take a short break from the meeting.
+ex: いったん約束したら、守らなければならない。 | Một khi đã hứa thì phải giữ. | Once you've promised, you have to keep it.
+
+## ikani | N2 | いかに
+conn: いかに + A + か / いかに〜ても
+alias: いかにして / いかなる
+match: いかに(?!も)|いかなる
+vi: biết bao; dù … đến đâu; bằng cách nào
+en: how (very); however much; how
+vi.e: (1) Nhấn mạnh mức độ: いかに大切かがわかった (đã hiểu nó quan trọng biết bao). (2) いかに〜ても = dù … đến đâu. (3) いかにして = bằng cách nào.
+en.e: (1) Stresses degree: いかに大切かがわかった (I realised how very important it is). (2) いかに〜ても = however much. (3) いかにして = how, by what means.
+vi.n: Văn viết, trang trọng của どんなに, どうやって. いかなる + N = bất kỳ N nào.
+en.n: Written, formal version of どんなに and どうやって. いかなる + N = any N whatsoever.
+ex: 病気になって、健康がいかに大切かを知った。 | Bị bệnh mới biết sức khỏe quý biết bao. | Getting sick taught me how important health is.
+ex: いかなる理由があっても、暴力は許されない。 | Dù với bất kỳ lý do gì, bạo lực cũng không thể chấp nhận. | Violence is unacceptable for any reason whatsoever.
+
+## douka | N2 | どうか
+conn: どうか + 〜てください / 〜ますように
+alias: どうぞ / なにとぞ(kính ngữ)
+match: どうか(?!し)|なにとぞ|何卒
+vi: xin hãy, cầu mong
+en: please (earnestly); I pray that
+vi.e: Lời thỉnh cầu tha thiết: どうか助けてください (xin hãy giúp tôi). どうか合格しますように (cầu mong đỗ). なにとぞ = trang trọng hơn.
+en.e: An earnest request: どうか助けてください (please, I beg you, help me). どうか合格しますように (please let me pass). なにとぞ is more formal.
+vi.n: Khác どうかしている (có gì đó không ổn).
+en.n: Not the same as どうかしている (there's something wrong with…).
+ex: どうか、この子をよろしくお願いします。 | Xin hãy giúp đỡ cháu nó. | Please, I ask you to look after this child.
+ex: 今後とも、なにとぞよろしくお願い申し上げます。 | Rất mong tiếp tục nhận được sự giúp đỡ của quý vị. | We humbly ask for your continued support.
+
+## nantomo | N2 | 何とも
+conn: 何とも + 言えない / A
+alias: 何とも言えない / 何とも思わない
+match: 何とも|なんとも
+vi: không thể (nói) gì; thật là
+en: can't say for sure; really, truly
+vi.e: (1) Với phủ định: 何とも言えない (không thể nói chắc). 何とも思わない (chẳng thấy gì cả). (2) Nhấn mạnh cảm xúc: 何とも美しい (đẹp không tả nổi).
+en.e: (1) With a negative: 何とも言えない (can't say for sure). 何とも思わない (doesn't bother me at all). (2) Intensifies feeling: 何とも美しい (indescribably beautiful).
+vi.n: Phân biệt với なんとか, なんとなく.
+en.n: Distinguish from なんとか and なんとなく.
+ex: 結果がどうなるか、今はまだ何とも言えません。 | Kết quả ra sao, giờ chưa thể nói được gì. | I can't say yet how it will turn out.
+ex: 彼に何を言われても、何とも思わない。 | Anh ta nói gì tôi cũng chẳng bận tâm. | Whatever he says, it doesn't bother me.
