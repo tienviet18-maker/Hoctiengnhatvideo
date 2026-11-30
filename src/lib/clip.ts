@@ -8,7 +8,9 @@ export function clipWindow(
   durationSec: number,
   episode = false,
 ): { start: number; end: number } {
-  if (!lines.length || episode) return { start: 0, end: durationSec };
+  // Chủ app (30/11): bấm vào video luôn phát từ 0:00 đến hết, kể cả gói cũ còn là clip cắt;
+  // phụ đề vẫn chỉ hiện ở đoạn đã dịch. (Gói cũ đang được chuyển dần sang trọn tập.)
+  if (!lines.length || episode || durationSec > 0) return { start: 0, end: durationSec };
   return {
     start: Math.max(0, Math.floor(lines[0].start - 2)),
     end: Math.min(durationSec, Math.ceil(lines[lines.length - 1].end + 1.5)),

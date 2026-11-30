@@ -66,7 +66,12 @@
     "playWord": "Pakinggan ang salita",
     "playExample": "Pakinggan ang pangungusap",
     "example": "Halimbawa",
-    "form": "Pattern"
+    "form": "Padron",
+    "savedEmpty": "I-tap ang isang salita habang nanonood ng video o nagbabasa ng kuwento para i-save ito rito.",
+    "suggested": "Para sa iyo",
+    "seeAll": "Tingnan lahat",
+    "collapse": "Itago",
+    "searchSaved": "Hanapin sa naka-save na salita"
   },
   "news": {
     "comingSoon": "Malapit na"
@@ -133,14 +138,14 @@
     "sixMonths": "6 buwan",
     "perMonth": "/buwan",
     "save": "Makatipid ng {n}%",
-    "launchOffer": "Launch offer",
+    "launchOffer": "Alok sa paglulunsad",
     "offerTerms": "Launch price hanggang {date}. Pagkatapos nito, regular na presyo para sa bagong subscriber. Mag-subscribe bago noon para mapanatili ang launch price; puwedeng kanselahin anumang oras.",
     "until": "hanggang {date}"
   },
   "player": {
     "addOwnVideo": "Magdagdag ng sarili mong YouTube video",
-    "autoSubtitles": "Auto subtitles",
-    "modeDictation": "Dictation",
+    "autoSubtitles": "Awtomatikong subtitle",
+    "modeDictation": "Diktasyon",
     "modeShadowing": "Shadowing",
     "modeSubtitles": "Subtitles",
     "romaji": "Romaji",
@@ -193,7 +198,7 @@
     "quizRetry": "Subukan muli",
     "example": "Halimbawa mula sa kuwento",
     "noLesson": "Malapit nang idagdag ang gramatika at pagsusulit.",
-    "sleep": "Sleep timer",
+    "sleep": "Timer sa pagtulog",
     "sleepEnd": "Dulo",
     "miniPaused": "Naka-pause",
     "miniClose": "Isara ang player",
@@ -279,7 +284,9 @@
     "reviewEmptyHint": "I-tap ang salita habang nagbabasa para idagdag",
     "newOnShelf": "Bago sa istante",
     "newVideos": "Bagong video",
-    "hot": "Patok ngayon"
+    "hot": "Patok ngayon",
+    "recent": "Ituloy ang binabasa at pinapanood",
+    "finished": "Tapos na"
   },
   "me": {
     "vimaiTitle": "Ang pamilya ng ViMai",
@@ -371,7 +378,7 @@
     "amount": "Halaga",
     "note": "Note ng transfer",
     "bank": "Bangko",
-    "accountNo": "Account number",
+    "accountNo": "Numero ng account",
     "holder": "May-ari ng account",
     "waiting": "Hinihintay ang transfer… Magbubukas ang VIP ilang segundo pagdating nito.",
     "underpaid": "Natanggap ang {got}, kulang sa {need}. Kontakin ang support@vimai.jp.",
@@ -389,5 +396,70 @@
     "back": "Pumili ng ibang plan",
     "copy": "Kopyahin",
     "salesSoon": "Malapit nang ibenta ang VIP"
+  },
+  "legal": {
+    "help": "Tulong at contact",
+    "privacy": "Patakaran sa Privacy",
+    "terms": "Mga Tuntunin ng Serbisyo",
+    "refund": "Refund",
+    "seller": "Impormasyon ng nagbebenta",
+    "agree": "Sa pagpapatuloy, sumasang-ayon ka sa {terms} at {privacy} ng ViMai.",
+    "resetAll": "Magsimula muli (burahin ang data sa device na ito)",
+    "nfTitle": "Hindi nahanap ang page",
+    "nfBody": "Wala ang page na ito o inilipat na.",
+    "nfHome": "Bumalik sa Home"
+  },
+  "install": {
+    "button": "I-install ang app",
+    "iosTitle": "I-install ang MiraiGo sa iPhone",
+    "iosStep1": "I-tap ang Share button sa toolbar ng Safari",
+    "iosStep2": "Piliin ang \"Add to Home Screen\"",
+    "iosStep3": "I-tap ang \"Add\" sa kanang itaas",
+    "iosNote": "Magkakaroon ng sariling icon ang MiraiGo sa home screen at magbubukas nang full screen, parang app.",
+    "ok": "Sige"
+  },
+  "learn": {
+    "markKnown": "Alam ko ito",
+    "knownMarked": "✓ Alam na",
+    "coverage": "Alam mo ang {k}/{n} salita dito",
+    "coverageHint": "Dilaw = inaaral · Berde = alam na. I-tap ang salita, tapos \"Alam ko ito\"",
+    "knownTotal": "Alam mo na ang {n} salita",
+    "knownTotalHint": "Mga card na kabisado na at mga salitang minarkahan mong alam",
+    "scene": "Orihinal na eksena",
+    "playScene": "Pakinggan sa eksena",
+    "speak": "Magsalita at makakuha ng score",
+    "speakShort": "Magsalita",
+    "listening": "Nakikinig… magsalita ka na!",
+    "scoreGreat": "Napakagaling! Parang katutubo",
+    "scoreGood": "Magaling! Subukan ulit para sa 85+",
+    "scoreTry": "Hindi masyadong malinaw. Pakinggan ang halimbawa at subukan ulit",
+    "noSpeech": "Hindi pa kaya ng browser na ito ang pag-score ng boses. Buksan sa Chrome o Safari.",
+    "micDenied": "Walang pahintulot sa mikropono. Payagan ito sa settings ng browser.",
+    "noHeard": "Hindi narinig nang malinaw. Lakasan at ilapit sa mikropono"
+  },
+  "game": {
+    "title": "1-minutong hamon",
+    "subtitle": "8 mabilis na round: makinig, itugma, buuin, punan",
+    "play": "Laro",
+    "best": "Pinakamataas {n}",
+    "listenQ": "Makinig. Ano ang ibig sabihin?",
+    "replay": "Makinig ulit",
+    "matchQ": "Itugma ang salita sa kahulugan",
+    "orderQ": "Buuin ang pangungusap na narinig mo",
+    "clozeQ": "Punan ang kulang na salita",
+    "correct": "Tama!",
+    "wrong": "Muntik na!",
+    "timeUp": "Ubos na ang oras!",
+    "combo": "Combo ×{n}",
+    "finish": "Tapos na!",
+    "newBest": "Bagong record!",
+    "accuracy": "{k}/{n} tama",
+    "missed": "Mga salitang dapat balikan",
+    "saveMissed": "I-save ang {n} salita sa review",
+    "savedMissed": "Na-save sa review",
+    "again": "Maglaro ulit",
+    "close": "Isara",
+    "locked": "Mag-VIP para malaro ang hamon ng episode na ito",
+    "modeGame": "Laro"
   }
 }

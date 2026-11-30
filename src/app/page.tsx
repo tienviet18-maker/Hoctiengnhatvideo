@@ -4,12 +4,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useLang } from "../components/LangProvider";
-import StoryCover from "../components/StoryCover";
+import StoryCover, { coverFor } from "../components/StoryCover";
 import { LISTED_STORIES, STORY_INDEX, VIDEO_INDEX } from "../lib/catalog.generated";
 import { pickText } from "../lib/i18n";
 import { SERIES, seriesOf } from "../lib/series";
 import { recommendFirst } from "../lib/shelves";
 import HeaderAccount from "../components/HeaderAccount";
+import InstallApp from "../components/InstallApp";
 import HeaderLanguage from "../components/LanguagePicker";
 import {
   ACTIVITY_KEY,
@@ -47,7 +48,22 @@ interface Featured {
   title: string;
   level: string;
   img: string | null;
+  /** Truyện: ảnh bìa dọc 3:4, in rõ bên phải banner, nền là bìa làm mờ */
+  cover?: string | null;
 }
+
+interface HistoryItem {
+  kind: "story" | "video";
+  id: string;
+  href: string;
+  title: string;
+  meta: string;
+  pct: number;
+  /** Truyện: bìa dọc; video: ảnh YouTube */
+  img: string | null;
+}
+
+const ytThumb = (youtubeId: string) => `https://i.ytimg.com/vi/${youtubeId}/mqdefault.jpg`;
 
 function fill(s: string, n: number) {
   return s.replace("{n}", String(n));
@@ -80,27 +96,39 @@ export default function HomePage() {
   const minutesToday = now ? activity[todayKey(now)]?.minutes ?? 0 : 0;
   const due = useMemo(() => (now ? deck.filter((c) => c.due <= now).length : 0), [deck, now]);
 
-  const resume = useMemo(() => {
-    const entries = Object.entries(progress).sort((a, b) => b[1].updatedAt - a[1].updatedAt);
-    for (const [id, p] of entries) {
+  // Lịch sử đọc/xem (localStorage, đồng bộ lên tài khoản khi đăng nhập), mới nhất trước
+  const history = useMemo((): HistoryItem[] => {
+    const out: HistoryItem[] = [];
+    for (const [id, p] of Object.entries(progress).sort((a, b) => b[1].updatedAt - a[1].updatedAt)) {
       const pct = Math.min(100, Math.round((p.pos / Math.max(1, p.total)) * 100));
       const story = STORY_INDEX.find((s) => s.id === id);
-      if (story) return { href: `/read/${id}`, title: pickText(story.titles, lang), meta: story.level, pct, id };
+      if (story) {
+        out.push({ kind: "story", id, href: `/read/${id}`, title: pickText(story.titles, lang), meta: story.level, pct, img: coverFor(story.cover, story.coverLangs, lang) ?? null });
+        continue;
+      }
       const video = VIDEO_INDEX.find((v) => v.id === id);
-      if (video) return { href: `/watch/${id}`, title: pickText(video.titles, lang), meta: video.level, pct, id };
+      if (video) out.push({ kind: "video", id, href: `/watch/${id}`, title: pickText(video.titles, lang), meta: video.level, pct, img: ytThumb(video.youtubeId) });
     }
+    return out;
+  }, [progress, lang]);
+
+  const resume = useMemo((): HistoryItem | null => {
+    // Ưu tiên bài đang dở; nếu mọi bài đã xong thì bài gần nhất
+    const open = history.find((h) => h.pct < 100) ?? history[0];
+    if (open) return open;
     const first = recommendFirst(profile.level, profile.interests);
     return first
-      ? { href: `/read/${first.id}`, title: pickText(first.titles, lang), meta: first.level, pct: 0, id: first.id }
+      ? { kind: "story", id: first.id, href: `/read/${first.id}`, title: pickText(first.titles, lang), meta: first.level, pct: 0, img: coverFor(first.cover, first.coverLangs, lang) ?? null }
       : null;
-  }, [progress, lang, profile.level, profile.interests]);
+  }, [history, lang, profile.level, profile.interests]);
+  const recent = useMemo(() => history.filter((h) => h.id !== resume?.id).slice(0, 8), [history, resume]);
 
   const newest = useMemo(() => LISTED_STORIES.slice(-8).reverse(), []);
   const newVideos = useMemo(() => VIDEO_INDEX.slice(-6).reverse(), []);
   // "Đang hot": truyện chuẩn v2 mới nhất (có audio liền) + video mới nhất của từng kênh
   const featured = useMemo((): Featured[] => {
     const stories = LISTED_STORIES.filter((s) => s.audioTrack).slice(-3).reverse()
-      .map((s): Featured => ({ kind: "story", id: s.id, title: pickText(s.titles, lang), level: s.level, img: null }));
+      .map((s): Featured => ({ kind: "story", id: s.id, title: pickText(s.titles, lang), level: s.level, img: null, cover: coverFor(s.cover, s.coverLangs, lang) ?? null }));
     const videos = SERIES.map((k) => [...VIDEO_INDEX].reverse().find((v) => seriesOf(v.id) === k.key)).filter((v) => !!v)
       .map((v): Featured => ({ kind: "video", id: v.id, title: pickText(v.titles, lang), level: v.level, img: `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg` }));
     const out: Featured[] = [];
@@ -160,6 +188,7 @@ export default function HomePage() {
           <HeaderAccount />
         </span>
       </header>
+      <InstallApp />
 
       <h1 style={{ fontSize: 22, fontWeight: 800, letterSpacing: "-.02em", lineHeight: 1.25, marginTop: 14 }}>
         {greet}
@@ -182,13 +211,17 @@ export default function HomePage() {
             {f.img ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img src={f.img} alt="" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
-            ) : (
-              <span lang="ja" aria-hidden style={{ position: "absolute", right: 18, top: 14, writingMode: "vertical-rl", fontFamily: "'Noto Serif JP', serif", fontWeight: 700, fontSize: 26, color: tone(f.id)[1], letterSpacing: ".1em" }}>
-                {f.title.slice(0, 8)}
-              </span>
-            )}
+            ) : f.cover ? (
+              <>
+                {/* Nền: chính bìa đó phóng to, làm mờ; bên phải: bìa thật như cuốn sách đặt trên kệ */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={f.cover} alt="" aria-hidden style={{ position: "absolute", inset: -20, width: "calc(100% + 40px)", height: "calc(100% + 40px)", objectFit: "cover", filter: "blur(16px) brightness(.75)" }} />
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={f.cover} alt="" aria-hidden width={105} height={140} style={{ position: "absolute", right: 16, top: 14, width: 105, height: 140, objectFit: "cover", borderRadius: 6, boxShadow: "0 6px 16px rgba(0,0,0,.35)" }} />
+              </>
+            ) : null}
             <span style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(0,0,0,.75) 100%)" }} />
-            <span style={{ position: "absolute", left: 14, right: 14, bottom: 12 }}>
+            <span style={{ position: "absolute", left: 14, right: f.cover ? 132 : 14, bottom: 12 }}>
               <span style={{ fontSize: 11, fontWeight: 700, background: "rgba(255,255,255,.2)", borderRadius: 6, padding: "2px 7px" }}>
                 {f.kind === "video" ? ui.tabs.video : ui.tabs.books} · {f.level}
               </span>
@@ -206,15 +239,7 @@ export default function HomePage() {
             alignItems: "center", textDecoration: "none", color: "#fff",
           }}
         >
-          <span
-            aria-hidden
-            style={{
-              width: 60, height: 80, flexShrink: 0, borderRadius: 6, background: tone(resume.id)[0], color: tone(resume.id)[1],
-              fontSize: 11, fontWeight: 800, padding: 6, display: "flex", alignItems: "flex-end", boxShadow: "0 2px 6px rgba(0,0,0,.25)",
-            }}
-          >
-            {resume.meta}
-          </span>
+          <HistoryThumb item={resume} dark />
           <span style={{ flex: 1, minWidth: 0 }}>
             <span style={{ display: "block", fontSize: 11, fontWeight: 700, letterSpacing: ".08em", color: "#B9C8E4", textTransform: "uppercase" }}>
               {resume.pct > 0 ? ui.home.continue : ui.home.startHere}
@@ -233,6 +258,32 @@ export default function HomePage() {
             <svg width="20" height="20" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="var(--navy)" /></svg>
           </span>
         </Link>
+      )}
+
+      {recent.length > 0 && (
+        <>
+          <h2 style={{ fontSize: 17, fontWeight: 700, margin: "20px 0 8px" }}>{ui.home.recent}</h2>
+          <div className="card" style={{ padding: "4px 12px" }}>
+            {recent.map((h, i) => (
+              <Link
+                key={h.id}
+                href={h.href}
+                style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", textDecoration: "none", color: "inherit", borderTop: i ? "1px solid var(--border)" : 0 }}
+              >
+                <HistoryThumb item={h} />
+                <span style={{ flex: 1, minWidth: 0 }}>
+                  <span style={{ display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden", fontSize: 14, fontWeight: 700, lineHeight: 1.3 }}>{h.title}</span>
+                  <span style={{ display: "block", fontSize: 12, color: "var(--muted)", marginTop: 3 }}>
+                    {h.kind === "video" ? ui.tabs.video : ui.tabs.books} · {h.meta} · {h.pct >= 100 ? ui.home.finished : `${h.pct}%`}
+                  </span>
+                  <span style={{ display: "block", height: 3, borderRadius: 2, background: "var(--border)", marginTop: 6 }}>
+                    <span style={{ display: "block", width: `${h.pct}%`, height: 3, borderRadius: 2, background: "var(--accent)" }} />
+                  </span>
+                </span>
+              </Link>
+            ))}
+          </div>
+        </>
       )}
 
       <Link
@@ -295,5 +346,24 @@ export default function HomePage() {
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" strokeWidth="2" aria-hidden><path d="M9 6l6 6-6 6" /></svg>
       </Link>
     </div>
+  );
+}
+
+/** Ảnh nhỏ của một mục lịch sử: bìa dọc (truyện) hoặc ảnh YouTube 16:9 (video), kèm cấp độ. */
+function HistoryThumb({ item, dark = false }: { item: HistoryItem; dark?: boolean }) {
+  const video = item.kind === "video";
+  const w = video ? 96 : 54;
+  const h = video ? 54 : 72;
+  const [bg] = tone(item.id);
+  return (
+    <span aria-hidden style={{ position: "relative", width: w, height: h, flexShrink: 0, borderRadius: 6, overflow: "hidden", background: video ? "#000" : bg, boxShadow: dark ? "0 2px 6px rgba(0,0,0,.3)" : "0 1px 3px rgba(20,33,61,.15)" }}>
+      {item.img && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={item.img} alt="" loading="lazy" width={w} height={h} style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }} />
+      )}
+      {video && (
+        <span style={{ position: "absolute", left: 4, bottom: 4, fontSize: 10, fontWeight: 800, background: "rgba(255,255,255,.92)", color: "#14213D", borderRadius: 4, padding: "0 4px" }}>{item.meta}</span>
+      )}
+    </span>
   );
 }

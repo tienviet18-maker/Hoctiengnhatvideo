@@ -66,7 +66,12 @@
     "playWord": "Ouvir palavra",
     "playExample": "Ouvir frase",
     "example": "Exemplo",
-    "form": "Estrutura"
+    "form": "Estrutura",
+    "savedEmpty": "Toque numa palavra ao assistir a um vídeo ou ler uma história para salvá-la aqui.",
+    "suggested": "Sugerido para você",
+    "seeAll": "Ver tudo",
+    "collapse": "Mostrar menos",
+    "searchSaved": "Buscar palavras salvas"
   },
   "news": {
     "comingSoon": "Em breve"
@@ -279,7 +284,9 @@
     "reviewEmptyHint": "Toque numa palavra ao ler para adicioná-la",
     "newOnShelf": "Novidades na estante",
     "newVideos": "Vídeos novos",
-    "hot": "Em alta"
+    "hot": "Em alta",
+    "recent": "Continue de onde parou",
+    "finished": "Concluído"
   },
   "me": {
     "vimaiTitle": "A família ViMai",
@@ -389,5 +396,70 @@
     "back": "Escolher outro plano",
     "copy": "Copiar",
     "salesSoon": "Vendas VIP em breve"
+  },
+  "legal": {
+    "help": "Ajuda e contato",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos de Uso",
+    "refund": "Reembolsos",
+    "seller": "Informações do vendedor",
+    "agree": "Ao continuar, você concorda com os {terms} e a {privacy} da ViMai.",
+    "resetAll": "Começar de novo (apagar dados deste aparelho)",
+    "nfTitle": "Página não encontrada",
+    "nfBody": "Esta página não existe ou foi movida.",
+    "nfHome": "Ir para o início"
+  },
+  "install": {
+    "button": "Instalar app",
+    "iosTitle": "Instale o MiraiGo no iPhone",
+    "iosStep1": "Toque no botão Compartilhar na barra do Safari",
+    "iosStep2": "Escolha \"Adicionar à Tela de Início\"",
+    "iosStep3": "Toque em \"Adicionar\" no canto superior direito",
+    "iosNote": "O MiraiGo ganha um ícone na tela de início e abre em tela cheia, como um app.",
+    "ok": "Entendi"
+  },
+  "learn": {
+    "markKnown": "Já conheço",
+    "knownMarked": "✓ Conheço",
+    "coverage": "Você conhece {k}/{n} palavras aqui",
+    "coverageHint": "Amarelo = aprendendo · Verde = conhecida. Toque na palavra e em \"Já conheço\"",
+    "knownTotal": "Você conhece {n} palavras",
+    "knownTotalHint": "Cartões dominados mais as palavras que você marcou",
+    "scene": "Cena original",
+    "playScene": "Ouvir na cena",
+    "speak": "Fale e ganhe uma nota",
+    "speakShort": "Falar",
+    "listening": "Ouvindo… pode falar!",
+    "scoreGreat": "Excelente! Parece nativo",
+    "scoreGood": "Muito bem! Tente de novo para 85+",
+    "scoreTry": "Não ficou claro. Ouça o modelo e tente de novo",
+    "noSpeech": "Este navegador ainda não avalia a fala. Abra no Chrome ou Safari.",
+    "micDenied": "Sem permissão do microfone. Libere o microfone nas configurações do navegador.",
+    "noHeard": "Não entendi. Fale mais alto e perto do microfone"
+  },
+  "game": {
+    "title": "Desafio de 1 minuto",
+    "subtitle": "8 rodadas rápidas: ouvir, ligar, montar, completar",
+    "play": "Jogar",
+    "best": "Recorde {n}",
+    "listenQ": "Ouça. O que significa?",
+    "replay": "Ouvir de novo",
+    "matchQ": "Ligue as palavras aos significados",
+    "orderQ": "Monte a frase que você ouviu",
+    "clozeQ": "Complete com a palavra que falta",
+    "correct": "Perfeito!",
+    "wrong": "Quase!",
+    "timeUp": "Tempo esgotado!",
+    "combo": "Combo ×{n}",
+    "finish": "Concluído!",
+    "newBest": "Novo recorde!",
+    "accuracy": "{k}/{n} acertos",
+    "missed": "Palavras para revisar",
+    "saveMissed": "Salvar {n} palavras na revisão",
+    "savedMissed": "Salvo na revisão",
+    "again": "Jogar de novo",
+    "close": "Fechar",
+    "locked": "Assine o VIP para jogar o desafio deste episódio",
+    "modeGame": "Jogar"
   }
 }

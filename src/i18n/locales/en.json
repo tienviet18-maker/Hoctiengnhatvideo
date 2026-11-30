@@ -66,7 +66,12 @@
     "playWord": "Play word",
     "playExample": "Play sentence",
     "example": "Example",
-    "form": "Pattern"
+    "form": "Pattern",
+    "savedEmpty": "Tap a word while watching a video or reading a story to save it here.",
+    "suggested": "Suggested for you",
+    "seeAll": "See all",
+    "collapse": "Show less",
+    "searchSaved": "Search saved words"
   },
   "news": {
     "comingSoon": "Coming soon"
@@ -279,7 +284,9 @@
     "reviewEmptyHint": "Tap a word while reading to add it",
     "newOnShelf": "New on the shelf",
     "newVideos": "New videos",
-    "hot": "Trending now"
+    "hot": "Trending now",
+    "recent": "Pick up where you left off",
+    "finished": "Finished"
   },
   "me": {
     "vimaiTitle": "The ViMai family",
@@ -389,5 +396,70 @@
     "back": "Pick another plan",
     "copy": "Copy",
     "salesSoon": "VIP sales open soon"
+  },
+  "legal": {
+    "help": "Help & contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "refund": "Refunds",
+    "seller": "Seller information",
+    "agree": "By continuing, you agree to ViMai's {terms} and {privacy}.",
+    "resetAll": "Start over (clear data on this device)",
+    "nfTitle": "Page not found",
+    "nfBody": "This page doesn't exist or has moved.",
+    "nfHome": "Go to Home"
+  },
+  "install": {
+    "button": "Install app",
+    "iosTitle": "Install MiraiGo on your iPhone",
+    "iosStep1": "Tap the Share button in Safari's toolbar",
+    "iosStep2": "Choose \"Add to Home Screen\"",
+    "iosStep3": "Tap \"Add\" in the top-right corner",
+    "iosNote": "MiraiGo gets its own icon on your home screen and opens full screen, like an app.",
+    "ok": "Got it"
+  },
+  "learn": {
+    "markKnown": "I know this",
+    "knownMarked": "✓ Known",
+    "coverage": "You know {k}/{n} words here",
+    "coverageHint": "Yellow = learning · Green = known. Tap a word, then \"I know this\" to mark it",
+    "knownTotal": "You know {n} words",
+    "knownTotalHint": "Mastered review cards plus words you marked as known",
+    "scene": "Original scene",
+    "playScene": "Hear it in the scene",
+    "speak": "Speak & get a score",
+    "speakShort": "Speak",
+    "listening": "Listening… go ahead!",
+    "scoreGreat": "Excellent! You sound native",
+    "scoreGood": "Nice! Try again for 85+",
+    "scoreTry": "Not quite clear. Listen to the model and try again",
+    "noSpeech": "This browser can't score speech yet. Please open in Chrome or Safari.",
+    "micDenied": "No microphone permission. Allow the mic in your browser settings.",
+    "noHeard": "Didn't catch that. Speak louder and closer to the mic"
+  },
+  "game": {
+    "title": "1-minute challenge",
+    "subtitle": "8 quick rounds: listen, match, build, fill in",
+    "play": "Play",
+    "best": "Best {n}",
+    "listenQ": "Listen. What does it mean?",
+    "replay": "Listen again",
+    "matchQ": "Match words to meanings",
+    "orderQ": "Rebuild the sentence you heard",
+    "clozeQ": "Fill in the missing word",
+    "correct": "Perfect!",
+    "wrong": "So close!",
+    "timeUp": "Time's up!",
+    "combo": "Combo ×{n}",
+    "finish": "Finished!",
+    "newBest": "New best!",
+    "accuracy": "{k}/{n} correct",
+    "missed": "Words to review",
+    "saveMissed": "Save {n} words to review",
+    "savedMissed": "Saved to review",
+    "again": "Play again",
+    "close": "Close",
+    "locked": "Unlock VIP to play this episode's challenge",
+    "modeGame": "Play"
   }
 }

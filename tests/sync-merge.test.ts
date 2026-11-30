@@ -47,3 +47,8 @@ test("dữ liệu hỏng bị bỏ qua", () => {
   assert.deepEqual(out.progress, {});
   assert.deepEqual(out.activity, {});
 });
+
+test("gộp từ đã biết: bản ghi mới hơn thắng, kể cả bỏ dấu", () => {
+  const out = mergeSync({ known: { "犬|いぬ": -200, "猫|ねこ": 50 } }, { known: { "犬|いぬ": 100, "鳥|とり": 10 } });
+  assert.deepEqual(out.known, { "犬|いぬ": -200, "鳥|とり": 10, "猫|ねこ": 50 });
+});

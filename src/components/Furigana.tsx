@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import type { FuriganaSegment, VocabItem } from "../lib/content-schema";
+import type { WordStatus } from "../lib/learn";
 
 /** Tìm từ vựng khớp với 1 mảnh furigana (theo bề mặt chữ). Ưu tiên khớp chính xác. */
 export function matchVocab(
@@ -104,10 +105,13 @@ export default function Furigana({
   segments,
   vocab,
   onWord,
+  status,
 }: {
   segments: FuriganaSegment[];
   vocab?: VocabItem[];
   onWord?: (v: VocabItem) => void;
+  /** Tô màu từ theo trạng thái học: đang học (vàng), đã biết (xanh), mới (chấm như cũ) */
+  status?: (v: VocabItem) => WordStatus;
 }) {
   const pieces = onWord
     ? buildPieces(segments, vocab)
@@ -132,7 +136,7 @@ export default function Furigana({
     );
     out.push(
       v ? (
-        <button key={i} type="button" className="word-btn" onClick={() => onWord?.(v)}>
+        <button key={i} type="button" className={`word-btn${status ? ` ws-${status(v)}` : ""}`} onClick={() => onWord?.(v)}>
           {inner}
         </button>
       ) : (

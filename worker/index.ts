@@ -78,6 +78,24 @@ async function firebaseHelper(req: Request, env: Env, url: URL) {
   return fetch(target, init);
 }
 
+/**
+ * File prefetch của Next cho trang động có tên chứa "$" (vd /read/<id>/__next.read.$d$id.__PAGE__.txt).
+ * Kho file tĩnh chuyển "$" thành "%24" bằng một lần 307; trên miraigo.vimai.jp trình duyệt bị vòng lặp
+ * 307 (ERR_TOO_MANY_REDIRECTS) nên mọi prefetch truyện/video hỏng. Ở đây luôn hỏi kho file bằng "%24" và
+ * trả thẳng nội dung, trình duyệt không thấy chuyển hướng nào.
+ */
+export async function segmentFile(req: Request, env: Env, url: URL): Promise<Response> {
+  const canonical = new URL(url.toString());
+  canonical.pathname = url.pathname.replaceAll("$", "%24");
+  let res = await env.ASSETS.fetch(new Request(canonical.toString(), { method: req.method, headers: req.headers }));
+  const loc = res.status >= 300 && res.status < 400 ? res.headers.get("location") : null;
+  if (loc) {
+    const next = new URL(loc, canonical);
+    if (next.pathname !== canonical.pathname) res = await env.ASSETS.fetch(new Request(next.toString(), { method: req.method, headers: req.headers }));
+  }
+  return res;
+}
+
 const worker = {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -90,6 +108,7 @@ const worker = {
       return lockedContent(req, env, m[1], m[2]);
     }
     if (path.startsWith("/api/")) return json({ error: "not_found" }, 404);
+    if (path.includes("/__next.") && (path.includes("$") || path.includes("%24"))) return segmentFile(req, env, url);
     return env.ASSETS.fetch(req);
   },
 };

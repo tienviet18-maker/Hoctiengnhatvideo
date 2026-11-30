@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
 import { SITE_URL } from "../lib/seo";
@@ -26,6 +26,12 @@ export const metadata: Metadata = {
   },
   description:
     "Xem video, nghe và đọc truyện tiếng Nhật có furigana, bản dịch, giải thích từng câu, đúng cấp độ của bạn. Tiếng Nhật trong tay, giỏi lên mỗi ngày.",
+  // Cài lên màn hình chính (iPhone): tên + mở toàn màn hình; manifest ở src/app/manifest.ts
+  appleWebApp: { capable: true, title: "MiraiGo", statusBarStyle: "default" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#133865",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

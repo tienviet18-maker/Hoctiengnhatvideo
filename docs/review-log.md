@@ -1764,3 +1764,53 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - Việt thử trên iPhone: Google báo `Lỗi 400: redirect_uri_mismatch`. Nguyên nhân: app dùng tên miền của chính nó làm `authDomain` (Worker chuyển tiếp `/__/auth`), nhưng OAuth client chỉ có `miraigo-vimai.firebaseapp.com`. Đã thêm `https://miraigo.vimai.jp/__/auth/handler` + bản workers.dev và JavaScript origin tương ứng trong Google Cloud. Kiểm: handler giờ tới màn chọn tài khoản Google.
 - Thêm "Tiếp tục với Apple" (nút đen theo hướng dẫn của Apple) dưới nút Google, `signInApple()` trong `src/lib/account.ts` (popup, tự chuyển redirect khi popup bị chặn), chuỗi `account.apple` đủ 12 ngôn ngữ.
 - Apple Developer: App ID `jp.vimai.miraigo` (Sign In with Apple), Services ID `jp.vimai.miraigo.web` với 3 tên miền + return URL. Firebase: bật Apple với Services ID đó. Ghi chú cho bản iPhone ở `docs/deploy.md`.
+
+## 2026-11-30 — Claude: rà soát trước khi ra mắt (bản web), đợt 1
+
+Việt thấy màn đăng nhập thiếu Apple (luồng riêng đang làm) và yêu cầu rà cả app tìm lỗi tương tự. Đã đi từng màn ở cỡ điện thoại trên miraigo.vimai.jp (người mới, chưa đăng nhập, vi/si/tl), so với ViBJT và vimai.jp.
+
+Đã có sẵn, không cần sửa: xoá tài khoản (tab Tôi), quên mật khẩu, cảnh báo trình duyệt trong app FB/Zalo, VIP gắn tài khoản (đăng nhập lại là "khôi phục"), nút mua VIP vẫn khoá (PRELAUNCH), sitemap + lập chỉ mục (Việt bật 30/11), không thấy chữ Hán trần ngoài tên ngôn ngữ 简体中文/繁體中文.
+
+Đã sửa:
+- **Thiếu chính sách / điều khoản / hỗ trợ** (Apple bắt buộc, và bán VIP web cần trang người bán): tab Tôi thêm thẻ "Trợ giúp & liên hệ", "Chính sách bảo mật", "Điều khoản sử dụng"; paywall web thêm dòng Điều khoản · Bảo mật · Hoàn tiền · Thông tin người bán; paywall iOS thêm Điều khoản · Bảo mật; màn đăng nhập thêm "Khi tiếp tục, bạn đồng ý với Điều khoản và Chính sách bảo mật của ViMai". Tất cả trỏ tới trang chung của vimai.jp (đã nêu MiraiGo) theo đúng ngôn ngữ đang chọn (`vimaiUrl` ở `src/lib/vimai.ts`, `src/components/LegalLinks.tsx`). Đã kiểm 200 cho các trang ở nhiều ngôn ngữ.
+- Thẻ hệ sinh thái ViMai: đã nối ở PR #149; nút "Xem tất cả" nay mở vimai.jp/products theo ngôn ngữ đang chọn.
+- **Trang 404 mặc định tiếng Anh của Next** ("This page could not be found."): thay bằng trang 404 theo ngôn ngữ, có nút về trang chủ (`src/app/not-found.tsx`).
+- **Ngày ưu đãi sai một ngày và sai kiểu viết**: paywall ghi "đến hết 2027/4/1" (mốc là 00:00 ngày 1/4 JST, viết kiểu Nhật). Nay "đến hết 31/3/2027" theo cách viết ngày của từng ngôn ngữ (`lastDayText`).
+- **Chữ còn thiếu**: "Làm lại từ đầu" chỉ có vi/en (10 ngôn ngữ còn lại hiện tiếng Anh) nay đủ 12; tiếng Sinhala thiếu 5 tên kệ anime nên các kệ Shin-chan, Anpanman, Shimajiro, Taka no Tsume, Toei bị mất ở trang Video; tiếng Filipino dịch nốt 7 chữ còn để tiếng Anh. Kho từ đã lưu trống nay có câu hướng dẫn.
+- **Prefetch truyện/video/lộ trình lặp chuyển hướng** (ERR_TOO_MANY_REDIRECTS, mỗi link trên màn hình tốn ~20 request vô ích): file `__next.read.$d$id.__PAGE__.txt` có "$" trong tên, kho file tĩnh của Cloudflare lặp 307 với Chrome. Worker nay trả thẳng file này (`segmentFile` ở `worker/index.ts`, `run_worker_first` thêm /read, /watch, /paths, /drive), có test.
+
+Còn mở (cần nội dung, không phải lỗi code):
+- Tên truyện/video ở 9 ngôn ngữ (ngoài vi/en/id) vẫn hiện tiếng Anh: nội dung mới dịch vi/en/id ([[miraigo-languages]]).
+- Bìa "Bắt đầu từ đây" (Sọ Dừa) trống; nhiều truyện chưa có bìa.
+- Video Anpanman `Jbk8JEAr8AE` (anpanman-dokin-chan-and-mr): ảnh bìa YouTube 404, cần luồng video kiểm lại.
+- Khôi phục giao dịch mua (Restore Purchases) cho bản iOS: làm khi nối In-App Purchase.
+
+### Trang chủ: bìa "Đang hot", thẻ "Tiếp tục", lịch sử đọc/xem (Việt báo 30/11 22:41 JST)
+
+- Banner "Đang hot" của truyện không dùng ảnh bìa (luôn `img: null`) mà in 8 chữ đầu tên tiếng Việt theo chiều dọc, nên ra "Người gá", "Đi trên" trên nền trống. Nay dùng bìa thật: nền là bìa phóng to làm mờ, bên phải là bìa rõ như cuốn sách; tên truyện chừa chỗ, không bị đè. Mọi truyện đang hiện (600/600) đều có bìa.
+- Thẻ "Tiếp tục / Bắt đầu từ đây" là ô màu trống: nay hiện bìa truyện (hoặc ảnh video).
+- Thêm mục "Đang đọc và xem dở" ngay dưới thẻ Tiếp tục: tối đa 8 bài gần nhất (truyện + video), có ảnh, cấp độ, % và thanh tiến độ, bài đã xong ghi "Đã xong". Lấy từ tiến độ đã lưu (đồng bộ theo tài khoản khi đăng nhập). Thẻ Tiếp tục ưu tiên bài còn dở thay vì bài vừa xong. Chuỗi mới đủ 12 ngôn ngữ.
+
+## 2026-11-30 — Claude: nút "Cài ứng dụng" (PWA)
+
+- Việt hỏi "miraigo chưa làm cài ứng dụng à" (ViBJT đã có). Trước đây không có manifest, iPhone "Thêm vào MH chính" chỉ ra một dấu trang thường.
+- `src/app/manifest.ts` (static → /manifest.webmanifest): tên "MiraiGo: Học tiếng Nhật", short_name MiraiGo, standalone, theme #133865, icon 192/512 + maskable từ logo gốc của Việt (`public/icon-*.png`). Layout thêm `appleWebApp` + theme-color.
+- `src/components/InstallApp.tsx`: nút dưới đầu trang chủ. Chrome/Edge/Android: bấm là hiện hộp cài của trình duyệt (beforeinstallprompt). iPhone/iPad: mở hướng dẫn 3 bước (Chia sẻ → Thêm vào MH chính → Thêm). Tự ẩn khi đã cài (display-mode standalone) hoặc trình duyệt không hỗ trợ.
+- Không thêm service worker: Chrome hiện không bắt buộc SW để cài, và tránh rủi ro cache nội dung VIP / bản cũ sau mỗi lần deploy.
+- Chuỗi mới dịch đủ 12 ngôn ngữ (`install.*`). `npm run verify` xanh; chụp kiểm khổ iPhone 14: nút hiện, hướng dẫn mở đúng.
+
+## 2026-11-30 — Claude: tăng giá trị học (cảnh gốc, từ đã biết, mini game, chấm điểm nói)
+
+- Việt duyệt 4 hướng (bỏ huy hiệu/mục tiêu). Giữ đúng định vị giải trí; mọi chữ Nhật mới đều có furigana.
+- **Cảnh gốc**: lưu từ từ truyện/video giờ chép kèm câu gặp từ (`DeckCard.scene`, `src/lib/learn.ts`). Thẻ ôn hiện câu đó có furigana + bản dịch, từ được tô; truyện phát đúng đoạn audio của câu, video mở đúng giây trên YouTube (`ScenePlay`). Từ đã lưu trước đây được bổ sung cảnh khi lưu lại.
+- **Từ đã biết**: nút "Đã biết" trong bảng từ (`vimai-video:known:v1`, đồng bộ tài khoản, gộp theo bản ghi mới hơn kể cả bỏ dấu). Từ trong phụ đề/truyện tô vàng = đang học, gạch xanh = đã biết; thẻ ôn khoảng ≥21 ngày tự tính là đã biết. Thanh "Đã biết x/y từ của bài này" ở đầu truyện và phụ đề; tab Ôn tập hiện tổng số từ đã biết.
+- **Thử thách 1 phút** (`QuickGame`): 8 lượt trộn 4 kiểu (nghe chọn nghĩa, điền từ, ghép từ–nghĩa, xếp lại câu), đồng hồ từng lượt, thưởng nhanh, combo ×1.5→×3, âm báo + rung, pháo giấy, kỷ lục từng bài, cuối lượt lưu từ sai vào thẻ ôn kèm cảnh gốc. Truyện: thẻ mời cuối chương và tab Bài học (phủ toàn màn); video: chế độ "Chơi" (hàng chế độ cuộn ngang). Bài VIP khi chưa có VIP: thẻ mời mở paywall.
+- **Chấm điểm nói** (`SpeakCheck`, Web Speech API ja-JP, miễn phí): điểm 0–100 so cả mặt chữ lẫn cách đọc, sao + lời khen, tô xanh/đỏ từng chữ của câu gốc (không hiện nguyên văn máy nghe để giữ luật furigana). Có ở Shadowing của video và nút "Nói thử" từng câu trong truyện.
+- Phần trang chủ (bìa banner, lịch sử) đã được #151 làm trước; bản này bỏ phần trùng, giữ bản của #151.
+- Chữ mới dịch đủ 12 ngôn ngữ. Test mới `tests/learn.test.ts` + test gộp từ đã biết. `npm run verify` xanh. Chụp kiểm 390 px: đọc truyện (tô màu, nút Đã biết), 8 lượt game, Ôn tập có cảnh gốc, video (Shadowing, Chơi).
+
+## 2026-11-30 — Gọn tab Ôn tập
+
+- Việt chê tab Ôn tập kéo dài. Đổi thứ tự: thẻ ôn hôm nay lên đầu, mục tiêu hôm nay thành một hàng nhỏ.
+- Bộ thẻ có sẵn: chip theo nhóm (Công sở, Ngữ pháp, Kính ngữ), mỗi nhóm là hàng thẻ nhỏ cuộn ngang với thanh tiến độ và nút +10; bộ hợp cấp người học đứng đầu ("Gợi ý cho bạn"), bộ đã thêm hết xuống cuối.
+- Từ đã lưu: chỉ hiện 3 từ mới nhất, "Xem tất cả" mở cả danh sách kèm ô tìm.

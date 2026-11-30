@@ -27,3 +27,23 @@ test("không bao giờ trả thẳng /_locked, nội dung VIP cần đăng nhậ
   assert.equal((await get("/api/content/videos/..%2Fetc")).status, 404);
   assert.equal(await (await get("/watch/x")).text(), "asset");
 });
+
+test("file prefetch có $ trong tên: luôn hỏi kho file bằng %24 và trả thẳng 200, không chuyển hướng", async () => {
+  const seen: string[] = [];
+  const assets = {
+    fetch: async (r: Request | string) => {
+      const u = new URL(typeof r === "string" ? r : r.url);
+      seen.push(u.pathname);
+      return u.pathname.includes("$")
+        ? new Response(null, { status: 307, headers: { location: u.pathname.replaceAll("$", "%24") } })
+        : new Response("seg");
+    },
+  };
+  for (const p of ["/read/a/__next.read.$d$id.__PAGE__.txt?_rsc=1", "/read/a/__next.read.%24d%24id.__PAGE__.txt?_rsc=1"]) {
+    seen.length = 0;
+    const res = await worker.fetch(new Request(`https://miraigo.vimai.jp${p}`), { ...env, ASSETS: assets } as never);
+    assert.equal(res.status, 200);
+    assert.equal(await res.text(), "seg");
+    assert.deepEqual(seen, ["/read/a/__next.read.%24d%24id.__PAGE__.txt"]);
+  }
+});

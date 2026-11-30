@@ -66,7 +66,12 @@
     "playWord": "단어 듣기",
     "playExample": "문장 듣기",
     "example": "예문",
-    "form": "문형"
+    "form": "문형",
+    "savedEmpty": "영상을 보거나 이야기를 읽을 때 단어를 누르면 여기에 저장돼요.",
+    "suggested": "추천",
+    "seeAll": "전체 보기",
+    "collapse": "접기",
+    "searchSaved": "저장한 단어 검색"
   },
   "news": {
     "comingSoon": "준비 중"
@@ -279,7 +284,9 @@
     "reviewEmptyHint": "읽는 중 단어를 눌러 추가하세요",
     "newOnShelf": "새로 들어온 이야기",
     "newVideos": "새 영상",
-    "hot": "지금 인기"
+    "hot": "지금 인기",
+    "recent": "이어서 읽고 보기",
+    "finished": "완료"
   },
   "me": {
     "vimaiTitle": "ViMai 패밀리",
@@ -389,5 +396,70 @@
     "back": "다른 플랜 선택",
     "copy": "복사",
     "salesSoon": "VIP 판매 곧 시작"
+  },
+  "legal": {
+    "help": "도움말 및 문의",
+    "privacy": "개인정보 처리방침",
+    "terms": "이용약관",
+    "refund": "환불",
+    "seller": "판매자 정보",
+    "agree": "계속하면 ViMai의 {terms} 및 {privacy}에 동의하게 됩니다.",
+    "resetAll": "처음부터 다시 (이 기기의 데이터 삭제)",
+    "nfTitle": "페이지를 찾을 수 없어요",
+    "nfBody": "이 페이지는 존재하지 않거나 이동되었습니다.",
+    "nfHome": "홈으로"
+  },
+  "install": {
+    "button": "앱 설치",
+    "iosTitle": "iPhone에 MiraiGo 설치하기",
+    "iosStep1": "Safari 도구 막대의 공유 버튼을 누르세요",
+    "iosStep2": "\"홈 화면에 추가\"를 선택하세요",
+    "iosStep3": "오른쪽 위의 \"추가\"를 누르세요",
+    "iosNote": "MiraiGo가 홈 화면에 아이콘으로 생기고 앱처럼 전체 화면으로 열립니다.",
+    "ok": "확인"
+  },
+  "learn": {
+    "markKnown": "아는 단어예요",
+    "knownMarked": "✓ 알아요",
+    "coverage": "이 편의 단어 {k}/{n}개를 알아요",
+    "coverageHint": "노랑 = 학습 중 · 초록 = 아는 단어. 단어를 누르고 \"아는 단어예요\"로 표시하세요",
+    "knownTotal": "{n}개 단어를 알고 있어요",
+    "knownTotalHint": "외운 복습 카드와 직접 표시한 단어",
+    "scene": "원래 장면",
+    "playScene": "장면에서 다시 듣기",
+    "speak": "말하고 점수 받기",
+    "speakShort": "말하기",
+    "listening": "듣고 있어요… 말해 보세요!",
+    "scoreGreat": "훌륭해요! 원어민 같아요",
+    "scoreGood": "좋아요! 85점 이상에 도전해 보세요",
+    "scoreTry": "잘 안 들려요. 원문을 듣고 다시 해 보세요",
+    "noSpeech": "이 브라우저는 음성 채점을 지원하지 않아요. Chrome이나 Safari로 열어 주세요.",
+    "micDenied": "마이크 권한이 없어요. 브라우저 설정에서 마이크를 허용해 주세요.",
+    "noHeard": "잘 못 들었어요. 마이크 가까이에서 크게 말해 주세요"
+  },
+  "game": {
+    "title": "1분 챌린지",
+    "subtitle": "빠른 8라운드: 듣기, 짝맞추기, 문장 배열, 빈칸 채우기",
+    "play": "시작",
+    "best": "최고 {n}",
+    "listenQ": "잘 듣고 뜻을 고르세요",
+    "replay": "다시 듣기",
+    "matchQ": "단어와 뜻을 연결하세요",
+    "orderQ": "들은 문장을 순서대로 배열하세요",
+    "clozeQ": "빈칸에 들어갈 단어를 고르세요",
+    "correct": "정답!",
+    "wrong": "아깝다!",
+    "timeUp": "시간 종료!",
+    "combo": "콤보 ×{n}",
+    "finish": "완료!",
+    "newBest": "신기록!",
+    "accuracy": "{k}/{n} 정답",
+    "missed": "복습할 단어",
+    "saveMissed": "{n}개 단어를 복습 카드에 저장",
+    "savedMissed": "복습 카드에 저장했어요",
+    "again": "다시 하기",
+    "close": "닫기",
+    "locked": "VIP로 이 편의 챌린지를 즐기세요",
+    "modeGame": "게임"
   }
 }

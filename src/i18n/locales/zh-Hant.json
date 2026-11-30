@@ -66,7 +66,12 @@
     "playWord": "聽單字",
     "playExample": "聽例句",
     "example": "例句",
-    "form": "句型"
+    "form": "句型",
+    "savedEmpty": "看影片或讀故事時點一下單字，就能儲存到這裡。",
+    "suggested": "為你推薦",
+    "seeAll": "查看全部",
+    "collapse": "收起",
+    "searchSaved": "搜尋已儲存的單字"
   },
   "news": {
     "comingSoon": "即將推出"
@@ -279,7 +284,9 @@
     "reviewEmptyHint": "閱讀時點按單字即可加入",
     "newOnShelf": "書架新到",
     "newVideos": "新影片",
-    "hot": "熱門"
+    "hot": "熱門",
+    "recent": "繼續閱讀和觀看",
+    "finished": "已完成"
   },
   "me": {
     "vimaiTitle": "ViMai 系列應用",
@@ -389,5 +396,70 @@
     "back": "選擇其他方案",
     "copy": "複製",
     "salesSoon": "VIP 即將開賣"
+  },
+  "legal": {
+    "help": "幫助與聯絡",
+    "privacy": "隱私權政策",
+    "terms": "使用條款",
+    "refund": "退款",
+    "seller": "商家資訊",
+    "agree": "繼續即表示你同意 ViMai 的{terms}及{privacy}。",
+    "resetAll": "重新開始（清除此裝置上的資料）",
+    "nfTitle": "找不到頁面",
+    "nfBody": "此頁面不存在或已移動。",
+    "nfHome": "回到首頁"
+  },
+  "install": {
+    "button": "安裝 App",
+    "iosTitle": "把 MiraiGo 安裝到 iPhone",
+    "iosStep1": "點一下 Safari 工具列中的「分享」按鈕",
+    "iosStep2": "選擇「加入主畫面」",
+    "iosStep3": "點一下右上角的「新增」",
+    "iosNote": "MiraiGo 會出現在主畫面上，像 App 一樣全螢幕開啟。",
+    "ok": "知道了"
+  },
+  "learn": {
+    "markKnown": "我認識這個詞",
+    "knownMarked": "✓ 已認識",
+    "coverage": "本篇已認識 {k}/{n} 個詞",
+    "coverageHint": "黃色 = 學習中 · 綠色 = 已認識。點詞後按「我認識」即可標記",
+    "knownTotal": "你已認識 {n} 個詞",
+    "knownTotalHint": "已掌握的複習卡加上你標記為認識的詞",
+    "scene": "原始場景",
+    "playScene": "在場景中再聽一次",
+    "speak": "跟讀並評分",
+    "speakShort": "跟讀",
+    "listening": "正在聽……請說！",
+    "scoreGreat": "太棒了！聽起來像日本人",
+    "scoreGood": "不錯！再試一次爭取 85 分以上",
+    "scoreTry": "不太清楚，聽一下示範再試試",
+    "noSpeech": "此瀏覽器暫不支援語音評分，請用 Chrome 或 Safari 開啟。",
+    "micDenied": "沒有麥克風權限，請在瀏覽器設定中允許麥克風。",
+    "noHeard": "沒聽清楚，請大聲一點、靠近麥克風"
+  },
+  "game": {
+    "title": "1 分鐘挑戰",
+    "subtitle": "8 個快速回合：聽、配對、排句、填空",
+    "play": "開始",
+    "best": "最高 {n}",
+    "listenQ": "聽這句話，是什麼意思？",
+    "replay": "再聽一次",
+    "matchQ": "把詞語和意思配對",
+    "orderQ": "把剛聽到的句子排好",
+    "clozeQ": "填入缺少的詞",
+    "correct": "完美！",
+    "wrong": "差一點！",
+    "timeUp": "時間到！",
+    "combo": "連擊 ×{n}",
+    "finish": "完成！",
+    "newBest": "新紀錄！",
+    "accuracy": "答對 {k}/{n}",
+    "missed": "需要複習的詞",
+    "saveMissed": "把 {n} 個詞存入複習卡",
+    "savedMissed": "已存入複習卡",
+    "again": "再玩一次",
+    "close": "關閉",
+    "locked": "開通 VIP 即可玩本篇挑戰",
+    "modeGame": "遊戲"
   }
 }
