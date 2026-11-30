@@ -157,6 +157,8 @@ import video114 from "../../content/videos/peppa-my-birthday-party-full.json";
 import video115 from "../../content/videos/shinchan-moms-lucky-day-full.json";
 import video116 from "../../content/videos/shinchan-playing-with-a-flashlight.json";
 import video117 from "../../content/videos/shinchan-the-script-mom-wrote.json";
+import video118 from "../../content/videos/takanotsume-the-smart-speaker-ep.json";
+import video119 from "../../content/videos/takanotsume-footprints-ep-8.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -734,6 +736,10 @@ import s_maichan19 from "../../content/stories/maichan-19.json";
 import s_maichan20 from "../../content/stories/maichan-20.json";
 import s_maichan21 from "../../content/stories/maichan-21.json";
 import s_maichan22 from "../../content/stories/maichan-22.json";
+import s_maichan23 from "../../content/stories/maichan-23.json";
+import s_maichan24 from "../../content/stories/maichan-24.json";
+import s_maichan25 from "../../content/stories/maichan-25.json";
+import s_maichan26 from "../../content/stories/maichan-26.json";
 // --- hết làm lại: import ---
 import s_furusatoVnKieu1 from "../../content/stories/furusato-vn-kieu-1.json";
 import s_furusatoVnKieu2 from "../../content/stories/furusato-vn-kieu-2.json";
@@ -992,6 +998,8 @@ export const VIDEOS: VideoContent[] = [
   video115 as unknown as VideoContent,
   video116 as unknown as VideoContent,
   video117 as unknown as VideoContent,
+  video118 as unknown as VideoContent,
+  video119 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
@@ -1612,6 +1620,10 @@ export const STORIES: StoryContent[] = [
   s_maichan20 as unknown as StoryContent,
   s_maichan21 as unknown as StoryContent,
   s_maichan22 as unknown as StoryContent,
+  s_maichan23 as unknown as StoryContent,
+  s_maichan24 as unknown as StoryContent,
+  s_maichan25 as unknown as StoryContent,
+  s_maichan26 as unknown as StoryContent,
   // --- hết làm lại ---
   s_furusatoVnKieu1 as unknown as StoryContent,
   s_furusatoVnKieu2 as unknown as StoryContent,

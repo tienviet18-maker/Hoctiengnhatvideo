@@ -1530,3 +1530,23 @@ Nhánh `claude/maichan-v2-batch5`. Khối đăng ký "làm lại Mai-chan + văn
 - Độ khó N5: dùng kanji 寝る/起きる/洗う/持つ (đều N5) thay cho kana, vì kana ねる/おきる bị tra nhầm thành từ N3. Ghi chú: "もち" trong danh sách JLPT là N2, nên tập 22 giảm số lần nhắc.
 - Glossary maichan thêm 10 từ. Phrases sửa romaji/furigana: きつね色 (đọc いろ), 雪の下 (tránh đọc thành tên cây), 一つ口, きね, ふくろ, こな, たまご, おべんとう.
 - Bìa: motif `mai19`–`mai22`.
+
+## Mai-chan v2 — đợt 6: tập 23–26 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch6`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-23 | Ô-ka-shi-mô! (おかしも！) | 40 | 729 | 2,6 phút | mai-chan-ep25-fire-drill |
+| maichan-24 | Cậu em trai màu vàng (黄色い弟) | 40 | 702 | 2,5 phút | mai-chan-ep26-picture-diary |
+| maichan-25 | Chàng samurai cầm hành (ねぎのさむらい) | 40 | 793 | 2,7 phút | mai-chan-ep27-helping-neighbor |
+| maichan-26 | Đong nước bằng ngón tay (指で、はかる) | 40 | 761 | 2,7 phút | mai-chan-ep28-cooking-rice |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 23: diễn tập cháy, quy tắc おかしも. Yuki từ nhà vệ sinh chạy ra quên mất chữ "か". Tối đó bố nướng cháy bánh mì, chuông báo khói kêu, Bin chui ngay xuống gầm bàn bịt khăn. Bố lặng lẽ ăn bánh mì đen.
+  - 24: nhật ký tranh ngày nghỉ đông. Bin vẽ khủng long vào vở chị, Mai sửa thành người tuyết rồi vẽ hội giã mochi với Bin mặt vàng bột đậu. Cô giáo viết 「ビンくんに、よろしく。」
+  - 25: giúp bà cụ Yamada xách đồ lên dốc. Cây hành thành thanh kiếm của "samurai" Bin. Bà sống một mình, nhớ cháu ở xa. Chủ nhật sau Bin mang tranh samurai đến, bà dán cạnh ảnh cháu: 「にぎやかに、なったわ。」
+  - 26: Mai tự nấu cơm lần đầu, đong nước bằng đốt ngón tay theo cách bà nội ở Việt Nam dạy. Bố cũng từng được dạy y như vậy.
+- Glossary maichan thêm 27 từ. Phrases sửa romaji/furigana: さかの下 (kuromoji đọc もと), 次の日曜日 (tránh tách 次の日 + 曜日), つくえ, きかい, じゅんび, しゅくだい, きょうりゅう, しゅやく, かたな, さむらい, かべ, まご, なっちゃう.
+- Bìa: motif `mai23`–`mai26`.

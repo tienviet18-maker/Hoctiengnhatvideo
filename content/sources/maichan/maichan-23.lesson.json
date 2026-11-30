@@ -1,0 +1,180 @@
+{
+ "grammarPoints": [
+  {
+   "pattern": "〜ないで",
+   "example": 8,
+   "meaning": {
+    "vi": "Đừng ~. わすれないで = đừng quên.",
+    "en": "Don't ~. わすれないで = don't forget.",
+    "zh-Hans": "别……。わすれないで＝别忘了。",
+    "ko": "~하지 마. 잊지 마.",
+    "tl": "Huwag ~. Huwag kalimutan.",
+    "ne": "~ नगर। नबिर्स।",
+    "id": "Jangan ~. Jangan lupa.",
+    "pt": "Não ~. Não esqueça.",
+    "my": "~ မလုပ်နဲ့။ မမေ့နဲ့။",
+    "th": "อย่า ~ อย่าลืม"
+   }
+  },
+  {
+   "pattern": "〜ことです",
+   "example": 10,
+   "meaning": {
+    "vi": "Nghĩa là ~ (giải thích). 走らないことです = nghĩa là không chạy.",
+    "en": "It means ~ (explaining). 走らないことです = it means not running.",
+    "zh-Hans": "就是……（解释）。走らないことです＝就是不跑。",
+    "ko": "~하는 것입니다(설명). 뛰지 않는 것입니다.",
+    "tl": "Ibig sabihin ~. Ibig sabihin, huwag tumakbo.",
+    "ne": "~ भन्ने हो। नदौडिनु भन्ने हो।",
+    "id": "Artinya ~. Artinya tidak berlari.",
+    "pt": "Quer dizer ~. Quer dizer não correr.",
+    "my": "~ တာ ဖြစ်တယ်။ မပြေးရဘူး ဆိုတာပဲ။",
+    "th": "หมายถึง ~ หมายถึงไม่วิ่ง"
+   }
+  },
+  {
+   "pattern": "〜ずつ",
+   "example": 15,
+   "meaning": {
+    "vi": "Từng ~ một. 一人ずつ = từng người một.",
+    "en": "~ at a time. 一人ずつ = one person at a time.",
+    "zh-Hans": "每……。一人ずつ＝一个一个地。",
+    "ko": "~씩. 한 명씩.",
+    "tl": "Isa-isa. Isa-isang tao.",
+    "ne": "~ गरी। एक-एक जना।",
+    "id": "Satu per satu. Satu per satu orang.",
+    "pt": "Um de cada vez. Uma pessoa por vez.",
+    "my": "~ စီ။ တစ်ယောက်စီ။",
+    "th": "ทีละ ~ ทีละคน"
+   }
+  },
+  {
+   "pattern": "〜てしまう",
+   "example": 30,
+   "meaning": {
+    "vi": "Lỡ ~ mất (tiếc). こげてしまいました = bị cháy mất.",
+    "en": "~ (by accident, regret). こげてしまいました = it got burnt.",
+    "zh-Hans": "……了（遗憾）。こげてしまいました＝烤焦了。",
+    "ko": "~해 버리다. 타 버렸다.",
+    "tl": "Nagkamali, ~. Nasunog.",
+    "ne": "~ भइहाल्यो। डढिहाल्यो।",
+    "id": "Terlanjur ~. Gosong.",
+    "pt": "Acabou ~. Queimou.",
+    "my": "~ သွားတယ်။ တူးသွားတယ်။",
+    "th": "~ ไปซะแล้ว ไหม้ไปแล้ว"
+   }
+  }
+ ],
+ "quiz": [
+  {
+   "ja": "「か」は、何ですか。",
+   "choices": [
+    "おさない",
+    "しゃべらない",
+    "走らない",
+    "もどらない"
+   ],
+   "answer": 2,
+   "explain": {
+    "vi": "Câu 11: \"ka\" là không chạy.",
+    "en": "Sentence 11: \"ka\" means don't run.",
+    "zh-Hans": "第11句：\"か\"就是不跑。",
+    "ko": "11번 문장: \"か\"는 뛰지 않기.",
+    "tl": "Pangungusap 11: ang \"ka\" ay huwag tumakbo.",
+    "ne": "वाक्य ११: \"का\" भनेको नदौडिनु।",
+    "id": "Kalimat 11: \"ka\" artinya tidak berlari.",
+    "pt": "Frase 11: \"ka\" é não correr.",
+    "my": "ဝါကျ ၁၁: \"ခ\" ဆိုတာ မပြေးရ။",
+    "th": "ประโยค 11: \"คะ\" คือไม่วิ่ง"
+   }
+  },
+  {
+   "ja": "ゆきちゃんは、どこにいましたか。",
+   "choices": [
+    "トイレ",
+    "教室",
+    "家",
+    "公園"
+   ],
+   "answer": 0,
+   "explain": {
+    "vi": "Câu 21: Yuki ở trong nhà vệ sinh.",
+    "en": "Sentence 21: Yuki was in the toilet.",
+    "zh-Hans": "第21句：小雪在厕所。",
+    "ko": "21번 문장: 유키는 화장실에 있었다.",
+    "tl": "Pangungusap 21: nasa banyo si Yuki.",
+    "ne": "वाक्य २१: युकी शौचालयमा थिइन्।",
+    "id": "Kalimat 21: Yuki ada di toilet.",
+    "pt": "Frase 21: Yuki estava no banheiro.",
+    "my": "ဝါကျ ၂၁: ယူကီ အိမ်သာထဲမှာ ရှိတယ်။",
+    "th": "ประโยค 21: ยูกิอยู่ในห้องน้ำ"
+   }
+  },
+  {
+   "ja": "夜、何が鳴りましたか。",
+   "choices": [
+    "学校のベル",
+    "電話",
+    "時計",
+    "天井の白いきかい"
+   ],
+   "answer": 3,
+   "explain": {
+    "vi": "Câu 32: cái máy trắng trên trần nhà.",
+    "en": "Sentence 32: the white device on the ceiling.",
+    "zh-Hans": "第32句：天花板上的白色机器。",
+    "ko": "32번 문장: 천장의 하얀 기계.",
+    "tl": "Pangungusap 32: ang puting makina sa kisame.",
+    "ne": "वाक्य ३२: छतको सेतो यन्त्र।",
+    "id": "Kalimat 32: alat putih di langit-langit.",
+    "pt": "Frase 32: o aparelho branco do teto.",
+    "my": "ဝါကျ ၃၂: မျက်နှာကြက်က အဖြူရောင် စက်။",
+    "th": "ประโยค 32: เครื่องสีขาวบนเพดาน"
+   }
+  },
+  {
+   "ja": "ビンくんは、どこに入りましたか。",
+   "choices": [
+    "へやの外",
+    "テーブルの下",
+    "おふろ",
+    "ふとんの中"
+   ],
+   "answer": 1,
+   "explain": {
+    "vi": "Câu 34: Bin chui xuống gầm bàn.",
+    "en": "Sentence 34: Bin got under the table.",
+    "zh-Hans": "第34句：小斌钻到桌子下面。",
+    "ko": "34번 문장: 빈은 테이블 밑에 들어갔다.",
+    "tl": "Pangungusap 34: pumasok si Bin sa ilalim ng mesa.",
+    "ne": "वाक्य ३४: बिन टेबलमुनि पस्यो।",
+    "id": "Kalimat 34: Bin masuk ke bawah meja.",
+    "pt": "Frase 34: Bin entrou debaixo da mesa.",
+    "my": "ဝါကျ ၃၄: ဘင် စားပွဲအောက် ဝင်တယ်။",
+    "th": "ประโยค 34: บินมุดใต้โต๊ะ"
+   }
+  },
+  {
+   "ja": "どうして、きかいが鳴りましたか。",
+   "choices": [
+    "火じが出たから",
+    "ビンくんがおしたから",
+    "パンがこげたから",
+    "練習の日だから"
+   ],
+   "answer": 2,
+   "explain": {
+    "vi": "Câu 36: vì bánh mì bị cháy.",
+    "en": "Sentence 36: because the bread burnt.",
+    "zh-Hans": "第36句：因为面包烤焦了。",
+    "ko": "36번 문장: 빵이 타서.",
+    "tl": "Pangungusap 36: dahil nasunog ang tinapay.",
+    "ne": "वाक्य ३६: पाउरोटी डढेकोले।",
+    "id": "Kalimat 36: karena rotinya gosong.",
+    "pt": "Frase 36: porque o pão queimou.",
+    "my": "ဝါကျ ၃၆: ပေါင်မုန့် တူးလို့။",
+    "th": "ประโยค 36: เพราะขนมปังไหม้"
+   }
+  }
+ ]
+}
