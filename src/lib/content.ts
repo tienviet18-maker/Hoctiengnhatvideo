@@ -142,16 +142,9 @@ import video99 from "../../content/videos/peppa-pancake-batter.json";
 import video100 from "../../content/videos/peppa-pancake-flip.json";
 import video101 from "../../content/videos/teded-procrastination-cycle.json";
 import video102 from "../../content/videos/teded-procrastination-brain.json";
-import video103 from "../../content/videos/teded-habits-what.json";
-import video104 from "../../content/videos/teded-habits-dopamine.json";
-import video105 from "../../content/videos/teded-habits-routine.json";
-import video106 from "../../content/videos/teded-habits-change.json";
 import video107 from "../../content/videos/yuyu-learning-spanish.json";
 import video108 from "../../content/videos/yuyu-understand-first.json";
 import video109 from "../../content/videos/shun-moving-saitama.json";
-import video110 from "../../content/videos/peppa-shopping-list.json";
-import video111 from "../../content/videos/peppa-shopping-spaghetti.json";
-import video112 from "../../content/videos/peppa-shopping-cake.json";
 import video113 from "../../content/videos/anpanman-dokin-chan-and-mr.json";
 import video114 from "../../content/videos/peppa-my-birthday-party-full.json";
 import video115 from "../../content/videos/shinchan-moms-lucky-day-full.json";
@@ -160,6 +153,8 @@ import video117 from "../../content/videos/shinchan-the-script-mom-wrote.json";
 import video118 from "../../content/videos/takanotsume-the-smart-speaker-ep.json";
 import video119 from "../../content/videos/takanotsume-footprints-ep-8.json";
 import video120 from "../../content/videos/cooking3min-chawanmushi-with-ginkgo-sauce.json";
+import video121 from "../../content/videos/teded-why-its-so-hard.json";
+import video122 from "../../content/videos/peppa-shopping-full-episode.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -1021,16 +1016,9 @@ export const VIDEOS: VideoContent[] = [
   video100 as unknown as VideoContent,
   video101 as unknown as VideoContent,
   video102 as unknown as VideoContent,
-  video103 as unknown as VideoContent,
-  video104 as unknown as VideoContent,
-  video105 as unknown as VideoContent,
-  video106 as unknown as VideoContent,
   video107 as unknown as VideoContent,
   video108 as unknown as VideoContent,
   video109 as unknown as VideoContent,
-  video110 as unknown as VideoContent,
-  video111 as unknown as VideoContent,
-  video112 as unknown as VideoContent,
   video113 as unknown as VideoContent,
   video114 as unknown as VideoContent,
   video115 as unknown as VideoContent,
@@ -1039,6 +1027,8 @@ export const VIDEOS: VideoContent[] = [
   video118 as unknown as VideoContent,
   video119 as unknown as VideoContent,
   video120 as unknown as VideoContent,
+  video121 as unknown as VideoContent,
+  video122 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---

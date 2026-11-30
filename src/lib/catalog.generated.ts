@@ -1607,102 +1607,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 343
  },
  {
-  "id": "teded-habits-what",
-  "youtubeId": "cS8oEgJ9CXU",
-  "titles": {
-   "vi": "TED-Ed: Thói quen là gì?",
-   "en": "TED-Ed: What is a habit?",
-   "zh-Hans": "TED-Ed：什么是习惯？",
-   "zh-Hant": "TED-Ed：什麼是習慣？",
-   "ko": "TED-Ed: 습관이란 무엇일까?",
-   "tl": "TED-Ed: Ano ang ugali?",
-   "ne": "TED-Ed: बानी भनेको के हो?",
-   "id": "TED-Ed: Apa itu kebiasaan?",
-   "pt": "TED-Ed: O que é um hábito?",
-   "my": "TED-Ed- အလေ့အထ ဆိုတာ ဘာလဲ",
-   "th": "TED-Ed: นิสัยคืออะไร"
-  },
-  "level": "N2",
-  "category": "podcast",
-  "durationSec": 300,
-  "free": false,
-  "lineCount": 11,
-  "clipStart": 0,
-  "clipEnd": 300
- },
- {
-  "id": "teded-habits-dopamine",
-  "youtubeId": "cS8oEgJ9CXU",
-  "titles": {
-   "vi": "TED-Ed: Não và dopamine tạo ra thói quen thế nào",
-   "en": "TED-Ed: How the brain and dopamine build habits",
-   "zh-Hans": "TED-Ed：大脑和多巴胺如何养成习惯",
-   "zh-Hant": "TED-Ed：大腦和多巴胺如何養成習慣",
-   "ko": "TED-Ed: 뇌와 도파민이 습관을 만드는 방법",
-   "tl": "TED-Ed: Paano bumubuo ng ugali ang utak at dopamine",
-   "ne": "TED-Ed: मस्तिष्क र डोपामिनले बानी कसरी बनाउँछन्",
-   "id": "TED-Ed: Bagaimana otak dan dopamin membentuk kebiasaan",
-   "pt": "TED-Ed: Como o cérebro e a dopamina criam hábitos",
-   "my": "TED-Ed- ဦးနှောက်နဲ့ ဒိုပါမင်းက အလေ့အထကို ဘယ်လို တည်ဆောက်လဲ",
-   "th": "TED-Ed: สมองและโดพามีนสร้างนิสัยอย่างไร"
-  },
-  "level": "N1",
-  "category": "podcast",
-  "durationSec": 300,
-  "free": false,
-  "lineCount": 11,
-  "clipStart": 0,
-  "clipEnd": 300
- },
- {
-  "id": "teded-habits-routine",
-  "youtubeId": "cS8oEgJ9CXU",
-  "titles": {
-   "vi": "TED-Ed: Thói quen và nếp sinh hoạt mỗi ngày",
-   "en": "TED-Ed: Habits and your daily routine",
-   "zh-Hans": "TED-Ed：习惯与日常例行事务",
-   "zh-Hant": "TED-Ed：習慣與日常例行事務",
-   "ko": "TED-Ed: 습관과 일상 루틴",
-   "tl": "TED-Ed: Ugali at araw-araw na gawain",
-   "ne": "TED-Ed: बानी र दैनिक दिनचर्या",
-   "id": "TED-Ed: Kebiasaan dan rutinitas harian",
-   "pt": "TED-Ed: Hábitos e rotina diária",
-   "my": "TED-Ed- အလေ့အထနဲ့ နေ့စဉ် လုပ်ရိုးလုပ်စဉ်",
-   "th": "TED-Ed: นิสัยกับกิจวัตรประจำวัน"
-  },
-  "level": "N2",
-  "category": "podcast",
-  "durationSec": 300,
-  "free": false,
-  "lineCount": 10,
-  "clipStart": 0,
-  "clipEnd": 300
- },
- {
-  "id": "teded-habits-change",
-  "youtubeId": "cS8oEgJ9CXU",
-  "titles": {
-   "vi": "TED-Ed: Cách bỏ thói quen xấu",
-   "en": "TED-Ed: How to break a bad habit",
-   "zh-Hans": "TED-Ed：如何改掉坏习惯",
-   "zh-Hant": "TED-Ed：如何改掉壞習慣",
-   "ko": "TED-Ed: 나쁜 버릇 고치는 법",
-   "tl": "TED-Ed: Paano itigil ang masamang ugali",
-   "ne": "TED-Ed: नराम्रो बानी कसरी छोड्ने",
-   "id": "TED-Ed: Cara menghentikan kebiasaan buruk",
-   "pt": "TED-Ed: Como largar um mau hábito",
-   "my": "TED-Ed- အကျင့်ဆိုး ဘယ်လို ဖြတ်မလဲ",
-   "th": "TED-Ed: วิธีเลิกนิสัยไม่ดี"
-  },
-  "level": "N2",
-  "category": "podcast",
-  "durationSec": 300,
-  "free": false,
-  "lineCount": 12,
-  "clipStart": 0,
-  "clipEnd": 300
- },
- {
   "id": "yuyu-learning-spanish",
   "youtubeId": "C9VabhxOPbA",
   "titles": {
@@ -1773,78 +1677,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 11,
   "clipStart": 0,
   "clipEnd": 2038
- },
- {
-  "id": "peppa-shopping-list",
-  "youtubeId": "Yif3a5eW_-E",
-  "titles": {
-   "vi": "Peppa Pig: Danh sách đi chợ",
-   "en": "Peppa Pig: The shopping list",
-   "zh-Hans": "小猪佩奇：购物清单",
-   "zh-Hant": "粉紅豬小妹：購物清單",
-   "ko": "페파 피그: 장보기 목록",
-   "tl": "Peppa Pig: Ang listahan ng bibilhin",
-   "ne": "पेपा पिग: किनमेलको सूची",
-   "id": "Peppa Pig: Daftar belanja",
-   "pt": "Peppa Pig: A lista de compras",
-   "my": "ပက်ပါပစ်ဂ်- ဈေးဝယ်စာရင်း",
-   "th": "เป๊ปป้าพิก: รายการซื้อของ"
-  },
-  "level": "N4",
-  "category": "anime",
-  "durationSec": 307,
-  "free": false,
-  "lineCount": 19,
-  "clipStart": 0,
-  "clipEnd": 307
- },
- {
-  "id": "peppa-shopping-spaghetti",
-  "youtubeId": "Yif3a5eW_-E",
-  "titles": {
-   "vi": "Peppa Pig: Tìm mì spaghetti và hành tây",
-   "en": "Peppa Pig: Finding spaghetti and onions",
-   "zh-Hans": "小猪佩奇：找意大利面和洋葱",
-   "zh-Hant": "粉紅豬小妹：找義大利麵和洋蔥",
-   "ko": "페파 피그: 스파게티와 양파 찾기",
-   "tl": "Peppa Pig: Paghahanap ng spaghetti at sibuyas",
-   "ne": "पेपा पिग: स्पागेटी र प्याज खोज्दै",
-   "id": "Peppa Pig: Mencari spageti dan bawang bombai",
-   "pt": "Peppa Pig: Procurando espaguete e cebola",
-   "my": "ပက်ပါပစ်ဂ်- စပါဂတ်တီနဲ့ ကြက်သွန်နီ ရှာခြင်း",
-   "th": "เป๊ปป้าพิก: หาสปาเกตตีกับหัวหอม"
-  },
-  "level": "N4",
-  "category": "anime",
-  "durationSec": 307,
-  "free": false,
-  "lineCount": 26,
-  "clipStart": 0,
-  "clipEnd": 307
- },
- {
-  "id": "peppa-shopping-cake",
-  "youtubeId": "Yif3a5eW_-E",
-  "titles": {
-   "vi": "Peppa Pig: Quầy thu ngân và chiếc bánh sô-cô-la",
-   "en": "Peppa Pig: The checkout and the chocolate cake",
-   "zh-Hans": "小猪佩奇：收银台和巧克力蛋糕",
-   "zh-Hant": "粉紅豬小妹：收銀台和巧克力蛋糕",
-   "ko": "페파 피그: 계산대와 초콜릿 케이크",
-   "tl": "Peppa Pig: Sa kahera at ang chocolate cake",
-   "ne": "पेपा पिग: काउन्टर र चकलेट केक",
-   "id": "Peppa Pig: Kasir dan kue cokelat",
-   "pt": "Peppa Pig: O caixa e o bolo de chocolate",
-   "my": "ပက်ပါပစ်ဂ်- ငွေရှင်းကောင်တာနဲ့ ချောကလက်ကိတ်",
-   "th": "เป๊ปป้าพิก: แคชเชียร์กับเค้กช็อกโกแลต"
-  },
-  "level": "N4",
-  "category": "anime",
-  "durationSec": 307,
-  "free": false,
-  "lineCount": 28,
-  "clipStart": 0,
-  "clipEnd": 307
  },
  {
   "id": "anpanman-dokin-chan-and-mr",
@@ -2037,6 +1869,54 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 141,
   "clipStart": 0,
   "clipEnd": 389
+ },
+ {
+  "id": "teded-why-its-so-hard",
+  "youtubeId": "cS8oEgJ9CXU",
+  "titles": {
+   "vi": "TED-Ed: Vì sao bỏ thói quen xấu lại khó",
+   "en": "TED-Ed: Why it's so hard to break bad habits",
+   "zh-Hans": "TED-Ed：为什么坏习惯很难改掉",
+   "zh-Hant": "TED-Ed：爲什麼壞習慣很難改掉",
+   "ko": "TED-Ed: 나쁜 버릇을 끊기 어려운 이유",
+   "tl": "TED-Ed: Bakit mahirap tigilan ang masamang ugali",
+   "ne": "TED-Ed: नराम्रो बानी छोड्न किन गाह्रो",
+   "id": "TED-Ed: Kenapa kebiasaan buruk sulit dihentikan",
+   "pt": "TED-Ed: Por que é tão difícil largar maus hábitos",
+   "my": "TED-Ed: အကျင့်ဆိုး ဖျောက်ဖို့ ဘာလို့ခက်လဲ",
+   "th": "TED-Ed: ทำไมเลิกนิสัยแย่ถึงยาก"
+  },
+  "level": "N2",
+  "category": "conversation",
+  "durationSec": 300,
+  "free": false,
+  "lineCount": 47,
+  "clipStart": 0,
+  "clipEnd": 300
+ },
+ {
+  "id": "peppa-shopping-full-episode",
+  "youtubeId": "Yif3a5eW_-E",
+  "titles": {
+   "vi": "Peppa Pig: Đi chợ (trọn tập)",
+   "en": "Peppa Pig: Shopping (full episode)",
+   "zh-Hans": "小猪佩奇：购物（完整集）",
+   "zh-Hant": "小豬佩奇：購物（完整集）",
+   "ko": "페파 피그: 장보기 (전편)",
+   "tl": "Peppa Pig: Pamimili (buong episode)",
+   "ne": "पेपा पिग: किनमेल (पूरा भाग)",
+   "id": "Peppa Pig: Belanja (episode penuh)",
+   "pt": "Peppa Pig: Compras (episódio completo)",
+   "my": "ပက်ပါပစ်ဂ်: ဈေးဝယ် (အပိုင်းအပြည့်)",
+   "th": "เป๊ปป้าพิก: ซื้อของ (เต็มตอน)"
+  },
+  "level": "N4",
+  "category": "anime",
+  "durationSec": 307,
+  "free": false,
+  "lineCount": 89,
+  "clipStart": 0,
+  "clipEnd": 307
  }
 ];
 
