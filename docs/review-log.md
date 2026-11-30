@@ -1752,6 +1752,13 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - Đầu trang chủ tự thu gọn khi thiếu chỗ (đo thật, vì tên ngôn ngữ và chữ "Đăng nhập" dài ngắn tuỳ ngôn ngữ): bậc 1 nút chỉ hiện mã (VI, EN, 简…) và chuỗi ngày chỉ hiện số; bậc 2 ẩn chữ MiraiGo, giữ logo. Đã chụp kiểm 360/375/414/430 px và máy tính 1280 px, các ngôn ngữ vi/en/id/my/pt, có và không có chuỗi ngày: không tràn ngang, chọn ngôn ngữ đổi ngay.
 - Test + lint xanh. Build trong sandbox không tải được font Google; build + deploy chạy trên iMac.
 
+## 2026-11-30 — Claude: nối Hệ sinh thái ViMai ở tab Tôi
+
+- Việt hỏi "chưa đấu nối hệ sinh thái vimai à": trước đây 3 thẻ chỉ là ô màu chữ "Vi", không link.
+- `src/lib/vimai.ts`: 10 app (ViCare, ViMai Menkyo, ViBJT, ViJPT, MaiMai, ViMai Kids, Tokutei Kaigo, Tokutei Taxi, Tokutei Transport, ViMai Seibi), mỗi app có link tới trang web riêng (*.vimai.jp, đã kiểm 200) và logo thật chép từ vimai.jp/images/products/*.v2.webp vào `public/vimai/` (120 px, ~5 KB/ảnh). Thêm link "Xem tất cả app ViMai" → vimai.jp/products.
+- Tách ViBJT / ViJPT thành 2 thẻ; mô tả 8 app mới + nhãn "Xem tất cả" dịch đủ 12 ngôn ngữ.
+- `npm run verify` xanh (67 video VIP, 277 chương VIP). Chụp kiểm tab Tôi 390 px: 10 logo hiện đủ, 11 link đúng.
+
 ## 2026-11-30 — Claude: sửa đăng nhập Google, thêm đăng nhập Apple
 
 - Việt thử trên iPhone: Google báo `Lỗi 400: redirect_uri_mismatch`. Nguyên nhân: app dùng tên miền của chính nó làm `authDomain` (Worker chuyển tiếp `/__/auth`), nhưng OAuth client chỉ có `miraigo-vimai.firebaseapp.com`. Đã thêm `https://miraigo.vimai.jp/__/auth/handler` + bản workers.dev và JavaScript origin tương ứng trong Google Cloud. Kiểm: handler giờ tới màn chọn tài khoản Google.
