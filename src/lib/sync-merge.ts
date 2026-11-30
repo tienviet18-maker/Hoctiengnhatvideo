@@ -11,6 +11,7 @@ export const SYNC_KEYS = {
   activity: "vimai-video:activity:v1",
   progress: "vimai-video:progress:v1",
   custom: "vimai-video:custom:v1",
+  known: "vimai-video:known:v1",
 } as const;
 
 export type SyncKey = keyof typeof SYNC_KEYS;
@@ -97,6 +98,23 @@ function mergeCustom(local: unknown, cloud: unknown): Obj[] {
   return [...map.values()].sort((a, b) => num(a.addedAt) - num(b.addedAt));
 }
 
+/** Từ đã biết: { "từ|cách đọc": thời điểm }, số âm = đã bỏ dấu lúc đó. Lấy bản ghi mới hơn của từng từ. */
+function mergeKnown(local: unknown, cloud: unknown): Obj {
+  const out: Obj = {};
+  const at: Record<string, number> = {};
+  for (const src of [cloud, local]) {
+    if (!isObj(src)) continue;
+    for (const [k, v] of Object.entries(src)) {
+      const t = num(v);
+      if (!(k in out) || Math.abs(t) > at[k]) {
+        out[k] = t;
+        at[k] = Math.abs(t);
+      }
+    }
+  }
+  return out;
+}
+
 export function mergeSync(local: SyncData, cloud: SyncData): SyncData {
   return {
     profile: mergeProfile(local.profile, cloud.profile),
@@ -104,5 +122,6 @@ export function mergeSync(local: SyncData, cloud: SyncData): SyncData {
     activity: mergeActivity(local.activity, cloud.activity),
     progress: mergeProgress(local.progress, cloud.progress),
     custom: mergeCustom(local.custom, cloud.custom),
+    known: mergeKnown(local.known, cloud.known),
   };
 }

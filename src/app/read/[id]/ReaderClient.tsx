@@ -17,6 +17,11 @@ import { PROGRESS_KEY, saveProgress, useLocalJson, type Progress } from "../../.
 import * as player from "../../../lib/player";
 import { explainsLeft, spendExplain, storyFree } from "../../../lib/access";
 import { useFullContent } from "../../../lib/full-content";
+import { useWordStatus } from "../../../lib/use-learn";
+import { coverage, slimTranslations, type Scene } from "../../../lib/learn";
+import SpeakCheck from "../../../components/SpeakCheck";
+import QuickGame, { canPlay, GameInvite, type GameLine } from "../../../components/QuickGame";
+import CoverageBar from "../../../components/CoverageBar";
 
 const FONT_SIZES = [16, 18, 21];
 const SPEEDS = [0.75, 0.9, 1, 1.25];
@@ -57,6 +62,10 @@ export default function ReaderClient({
   const [exLeft, setExLeft] = useState<number | null>(null);
   const [paywall, setPaywall] = useState(false);
   const [popup, setPopup] = useState<VocabItem | null>(null);
+  const [popupIdx, setPopupIdx] = useState(0);
+  const [speakIdx, setSpeakIdx] = useState<number | null>(null);
+  const [game, setGame] = useState(false);
+  const { status } = useWordStatus();
   const [sleepStep, setSleepStep] = useState(0);
   const progress = useLocalJson(PROGRESS_KEY, EMPTY_PROGRESS);
   const seen = progress[story.id]?.pos ?? 0;
@@ -170,6 +179,19 @@ export default function ReaderClient({
     );
   }
 
+  const sceneOf = (i: number): Scene => {
+    const s = story.sentences[i];
+    return { kind: "story", id: story.id, i, ja: s.ja, f: s.furigana, t: slimTranslations(s.translations, lang), audio: s.audio };
+  };
+  const cover = coverage(vocab, status);
+  const gameLines: GameLine[] = story.sentences.map((s) => ({ ja: s.ja, f: s.furigana, t: s.translations, vocab: s.vocab }));
+  const showGame = canPlay(gameLines);
+  const invite = showGame && (
+    <div style={{ padding: "16px 20px 0" }}>
+      <GameInvite id={story.id} locked={preview} onPlay={() => (preview ? setPaywall(true) : setGame(true))} />
+    </div>
+  );
+
   const pct = track
     ? Math.min(100, (time / Math.max(1, duration)) * 100)
     : Math.round(((started ? idx + 1 : seen) / Math.max(1, total)) * 100);
@@ -243,7 +265,10 @@ export default function ReaderClient({
             </button>
           </div>
         ) : (
-          <LessonPanel story={story} vocab={vocab} onWord={setPopup} vip={profile.vip} onUnlock={() => setPaywall(true)} />
+          <>
+            <LessonPanel story={story} vocab={vocab} onWord={setPopup} vip={profile.vip} onUnlock={() => setPaywall(true)} />
+            {invite}
+          </>
         )
       ) : (
         <>
@@ -262,6 +287,7 @@ export default function ReaderClient({
           </div>
 
           <div style={{ padding: "8px 20px 0" }}>
+            <CoverageBar {...cover} />
             {story.sentences.map((s, i) => {
               const active = i === idx && started;
               const selected = i === idx;
@@ -289,8 +315,10 @@ export default function ReaderClient({
                       vocab={s.vocab}
                       onWord={(v) => {
                         wordTapRef.current = true;
+                        setPopupIdx(i);
                         setPopup(v);
                       }}
+                      status={status}
                     />
                   </div>
                   {showRomaji && s.romaji && (
@@ -343,6 +371,21 @@ export default function ReaderClient({
                       >
                         {ui.reader.replay}
                       </button>
+                      <button
+                        type="button"
+                        className="link-btn"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSpeakIdx(speakIdx === i ? null : i);
+                        }}
+                      >
+                        🎤 {ui.learn.speakShort}
+                      </button>
+                    </div>
+                  )}
+                  {selected && speakIdx === i && (
+                    <div onClick={(e) => e.stopPropagation()}>
+                      <SpeakCheck ja={s.ja} furigana={s.furigana} />
                     </div>
                   )}
                   {selected && !showTr && openEx[-1 - i] && (
@@ -386,6 +429,10 @@ export default function ReaderClient({
         </>
       )}
 
+      {tab === "story" && invite}
+
+      {game && <QuickGame id={story.id} lines={gameLines} playLine={(i) => playFrom(i, true)} sceneOf={sceneOf} onClose={() => setGame(false)} overlay />}
+
       {tab === "story" && next && !preview && (
         <div style={{ padding: "16px 20px 0" }}>
           <Link href={`/read/${next.id}`} className="btn-primary" style={{ textDecoration: "none" }}>
@@ -398,7 +445,7 @@ export default function ReaderClient({
 
       {popup && (
         <div style={{ position: "fixed", left: 16, right: 16, bottom: tab === "story" ? 196 : 16, maxWidth: 398, margin: "0 auto", zIndex: 50 }}>
-          <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={story.id} onClose={() => setPopup(null)} />
+          <WordPopup key={`${popup.word}|${popup.reading}`} vocab={popup} sourceId={story.id} scene={tab === "story" && story.sentences[popupIdx] ? sceneOf(popupIdx) : undefined} onClose={() => setPopup(null)} />
         </div>
       )}
 

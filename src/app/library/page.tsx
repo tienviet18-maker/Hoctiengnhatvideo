@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import DeckShelf from "./DeckShelf";
+import ScenePlay from "../../components/ScenePlay";
+import { useWordStatus } from "../../lib/use-learn";
 import Furigana from "../../components/Furigana";
 import { alignWord, hasKanji } from "../../lib/furigana";
 import type { FuriganaSegment } from "../../lib/content-schema";
@@ -63,6 +65,7 @@ export default function LibraryPage() {
   const deck = useLocalJson<DeckCard[]>(DECK_KEY, EMPTY_DECK);
   const activity = useLocalJson<Record<string, DayActivity>>(ACTIVITY_KEY, EMPTY_ACTIVITY);
   const [gradedIds, setGradedIds] = useState<string[]>([]);
+  const { knownTotal } = useWordStatus();
   const [flipped, setFlipped] = useState(false);
   const [now, setNow] = useState(0);
   // Câu ví dụ + giọng đọc cho từ tự lưu từ truyện/video (public/decks/extras.json), tải khi cần
@@ -179,6 +182,16 @@ export default function LibraryPage() {
         ))}
       </div>
 
+      {knownTotal > 0 && (
+        <div className="card" style={{ marginTop: 12, display: "flex", alignItems: "center", gap: 12, padding: "12px 14px" }}>
+          <span aria-hidden style={{ fontSize: 26 }}>🌱</span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: "block", fontSize: 15, fontWeight: 800, color: "var(--navy)" }}>{ui.learn.knownTotal.replace("{n}", String(knownTotal))}</span>
+            <span style={{ display: "block", fontSize: 12, color: "var(--muted)", marginTop: 2 }}>{ui.learn.knownTotalHint}</span>
+          </span>
+        </div>
+      )}
+
       <h2 style={{ fontSize: 16, fontWeight: 700, margin: "22px 0 12px" }}>
         {ui.library.reviewToday} · {dueTotal} {ui.library.dueCards}
       </h2>
@@ -226,6 +239,7 @@ export default function LibraryPage() {
                   <div style={{ fontSize: 13, color: "var(--muted)", marginTop: 2 }}>{pickText(example.t, lang)}</div>
                 </div>
               )}
+              {current.scene && <ScenePlay key={current.id} scene={current.scene} word={current.word} />}
               {(aw || ae) && (
                 <div style={{ display: "flex", gap: 16, marginTop: 10, fontSize: 13, fontWeight: 600 }}>
                   {aw && <button type="button" className="link-btn" onClick={() => play(aw)}>▶ {ui.library.playWord}</button>}
