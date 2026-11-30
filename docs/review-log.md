@@ -1744,3 +1744,10 @@ Nhánh `claude/maichan-v2-batch15`. Khối đăng ký "làm lại Mai-chan + vă
 - `src/app/sitemap.ts` (static): trang chủ, /video, /books, /paths, các lộ trình, mọi video, mọi truyện đang hiện (truyện ẩn vẫn noindex, không vào sitemap) — 727 URL ở bản build thử. robots.txt trỏ tới sitemap.
 - Khi mở bán (PRELAUNCH = false): cập nhật trang MiraiGo trên vimai.jp (vimai-ecosystem: seed, overlays, D1) cho khớp.
 - Build trong sandbox không tải được font Google (mạng chặn); QC, test, typecheck, lint xanh; build thử với font tạm thay thế xanh. Cần chạy `npm run verify` + `npx wrangler deploy` trên máy có mạng.
+
+## 2026-11-30 — Claude: chọn ngôn ngữ ngay trên trang chủ (kiểu vimai.jp)
+
+- Việt yêu cầu đặt nút chọn ngôn ngữ cạnh nút đăng nhập ở trang chủ, giống vimai.jp (viền tròn, quả địa cầu + tên ngôn ngữ, bấm mở danh sách).
+- `src/components/LanguagePicker.tsx` (mới): `HeaderLanguage` (nút + danh sách thả xuống, đóng khi bấm ra ngoài hoặc Esc) và `LanguageOptions` (đủ 12 ngôn ngữ từ `LANGUAGE_CODES`). Tab Tôi dùng lại `LanguageOptions` thay cho danh sách viết riêng.
+- Đầu trang chủ tự thu gọn khi thiếu chỗ (đo thật, vì tên ngôn ngữ và chữ "Đăng nhập" dài ngắn tuỳ ngôn ngữ): bậc 1 nút chỉ hiện mã (VI, EN, 简…) và chuỗi ngày chỉ hiện số; bậc 2 ẩn chữ MiraiGo, giữ logo. Đã chụp kiểm 360/375/414/430 px và máy tính 1280 px, các ngôn ngữ vi/en/id/my/pt, có và không có chuỗi ngày: không tràn ngang, chọn ngôn ngữ đổi ngay.
+- Test + lint xanh. Build trong sandbox không tải được font Google; build + deploy chạy trên iMac.

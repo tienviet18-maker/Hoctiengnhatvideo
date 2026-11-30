@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useLang } from "../components/LangProvider";
@@ -10,6 +10,7 @@ import { pickText } from "../lib/i18n";
 import { SERIES, seriesOf } from "../lib/series";
 import { recommendFirst } from "../lib/shelves";
 import HeaderAccount from "../components/HeaderAccount";
+import HeaderLanguage from "../components/LanguagePicker";
 import {
   ACTIVITY_KEY,
   DECK_KEY,
@@ -110,30 +111,52 @@ export default function HomePage() {
     return out;
   }, [lang]);
 
+  // Đầu trang chủ: logo, chuỗi ngày, ngôn ngữ, đăng nhập. Tên ngôn ngữ/nút đăng nhập dài ngắn tuỳ
+  // ngôn ngữ, nên đo thật: tràn thì thu gọn từng bậc (xem .home-header trong globals.css).
+  const headerRef = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = headerRef.current;
+    if (!el) return;
+    const fit = () => {
+      for (const level of ["0", "1", "2"]) {
+        el.dataset.fit = level;
+        if (el.scrollWidth <= el.clientWidth) break;
+      }
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    for (const child of Array.from(el.children)) ro.observe(child);
+    return () => ro.disconnect();
+  }, [streak, lang]);
+
   const hour = now ? new Date(now).getHours() : 12;
   const greet = hour < 11 ? ui.home.morning : hour < 18 ? ui.home.afternoon : ui.home.evening;
 
   return (
     <div className="page">
-      <header style={{ display: "flex", alignItems: "center", gap: 8 }}>
+      <header ref={headerRef} className="home-header" data-fit="0" style={{ display: "flex", alignItems: "center", gap: 8 }}>
         {/* Logo MiraiGo do Việt thiết kế (/mnt/project-files/miraigo/brand/logo-original-2048.jpeg) */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/logo-192.png" alt="" aria-hidden width={32} height={32} style={{ borderRadius: 8, display: "block" }} />
-        <span style={{ fontSize: 18, fontWeight: 800, letterSpacing: "-.02em", color: "var(--navy)" }}>{ui.app.name}</span>
+        <span className="home-brand" style={{ fontSize: 18, fontWeight: 800, letterSpacing: "-.02em", color: "var(--navy)" }}>{ui.app.name}</span>
         {streak > 0 && (
           <span
+            aria-label={fill(ui.home.streak, streak)}
             style={{
-              marginLeft: "auto", display: "flex", alignItems: "center", gap: 6, padding: "6px 10px",
+              marginLeft: "auto", display: "flex", alignItems: "center", gap: 6, padding: "6px 10px", whiteSpace: "nowrap",
               borderRadius: 999, background: "var(--card)", border: "1px solid var(--border)", fontSize: 13, fontWeight: 700,
             }}
           >
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C2410C" strokeWidth="2" aria-hidden>
               <path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4-1-6 1-9z" />
             </svg>
-            {fill(ui.home.streak, streak)}
+            <span className="lang-full">{fill(ui.home.streak, streak)}</span>
+            <span className="lang-short">{streak}</span>
           </span>
         )}
-        <span style={{ marginLeft: streak > 0 ? 0 : "auto" }}>
+        <span style={{ marginLeft: streak > 0 ? 0 : "auto", display: "flex", alignItems: "center", gap: 8 }}>
+          <HeaderLanguage />
           <HeaderAccount />
         </span>
       </header>

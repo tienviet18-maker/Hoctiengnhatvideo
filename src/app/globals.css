@@ -39,6 +39,12 @@ ruby rt { font-size: 0.52em; color: var(--navy); font-weight: 400; letter-spacin
 
 .app-shell { max-width: 430px; margin: 0 auto; min-height: 100dvh; display: flex; flex-direction: column; position: relative; }
 .page { flex: 1; padding: 20px 20px 160px; }
+/* Đầu trang chủ: thiếu chỗ thì thu gọn dần (đo bằng JS ở src/app/page.tsx):
+   fit=1 nút ngôn ngữ chỉ hiện mã, chuỗi ngày chỉ hiện số; fit=2 ẩn chữ MiraiGo cạnh logo */
+.lang-short { display: none; }
+.home-header[data-fit="1"] .lang-full, .home-header[data-fit="2"] .lang-full { display: none; }
+.home-header[data-fit="1"] .lang-short, .home-header[data-fit="2"] .lang-short { display: inline; }
+.home-header[data-fit="2"] .home-brand { display: none; }
 .page-flush { flex: 1; padding-bottom: 24px; }
 
 .btn-primary {
