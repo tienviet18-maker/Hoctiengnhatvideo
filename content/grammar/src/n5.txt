@@ -280,7 +280,7 @@ ex: 一緒に写真を撮りましょう。 | Cùng chụp ảnh nào. | Let's t
 
 ## masen-ka | N5 | 〜ませんか
 conn: Vませんか
-alias: 〜ませんか／〜ましょう
+alias: 〜ませんか／〜ましょう / 〜ないか
 match: ませんか
 vi: … không? (rủ rê lịch sự)
 en: won't you …? / would you like to …?
@@ -406,7 +406,7 @@ ex: 明日は休んでもいいですよ。 | Mai cậu nghỉ cũng được đ
 
 ## te-wa-ikenai | N5 | 〜てはいけません
 conn: Vて + はいけません
-alias: 〜てはいけない
+alias: 〜てはいけない / Vてはいけない
 match: てはいけ|ではいけ|ちゃいけ|ちゃだめ|てはだめ
 vi: không được …
 en: must not …
@@ -419,6 +419,7 @@ ex: 薬を飲んだあとで、お酒を飲んではいけません。 | Sau khi
 
 ## nakereba-naranai | N5 | 〜なければなりません
 conn: Vない (bỏ い) + ければなりません
+alias: 〜なければならない / 〜なくてはならない / 〜なくてはいけない
 match: なければなら|なければいけ|なきゃ|なくちゃ|ないといけない
 vi: phải …
 en: must …, have to …
@@ -652,7 +653,7 @@ ex: 弟は来年、高校生になります。 | Năm sau em trai tôi lên cấ
 
 ## yori-hou-ga | N5 | 〜より〜のほうが
 conn: N1 + より + N2 + のほうが + A
-alias: 〜より / 〜の方が
+alias: 〜より / 〜の方が / AよりBの方が / 〜より〜ほうが / 〜ほうが〜
 match: より[^。]{0,12}ほうが|のほうが
 vi: … hơn …
 en: … is more … than …
@@ -726,6 +727,7 @@ ex: いいえ、まだしていません。 | Chưa, em vẫn chưa làm. | No, 
 
 ## kara-reason | N5 | 〜から (lý do)
 conn: câu + から
+alias: 〜からです
 match: から、|からです
 vi: vì …
 en: because …, so …
@@ -762,6 +764,7 @@ ex: すみませんが、駅はどこですか。 | Xin lỗi, cho hỏi ga ở 
 
 ## kedo | N5 | 〜けど
 conn: câu + けど
+alias: 〜けれど / 〜けれども
 match: けど|けれど
 vi: … nhưng mà …
 en: …, but / though
