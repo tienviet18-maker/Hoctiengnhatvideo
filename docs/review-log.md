@@ -1861,3 +1861,10 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Dịch đủ 12 ngôn ngữ, cả 12 đều 655/655 mẫu. zh-Hant chuyển từ zh-Hans, giữ nguyên chữ Nhật trong câu ví dụ và chọn từ Đài Loan, rồi tự rà.
 - `npm run verify` xanh.
 - Sau khi gộp PR #166 (bỏ trang read/drive của truyện ẩn), bản build có N2 vẫn nằm dưới ngưỡng an toàn 19.500 tệp.
+
+## 2026-12-01 — Sổ ngữ pháp N1 (đợt 5)
+
+- Thêm 202 mẫu N1 (`content/grammar/src/n1.txt`), tổng sổ 857 mẫu (N5 80, N4 153, N3 191, N2 231, N1 202). Phủ đủ nhóm thời điểm (が早いか/や否や/なり/そばから/を皮切りに/を限りに/をもって/に至って), lý do–hoàn cảnh (とあって/とあれば/ばこそ/んがため/べく), song hành (かたがた/かたわら/ながらに), tràn ngập (ずくめ/まみれ), so sánh–ví von (ごとき/ごとく), chuẩn mực (まじき/たる/べからず), nhượng bộ (といえども/であれ/(よ)うが〜まいが/ならいざしらず/たところで), đặc trưng (ならでは/ともなると/ともあろう), bất chấp (をよそに/をものともせず/をおして), không thể không (ないではおかない/ずにはすまない/を禁じ得ない/てやまない), đánh giá (に堪えない/に足る/に値する/に難くない/きらいがある/始末だ/極まりない/の至り/の極み), cường điệu (とばかりに/んばかり/だに/たりとも/からある/にもほどがある/ったらありゃしない), điều kiện (いかんで/いかんにかかわらず/なくしては/ばそれまでだ/たら最後), văn tin tức và văn bản (とみられる/模様だ/方向で/旨/所存です/を賜る/ご〜のほど/拝〜), văn cổ còn dùng ((よ)うか 反語/かろう/であろう/にあらず/んとする/ただ〜のみ/あるのみ/にしくはない) và hậu tố (ずく/ぐるみ/びる/じみる/がましい).
+- Mỗi mẫu: cách nối, bí danh, giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (202 file mới, 0 thiếu).
+- Dịch đủ 12 ngôn ngữ, cả 12 đều 857/857 mẫu. zh-Hant chuyển từ zh-Hans bằng bảng cũ cộng OpenCC s2tw để bắt chữ bảng cũ bỏ sót, giữ nguyên chữ Nhật; nhờ vậy sửa luôn 11 dòng N2 còn sót chữ giản thể (丝, 奥, 兰, 瞒, 悦, 松懈, 昼夜).
+- `npm run verify` xanh. out/ còn 19.479 tệp, chỉ dư 21 tệp tới ngưỡng an toàn 19.500 (Cloudflare tối đa 20.000). Bất kỳ nội dung mới nào có file (truyện, video, audio) sẽ làm build đỏ: cần chuyển public/audio sang R2 hoặc nâng Workers Paid trước đợt nội dung tiếp theo.
