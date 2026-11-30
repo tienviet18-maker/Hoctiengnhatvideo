@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { AgreeLine } from "./LegalLinks";
 import { useLang } from "./LangProvider";
 import { isInAppBrowser, resetPassword, signInApple, signInEmail, signInGoogle, type AuthError } from "../lib/account";
 import { FIREBASE_ENABLED } from "../lib/firebase-config";
@@ -158,6 +159,7 @@ export default function AccountSheet({ onClose, onDone }: { onClose: () => void;
         <button type="button" className="btn-ghost" style={{ marginTop: 14 }} onClick={onClose}>
           {ui.paywall.later}
         </button>
+        <AgreeLine />
       </div>
     </div>
   );

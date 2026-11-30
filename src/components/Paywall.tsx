@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import LegalLinks from "./LegalLinks";
 import { useLang } from "./LangProvider";
 import AccountSheet from "./AccountSheet";
 import { useAccount } from "../lib/account";
@@ -45,7 +46,7 @@ export default function Paywall({ onClose, onUnlocked }: { onClose: () => void; 
 }
 
 function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?: () => void }) {
-  const { ui } = useLang();
+  const { ui, lang } = useLang();
   const [plan, setPlan] = useState<PlanKey>("yearly");
   const [step, setStep] = useState<"plans" | "pay">("plans");
   const [signIn, setSignIn] = useState(false);
@@ -66,7 +67,7 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
   const account = useAccount();
   const signedIn = account.status === "signed-in";
   const paid = useCallback(() => setWelcome(true), []);
-  const offerEnd = new Date(WEB_VIP_LAUNCH_ENDS_AT).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" });
+  const offerEnd = lastDayText(WEB_VIP_LAUNCH_ENDS_AT, lang);
   const priceOf = (k: PlanKey) => prices.find((p) => p.plan === WEB_PLAN[k]) ?? WEB_VIP_PRICES.find((p) => p.plan === WEB_PLAN[k])!;
   const offerOn = prices.some((p) => p.launch);
   const month = priceOf("monthly");
@@ -150,6 +151,7 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
             <button type="button" className="btn-ghost" style={{ marginTop: 10 }} onClick={onClose}>
               {ui.paywall.later}
             </button>
+            <LegalLinks items={["terms", "privacy", "refund", "seller"]} />
           </>
         )}
       </div>
@@ -179,7 +181,7 @@ const planBtn = (on: boolean): React.CSSProperties => ({
 
 /** Bản iOS: giá yên, không gạch giá; In-App Purchase chưa nối (nút tắt). */
 function PaywallIos({ onClose }: { onClose: () => void }) {
-  const { ui } = useLang();
+  const { ui, lang } = useLang();
   const [plan, setPlan] = useState<PlanKey>("yearly");
   // Paywall có thể được prerender (trang truyện/video VIP): chỉ đọc giờ sau khi mount
   const [now, setNow] = useState(0);
@@ -189,7 +191,7 @@ function PaywallIos({ onClose }: { onClose: () => void }) {
   }, []);
   // Trước khi mount (now = 0) coi như đang trong đợt ra mắt để không nhảy giá
   const offerOn = !IS_IOS_BUILD && (now === 0 || now < Date.parse(LAUNCH_ENDS_AT));
-  const offerEnd = new Date(LAUNCH_ENDS_AT).toLocaleDateString("ja-JP", { timeZone: "Asia/Tokyo" });
+  const offerEnd = lastDayText(LAUNCH_ENDS_AT, lang);
   return (
     <div
       style={{
@@ -297,7 +299,22 @@ function PaywallIos({ onClose }: { onClose: () => void }) {
         <button type="button" className="btn-ghost" style={{ marginTop: 10 }} onClick={onClose}>
           {ui.paywall.later}
         </button>
+        <LegalLinks items={["terms", "privacy"]} />
       </div>
     </div>
   );
+}
+
+/**
+ * Ngày cuối của đợt ra mắt, theo giờ Nhật và cách viết ngày của ngôn ngữ đang chọn.
+ * Mốc kết thúc là 00:00 ngày hôm sau (vd 2027-04-01 00:00 JST), nên lùi 1 ms để hiện "đến hết 31/3/2027".
+ */
+export function lastDayText(endsAt: string, lang: string): string {
+  const d = new Date(Date.parse(endsAt) - 1);
+  const locale = lang === "vi" ? "vi-VN" : lang === "pt" ? "pt-BR" : lang === "tl" ? "fil-PH" : lang;
+  try {
+    return d.toLocaleDateString(locale, { timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric" });
+  } catch {
+    return d.toLocaleDateString("en", { timeZone: "Asia/Tokyo" });
+  }
 }

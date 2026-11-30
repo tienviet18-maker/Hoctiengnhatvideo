@@ -8,10 +8,8 @@ import { LanguageOptions } from "../../components/LanguagePicker";
 import Paywall from "../../components/Paywall";
 import AccountCard from "../../components/AccountCard";
 import { useAccount } from "../../lib/account";
-import { LANGUAGE_NAMES, pickText } from "../../lib/i18n";
-import { VIMAI_APPS, VIMAI_ALL_URL, writeReviewUrl } from "../../lib/vimai";
-
-const RESET_LABEL = { vi: "Làm lại từ đầu (xoá dữ liệu trên máy này)", en: "Start over (clear data on this device)" };
+import { LANGUAGE_NAMES } from "../../lib/i18n";
+import { VIMAI_APPS, vimaiUrl, writeReviewUrl } from "../../lib/vimai";
 
 const chevron = (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--muted)" strokeWidth="2" aria-hidden style={{ marginLeft: "auto", flexShrink: 0 }}>
@@ -101,7 +99,7 @@ export default function ProfilePage() {
         ))}
       </div>
       <a
-        href={VIMAI_ALL_URL}
+        href={vimaiUrl("products", lang)}
         target="_blank"
         rel="noopener"
         style={{ display: "inline-flex", alignItems: "center", gap: 4, marginTop: 10, fontSize: 13, fontWeight: 600, color: "var(--navy)", textDecoration: "none" }}
@@ -127,6 +125,21 @@ export default function ProfilePage() {
         )}
       </div>
 
+      <div className="card" style={{ marginTop: 12, padding: 0, overflow: "hidden" }}>
+        <a href={vimaiUrl("support", lang)} target="_blank" rel="noopener" style={row}>
+          {ui.legal.help}
+          {chevron}
+        </a>
+        <a href={vimaiUrl("privacy", lang)} target="_blank" rel="noopener" style={{ ...row, ...divider }}>
+          {ui.legal.privacy}
+          {chevron}
+        </a>
+        <a href={vimaiUrl("terms", lang)} target="_blank" rel="noopener" style={{ ...row, ...divider }}>
+          {ui.legal.terms}
+          {chevron}
+        </a>
+      </div>
+
       {DEV_TOOLS && (
         <label style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 18, fontSize: 13, fontWeight: 600 }}>
           <input type="checkbox" checked={!!profile.vip} onChange={(e) => updateProfile({ vip: e.target.checked })} />
@@ -135,7 +148,7 @@ export default function ProfilePage() {
       )}
 
       <button type="button" onClick={resetAll} style={{ marginTop: 18, minHeight: 44, background: "none", border: "none", color: "var(--accent)", fontSize: 13, fontWeight: 600, cursor: "pointer", fontFamily: "inherit", padding: 0 }}>
-        {pickText(RESET_LABEL, lang)}
+        {ui.legal.resetAll}
       </button>
 
       <footer style={{ marginTop: 12, fontSize: 11.5, color: "var(--muted)", lineHeight: 1.6 }}>

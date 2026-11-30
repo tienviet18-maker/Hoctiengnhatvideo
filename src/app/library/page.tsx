@@ -261,6 +261,7 @@ export default function LibraryPage() {
       <h2 style={{ fontSize: 16, fontWeight: 700, margin: "22px 0 8px" }}>
         {ui.library.savedWords} ({deck.length})
       </h2>
+      {deck.length === 0 && <p style={{ fontSize: 13.5, color: "var(--muted)", lineHeight: 1.5 }}>{ui.library.savedEmpty}</p>}
       {deck.map((c) => (
         <div key={c.id} style={{ display: "flex", gap: 10, alignItems: "baseline", padding: "10px 0", borderBottom: "1px solid var(--border)" }}>
           <span lang="ja" className="jp" style={{ fontWeight: 700, fontSize: 16 }}><Furigana segments={c.wordFuri ?? alignWord(c.word, c.reading)} /></span>
