@@ -9,7 +9,7 @@ import Paywall from "../../components/Paywall";
 import AccountCard from "../../components/AccountCard";
 import { useAccount } from "../../lib/account";
 import { LANGUAGE_NAMES, pickText } from "../../lib/i18n";
-import { VIMAI_APPS, writeReviewUrl } from "../../lib/vimai";
+import { VIMAI_APPS, VIMAI_ALL_URL, writeReviewUrl } from "../../lib/vimai";
 
 const RESET_LABEL = { vi: "Làm lại từ đầu (xoá dữ liệu trên máy này)", en: "Start over (clear data on this device)" };
 
@@ -84,24 +84,30 @@ export default function ProfilePage() {
 
       <h2 style={{ fontSize: 15, fontWeight: 700, margin: "20px 0 8px" }}>{ui.me.vimaiTitle}</h2>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: 8 }}>
-        {VIMAI_APPS.map((a) => {
-          const body = (
-            <>
-              <span aria-hidden style={{ width: 40, height: 40, borderRadius: 11, background: a.color, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 14 }}>
-                Vi
-              </span>
-              <span style={{ fontSize: 13, fontWeight: 700, marginTop: 8, lineHeight: 1.25 }}>{a.name}</span>
-              <span style={{ fontSize: 11, color: "var(--muted)", marginTop: 2, lineHeight: 1.35 }}>{ui.me[a.key]}</span>
-            </>
-          );
-          const st: React.CSSProperties = { display: "flex", flexDirection: "column", alignItems: "flex-start", padding: 12, textDecoration: "none", color: "inherit", minHeight: 44 };
-          return a.url ? (
-            <a key={a.key} href={a.url} target="_blank" rel="noopener" className="card" style={st}>{body}</a>
-          ) : (
-            <div key={a.key} className="card" style={st}>{body}</div>
-          );
-        })}
+        {VIMAI_APPS.map((a) => (
+          <a
+            key={a.key}
+            href={a.url}
+            target="_blank"
+            rel="noopener"
+            className="card"
+            style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", padding: 12, textDecoration: "none", color: "inherit", minHeight: 44 }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={a.icon} alt="" aria-hidden width={44} height={44} loading="lazy" style={{ borderRadius: 11, display: "block" }} />
+            <span style={{ fontSize: 13, fontWeight: 700, marginTop: 8, lineHeight: 1.25 }}>{a.name}</span>
+            <span style={{ fontSize: 11, color: "var(--muted)", marginTop: 2, lineHeight: 1.35 }}>{ui.me[a.key]}</span>
+          </a>
+        ))}
       </div>
+      <a
+        href={VIMAI_ALL_URL}
+        target="_blank"
+        rel="noopener"
+        style={{ display: "inline-flex", alignItems: "center", gap: 4, marginTop: 10, fontSize: 13, fontWeight: 600, color: "var(--navy)", textDecoration: "none" }}
+      >
+        {ui.me.vimaiAll} →
+      </a>
 
       <div className="card" style={{ marginTop: 20, padding: 0, overflow: "hidden" }}>
         <button type="button" style={row} onClick={() => setLangOpen(true)} aria-haspopup="dialog">

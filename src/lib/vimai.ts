@@ -1,20 +1,34 @@
 /**
- * Hệ sinh thái ViMai hiển thị ở tab Tôi, và link đánh giá app.
- * Các giá trị `url` / APP_STORE_ID để trống cho tới khi có link store chính thức:
- * khi trống, thẻ app vẫn hiện nhưng không bấm được, nút đánh giá bị ẩn.
+ * Hệ sinh thái ViMai hiển thị ở tab Tôi. Logo chép từ vimai.jp/images/products/*.v2.webp
+ * vào public/vimai/ (không phụ thuộc domain khác); mỗi thẻ mở trang web của app đó.
+ * Danh sách đầy đủ: vimai.jp/products (VIMAI_ALL_URL).
  */
+export type VimaiAppKey =
+  | "vicare" | "menkyo" | "vibjt" | "vijpt" | "maimai"
+  | "kids" | "kaigo" | "taxi" | "transport" | "seibi";
+
 export interface VimaiApp {
-  key: "vicare" | "menkyo" | "vibjt";
+  key: VimaiAppKey;
   name: string;
-  color: string;
-  url?: string;
+  icon: string;
+  url: string;
 }
 
 export const VIMAI_APPS: VimaiApp[] = [
-  { key: "vicare", name: "ViCare", color: "#2E7D5B" },
-  { key: "menkyo", name: "ViMai Menkyo", color: "#C2410C" },
-  { key: "vibjt", name: "ViBJT · ViJPT", color: "#1F3864" },
+  { key: "vicare", name: "ViCare", icon: "/vimai/vicare.webp", url: "https://vicare.vimai.jp/" },
+  { key: "menkyo", name: "ViMai Menkyo", icon: "/vimai/menkyo.webp", url: "https://menkyo.vimai.jp/" },
+  { key: "vibjt", name: "ViBJT", icon: "/vimai/vibjt.webp", url: "https://bjt.vimai.jp/" },
+  { key: "vijpt", name: "ViJPT", icon: "/vimai/vijpt.webp", url: "https://jpt.vimai.jp/" },
+  { key: "maimai", name: "MaiMai", icon: "/vimai/maimai.webp", url: "https://maimai.vimai.jp/" },
+  { key: "kids", name: "ViMai Kids", icon: "/vimai/kids.webp", url: "https://kids.vimai.jp/" },
+  { key: "kaigo", name: "Tokutei Kaigo", icon: "/vimai/kaigo.webp", url: "https://kaigo.vimai.jp/" },
+  { key: "taxi", name: "Tokutei Taxi", icon: "/vimai/taxi.webp", url: "https://tokutei-taxi.vimai.jp/" },
+  { key: "transport", name: "Tokutei Transport", icon: "/vimai/transport.webp", url: "https://tokutei-transport.vimai.jp/" },
+  { key: "seibi", name: "ViMai Seibi", icon: "/vimai/seibi.webp", url: "https://gino1-seibi.vimai.jp/" },
 ];
+
+/** Trang liệt kê mọi app ViMai. */
+export const VIMAI_ALL_URL = "https://vimai.jp/products";
 
 /** ID app trên App Store (số), điền khi app đã lên store. */
 export const APP_STORE_ID: string | null = null;
