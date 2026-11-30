@@ -1611,3 +1611,23 @@ Nhánh `claude/maichan-v2-batch9`. Khối đăng ký "làm lại Mai-chan + văn
   - 38: vẽ bố ngủ gật trên sofa, tranh của Bin bụng bố to đùng. Rửa xe, Bin xịt nước vào mặt bố, cả nhà ướt sũng. Bố dán tranh cạnh bàn, sáng hôm sau ăn ít "để khỏi giống bụng trong tranh", tối lại ăn hai miếng bánh.
 - Glossary maichan thêm 15 từ. Phrases sửa romaji/furigana: 角 (かど), 五日 (いつか), 三百円 (さんびゃく), 二百五十円, 魚の目 (kuromoji đọc うお), いちばん上 (じょう), こいのぼり, はっぱ, さむらい, 気持ちいい, ははは, つくえ, かべ, うしろ.
 - Bìa: motif `mai35`–`mai38`.
+
+## Mai-chan v2 — đợt 10: tập 39–42 — 30/11/2026
+
+Nhánh `claude/maichan-v2-batch10`. Khối đăng ký "làm lại Mai-chan + văn học Nhật". Sáng tác gốc.
+
+| id | Tựa | Câu | Ký tự | Audio | Thay tập cũ |
+|---|---|---|---|---|---|
+| maichan-39 | Mười một con búp bê cầu nắng (十一このてるてるぼうず) | 40 | 750 | 2,7 phút | mai-chan-ep42-rainy-season |
+| maichan-40 | Gặp nhau trên mây (雲の上で) | 40 | 799 | 2,8 phút | mai-chan-ep43-tanabata |
+| maichan-41 | Chú cá vàng tên "Takoyaki" (金魚の「たこやき」) | 40 | 714 | 2,7 phút | mai-chan-ep44-summer-festival |
+| maichan-42 | Dưới nước màu xanh (水の中は、青い) | 40 | 720 | 2,6 phút | mai-chan-ep45-pool-day |
+
+- 4 tập đều N5, VIP. Các tập cũ 8 câu được ẩn qua `content/hidden-stories.json`.
+- Nội dung:
+  - 39: mùa mưa, lớp Bin sắp đi núi. Hai chị em làm búp bê cầu nắng; Bin gặp con ốc sên và lén treo thêm một con lộn ngược "cho ốc sên". Hôm đi, sáng nắng chiều mưa: "nguyện ước chia đôi".
+  - 40: Tanabata. Bin xin game, Mai ước gặp bà ở Việt Nam. Mẹ kể chuyện Orihime và Hikoboshi; trời nhiều mây, Bin sắp khóc, bố bảo trên mây vẫn quang. Bà gọi video, cho xem bầu trời đầy sao ở Việt Nam: 「二人、会えてるね！」
+  - 41: lễ hội mùa hè. Yukata hình cá vàng, takoyaki nóng bỏng miệng, Bin vớt cá thất bại nhưng chú bán hàng tặng một con. Bin ngủ trên lưng bố trước khi pháo hoa tàn, sáng ra đặt tên cá là "Takoyaki".
+  - 42: Bin sợ nước vào mặt, nhắm mắt "úp mặt trong lòng". Thấy em bé nhỏ hơn bơi ở làn bên, Bin tự úp mặt, mở mắt thấy nước xanh lung linh. Tối về tập thổi bong bóng trong bồn tắm.
+- Glossary maichan thêm 15 từ. Phrases sửa romaji/furigana: 七日 (なのか), 二人の間 (あいだ), 雲の上, 一ぴき (いっぴき), 十一, 二十五, てるてるぼうず, なっちゃう, りんごあめ, ふくろ, 空いっぱい, ぶくぶくぶく.
+- Bìa: motif `mai39`–`mai42`.
