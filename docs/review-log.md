@@ -849,6 +849,21 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Giữ nguyên mật mã gốc: 南無阿弥陀仏 → chữ nổi → thông điệp katakana chính tả cũ. Đọc mỗi chữ thứ 9 ra ゴジヤウダン, đúng như bản gốc. Chi tiết ở `content/stories/mystery-nisen-*.qc.md`.
 - Thêm motif bìa `coin` (đã có trong `scripts/produce/cover.html` từ lô 1).
 - ID kệ còn giữ chỗ: `mystery-rokuro-*`, `mystery-chawan-*`, `mystery-garnet-*`, `mystery-dzaka-*`, `mystery-shinri-*`.
+## Kệ ma & trinh thám — lô 5 (コナン・ドイル「青いガーネット」) — 30/11/2026
+
+- Nhánh `claude/shelf-mystery-garnet`. Lô 4 (PR #124) đã gộp.
+- Thêm `mystery-garnet-1` (miễn phí) và `mystery-garnet-2` (VIP): N3, 49/46 câu, audio 5:41 / 5:16. Nguồn "The Blue Carbuncle" (1892), PD. Giọng Holmes giữ giống bộ `akagami`/`madara`.
+- Motif bìa mới `gem` trong `scripts/produce/cover.html`.
+- ID kệ còn giữ chỗ: `mystery-dzaka-*`, `mystery-shinri-*`.
+
+## Kệ ma & trinh thám — lô 4 (小泉八雲「ろくろ首」「茶碗の中」) — 30/11/2026
+
+- Nhánh `claude/shelf-mystery-yakumo2`. Lô 3 (PR #76, `mystery-nisen-1..3`) đã gộp.
+- Thêm `mystery-rokuro-1` (miễn phí), `mystery-rokuro-2` (VIP), `mystery-chawan-1` (miễn phí, một tập): N3, 51/49/47 câu, audio 5:51 / 5:55. Nguồn Hearn (*Kwaidan* 1904, *Kottō* 1902), PD. 「茶碗の中」 giữ đoạn kết bỏ lửng như bản gốc.
+- Motif bìa mới trong `scripts/produce/cover.html`: `kubi` (đầu bay cổ dài) và `cup` (chén trà có khuôn mặt).
+- **Làm lại audio** `mystery-hoichi-1/2` và `mystery-nisen-3`: trước đây TTS đọc kanji thô nên đọc sai tên riêng (芳一, 阿弥陀寺, 壇ノ浦) và các chữ trong mật mã (南無阿弥陀仏, 六連銭, 「圓」「團」...). Đã thêm `tts_say` trong front matter và tạo lại audio + timing.
+- ID kệ còn giữ chỗ: `mystery-garnet-*`, `mystery-dzaka-*`, `mystery-shinri-*`.
+
 ## Văn học Nhật v2: 蜘蛛の糸 (N3), thay gói cũ — 27/11/2026
 
 - Nhánh `claude/bungaku-v2-batch3`. `kumonoito-1` (59 câu, 1.608 ký tự, harder 5,5% so với N3, audio 5,3 phút), một tập, miễn phí.
@@ -870,6 +885,12 @@ Việt muốn kho truyện dày và hay hơn nhiều. Luồng này làm kệ ma 
 - Tên riêng thống nhất: මායි-චන්, බින්-කුන්, යුකි-චන්; ගොන්, හියෝජූ, කසුකෙ; ජැක්; කන්දත. Truyện thiếu nhi dùng giọng nói thường ngày; dòng kết Tebukuro giữ lặp hai lần như bản gốc.
 - Dòng mẫu câu (P) chỉ ghi nghĩa, không chép lại tiếng Nhật.
 - Sau đợt này: 63 gói có si. Còn lại: Botchan 2–6, Budori 2–4, Furusato, Rakugo, Osaka 02–08, Kumonoito 2, các gói chumon-1/2 mới và những gói world- tiếp theo.
+
+## Tiếng Sinhala đợt 21: sách «Mỗi ngày tiết kiệm một giờ» + «Cái mũi» v2 — 30/11/2026 (nhánh `claude/si-stories-22`)
+
+- Thêm sidecar `content/translations/si/` cho 4 gói mới lên main: life-jikan-1..3 (一日一時間) và hana-1 (鼻, Akutagawa, bản v2 thay hana-the-nose).
+- Mỗi gói đủ TITLE/T/G/V/P/Q; `apply.mjs si` báo 0 lỗi. Tên riêng: ෂෝටා, ටුයි (jikan); ශෙන්චි නයිගු (hana).
+- Claude tự rà soát, không có người duyệt.
 
 ## Tiếng Sinhala đợt 20: 18 gói Triết lý sống mới — 30/11/2026 (nhánh `claude/si-stories-21`)
 
@@ -1343,6 +1364,37 @@ Nhánh `claude/bungaku-v2-batch7`. Khối đăng ký "làm lại Mai-chan + văn
 - Bài học: 〜にちがいない / 〜ようになる / 〜のために / 〜まま; 5 câu hỏi, đáp án xoay vị trí.
 - Bìa: motif `hana` (sư mũi dài, mái chùa, chuông gió, lá thu), font Shippori Mincho B1.
 
+## Văn học Nhật v2 — đợt 8: セロ弾きのゴーシュ (Miyazawa Kenji) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch8`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| goshu-1 | セロ弾きのゴーシュ (1): Con mèo và chim cu | N3 | 71 | 2.187 | 6,9 phút | miễn phí |
+| goshu-2 | セロ弾きのゴーシュ (2): Đêm hòa nhạc | N3 | 69 | 2.173 | 6,8 phút | VIP |
+
+- Nguồn: Miyazawa Kenji (mất 1933; truyện in 1934). Ở Nhật đã là public domain từ 1984, tức trước mốc 1996 của URAA, nên không được phục hồi bản quyền ở Mỹ; public domain ở cả hai nước. Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện:
+  - Tập 1: buổi tập bị mắng, đêm con mèo tam thể với bản "Săn hổ ở Ấn Độ" và que diêm quẹt lên lưỡi mèo, đêm chim cu học đô-rê-mi và ô kính vỡ.
+  - Tập 2: đêm lửng con gõ trống và phát hiện dây thứ hai bị chậm, đêm mẹ con chuột đồng được chữa bệnh trong thân đàn, buổi hòa nhạc với màn encore, và lời xin lỗi chim cu.
+- Thay gói cũ `sero-hiki-no-goshu` (N4, 12 câu), ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; ゴーシュ Neural2-C 1.0/0; 楽長 Neural2-C 1.05/−7; 三毛猫 Neural2-B 1.05/−3; かっこう Neural2-B 1.0/+6; 狸の子 Neural2-B 1.08/+10; 野ねずみ Neural2-B 1.02/+4.
+- Bài học: 〜てばかりいる / 〜といっても / 〜ようになりたい / 〜ているうちに; どんなに〜ても / 〜かもしれない / 〜たまま / 〜とくらべたら. Mỗi tập có 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `goshu1` (đêm, cối xay nước, mèo tóe lửa, chim cu bên cửa kính vỡ) và `goshu2` (sân khấu, đèn rọi, lửng con và chuột). Font Zen Maru Gothic.
+
+## Văn học Nhật v2 — đợt 9: よだかの星 (Miyazawa Kenji) — 30/11/2026
+
+Nhánh `claude/bungaku-v2-batch9`. Khối đăng ký "làm lại Mai-chan + văn học Nhật".
+
+| id | Tựa | Cấp | Câu | Ký tự | Audio | Truy cập |
+|---|---|---|---|---|---|---|
+| yodaka-1 | よだかの星: Ngôi sao chim cú muỗi | N3 | 72 | 2.520 | 8,2 phút | miễn phí |
+
+- Nguồn: Miyazawa Kenji (mất 1933; truyện in 1934). Public domain ở Nhật từ 1984, trước mốc 1996 của URAA, nên cũng là public domain ở Mỹ. Claude viết lại bằng tiếng Nhật N3, giữ đủ cốt truyện: con chim xấu xí bị chê, diều hâu ép đổi tên thành 市蔵, nỗi day dứt vì giết côn trùng, lời từ biệt em chim bói cá, lời cầu xin mặt trời, Orion, Đại Khuyển, Đại bàng, cú bay vút lên và hóa thành ngôi sao xanh cháy mãi cạnh Cassiopeia.
+- Thay gói cũ `yodaka-no-hoshi`, ẩn qua `content/hidden-stories.json`.
+- Giọng: Aoede 0.88 kể; よだか Neural2-C 0.95/+2; 小鳥 Neural2-B 1.1/+8; 鷹 Neural2-C 1.0/−9; かわせみ Neural2-B 1.05/+5; お日さま Neural2-B 0.9/−2; 大犬 Neural2-C 1.05/−4; 鷲 Neural2-C 0.92/−6.
+- Bài học: 〜てたまらない / 〜までに / 〜ても〜ても / まるで〜ように; 5 câu hỏi, vị trí đáp án được xoay.
+- Bìa: motif `yodaka` (trời đêm, dải Ngân Hà, chòm Cassiopeia hình chữ W, ngôi sao xanh rực và chim cú muỗi bay vút lên). Font Zen Maru Gothic.
+- Sửa kèm: xóa 3 dòng bị lặp ở cuối mục đợt 8.
 ## Mục "Sách nổi tiếng" — đợt 10: からだの暦 (cảm hứng từ «Sổ tay dưỡng sinh») — 30/11/2026
 
 Nhánh `claude/famous-books-10`. Trọn bộ 3 tập N3, kệ `book-health` (bìa ghi からだの本), chủ đề self-help, `register.mjs --block=books`.
