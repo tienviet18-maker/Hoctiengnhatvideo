@@ -142,10 +142,6 @@ import video99 from "../../content/videos/peppa-pancake-batter.json";
 import video100 from "../../content/videos/peppa-pancake-flip.json";
 import video101 from "../../content/videos/teded-procrastination-cycle.json";
 import video102 from "../../content/videos/teded-procrastination-brain.json";
-import video103 from "../../content/videos/teded-habits-what.json";
-import video104 from "../../content/videos/teded-habits-dopamine.json";
-import video105 from "../../content/videos/teded-habits-routine.json";
-import video106 from "../../content/videos/teded-habits-change.json";
 import video107 from "../../content/videos/yuyu-learning-spanish.json";
 import video108 from "../../content/videos/yuyu-understand-first.json";
 import video109 from "../../content/videos/shun-moving-saitama.json";
@@ -160,6 +156,7 @@ import video117 from "../../content/videos/shinchan-the-script-mom-wrote.json";
 import video118 from "../../content/videos/takanotsume-the-smart-speaker-ep.json";
 import video119 from "../../content/videos/takanotsume-footprints-ep-8.json";
 import video120 from "../../content/videos/cooking3min-chawanmushi-with-ginkgo-sauce.json";
+import video121 from "../../content/videos/teded-why-its-so-hard.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -1021,10 +1018,6 @@ export const VIDEOS: VideoContent[] = [
   video100 as unknown as VideoContent,
   video101 as unknown as VideoContent,
   video102 as unknown as VideoContent,
-  video103 as unknown as VideoContent,
-  video104 as unknown as VideoContent,
-  video105 as unknown as VideoContent,
-  video106 as unknown as VideoContent,
   video107 as unknown as VideoContent,
   video108 as unknown as VideoContent,
   video109 as unknown as VideoContent,
@@ -1039,6 +1032,7 @@ export const VIDEOS: VideoContent[] = [
   video118 as unknown as VideoContent,
   video119 as unknown as VideoContent,
   video120 as unknown as VideoContent,
+  video121 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
