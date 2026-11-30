@@ -280,6 +280,7 @@ ex: 一緒に写真を撮りましょう。 | Cùng chụp ảnh nào. | Let's t
 
 ## masen-ka | N5 | 〜ませんか
 conn: Vませんか
+alias: 〜ませんか／〜ましょう
 match: ませんか
 vi: … không? (rủ rê lịch sự)
 en: won't you …? / would you like to …?
@@ -292,6 +293,7 @@ ex: お茶を飲みませんか。 | Uống chút trà nhé? | Won't you have so
 
 ## mashou-ka | N5 | 〜ましょうか
 conn: Vましょうか
+alias: 〜ましょう（申し出）
 match: ましょうか
 vi: để tôi … nhé?; mình … nhé?
 en: shall I …? / shall we …?
@@ -304,6 +306,7 @@ ex: どこで食べましょうか。 | Mình ăn ở đâu nhỉ? | Where shall
 
 ## tai | N5 | 〜たい
 conn: Vます (bỏ ます) + たい
+alias: 〜たかった / 〜たいと思う / 〜が見たい
 match: たい[でけと。、]|たかった|たくない
 vi: muốn …
 en: want to …
@@ -352,6 +355,7 @@ ex: すみません、メニューをください。 | Xin lỗi, cho tôi xem t
 
 ## nai-de-kudasai | N5 | 〜ないでください
 conn: Vない + でください
+alias: 〜ないでね
 match: ないでください
 vi: xin đừng …
 en: please don't …
@@ -364,6 +368,7 @@ ex: 心配しないでください。 | Đừng lo nhé. | Please don't worry.
 
 ## te-iru-progressive | N5 | 〜ている (đang làm)
 conn: Vて + いる
+alias: 〜ています
 match: ている|ています|ていた|でいる|でいます
 vi: đang …
 en: is …ing
@@ -388,6 +393,7 @@ ex: その人の名前を知っていますか。 | Bạn có biết tên ngư�
 
 ## te-mo-ii | N5 | 〜てもいいです
 conn: Vて + もいいです
+alias: 〜てもいい / 〜てもいいですか / 〜ていい
 match: てもいい|でもいい|てもかまいません
 vi: … cũng được; được phép …
 en: may …, it's OK to …
@@ -400,6 +406,7 @@ ex: 明日は休んでもいいですよ。 | Mai cậu nghỉ cũng được đ
 
 ## te-wa-ikenai | N5 | 〜てはいけません
 conn: Vて + はいけません
+alias: 〜てはいけない
 match: てはいけ|ではいけ|ちゃいけ|ちゃだめ|てはだめ
 vi: không được …
 en: must not …
@@ -424,6 +431,7 @@ ex: もう帰らなきゃ。 | Phải về thôi. | I've got to go home.
 
 ## nakute-mo-ii | N5 | 〜なくてもいいです
 conn: Vない (bỏ い) + くてもいいです
+alias: 〜なくていい / 〜なくてもいい
 match: なくてもいい|なくてもかまわない|なくても大丈夫
 vi: không … cũng được
 en: don't have to …
@@ -436,6 +444,7 @@ ex: 全部食べなくてもいいですよ。 | Không ăn hết cũng được
 
 ## ta-koto-ga-aru | N5 | 〜たことがある
 conn: Vた + ことがある
+alias: 〜たことがない / 〜たことがありません
 match: たことがあ|だことがあ|たことはあ|たことがない|たことはない
 vi: đã từng …
 en: have (ever) …
@@ -448,6 +457,7 @@ ex: わたしは一度も海外に行ったことがありません。 | Tôi ch
 
 ## tari-tari | N5 | 〜たり〜たりする
 conn: Vた + り + Vた + り + する
+alias: 〜たり〜たり / 〜たり、〜たりする
 match: たり[^。]{1,15}たり|だり[^。]{1,15}だり
 vi: lúc thì … lúc thì …, nào là … nào là …
 en: do things like … and …
@@ -484,6 +494,7 @@ ex: 食事の前に薬を飲んでください。 | Hãy uống thuốc trước
 
 ## ato-de | N5 | 〜後で
 conn: Vた / Nの + 後で
+alias: 〜たあと / 〜たあとで
 match: た後で|だ後で|の後で|たあとで|のあとで
 vi: sau khi …
 en: after …
@@ -508,6 +519,7 @@ ex: 歩きながら電話をしないでください。 | Đừng vừa đi vừ
 
 ## tsumori | N5 | 〜つもりです
 conn: Vる / Vない + つもりです
+alias: 〜つもりだ
 match: つもり
 vi: định …, dự định …
 en: intend to …, plan to …
@@ -532,6 +544,7 @@ ex: この料理、おいしいでしょう？ | Món này ngon đúng không? |
 
 ## suki-kirai | N5 | 〜が好き / 〜が嫌い
 conn: N + が好き / が嫌い
+alias: 〜がきらい / 〜がすき
 match: が好き|が大好き|が嫌い|が大嫌い
 vi: thích … / ghét …
 en: like … / dislike …
@@ -626,6 +639,7 @@ ex: シャワーを浴びて、すぐ寝ました。 | Tôi tắm rồi đi ng�
 
 ## naru | N5 | 〜くなる / 〜になる
 conn: Aい → Aくなる / Aな・N + になる
+alias: 〜になりたい / 〜になりました
 match: くなる|くなり|くなっ|になる|になり|になっ
 vi: trở nên …
 en: become …
@@ -638,6 +652,7 @@ ex: 弟は来年、高校生になります。 | Năm sau em trai tôi lên cấ
 
 ## yori-hou-ga | N5 | 〜より〜のほうが
 conn: N1 + より + N2 + のほうが + A
+alias: 〜より / 〜の方が
 match: より[^。]{0,12}ほうが|のほうが
 vi: … hơn …
 en: … is more … than …
@@ -698,6 +713,7 @@ ex: この歌はぜんぜん知りません。 | Bài hát này tôi hoàn toàn
 
 ## mou-mada | N5 | もう〜ました / まだ〜ていません
 conn: もう + Vました / まだ + Vていません
+alias: まだ〜ていない
 match: もう[^。]{1,12}ました|まだ[^。]{1,12}ていません|まだ[^。]{1,12}ていない
 vi: đã … rồi / vẫn chưa …
 en: already … / not … yet
@@ -758,6 +774,7 @@ ex: 高いけど、買っちゃった。 | Đắt nhưng mà lỡ mua rồi. | I
 
 ## n-desu | N5 | 〜んです / 〜のです
 conn: V / Aい（普通形） + んです · N / Aな + なんです
+alias: 〜んだよ / 〜んだ
 match: んです|のです|んですか
 vi: (giải thích, nhấn lý do) là vì …
 en: (explaining) it's that …
@@ -770,6 +787,7 @@ ex: どうして食べないんですか。 | Sao bạn không ăn vậy? | Why 
 
 ## ni-iku | N5 | 〜に行く (đi để làm gì)
 conn: Vます (bỏ ます) / N + に行く
+alias: 〜に来る
 match: [いきしちにひびみりぎじ]に(行|来|帰)|(買い物|散歩|旅行|遊び|食事|見物)に(行|来)
 vi: đi (đến) để …
 en: go to (do) …
