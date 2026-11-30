@@ -1962,3 +1962,341 @@ vi.n: Văn viết, trang trọng. Vế sau phủ định.
 en.n: Written and formal. Followed by a negative.
 ex: 彼の行動に、なんら不自然な点はなかった。 | Hành động của anh ấy không hề có điểm gì bất thường. | There was nothing at all unnatural about his behaviour.
 ex: 会社からは、何らの説明もなかった。 | Công ty không hề giải thích gì. | The company gave no explanation whatsoever.
+
+## te-shikaru-beki | N1 | 〜てしかるべきだ
+conn: Vて + しかるべきだ
+alias: 〜するのが当然だ
+match: (て|で)しかるべき
+vi: lẽ ra phải …, … là đương nhiên
+en: ought to …; it's only right that
+vi.e: Làm vậy mới là đúng, hợp lẽ: 謝ってしかるべきだ (lẽ ra phải xin lỗi). しかるべき + N: N thích hợp: しかるべき処置 (biện pháp thích đáng).
+en.e: Doing so would be right and proper: 謝ってしかるべきだ (they ought to apologise). しかるべき + N: a fitting N: しかるべき処置 (appropriate measures).
+vi.n: Văn viết, hàm ý phê phán vì điều đó chưa được làm.
+en.n: Written, often critical because it hasn't been done.
+ex: 被害者には、きちんとした補償があってしかるべきだ。 | Lẽ ra người bị hại phải được bồi thường đàng hoàng. | The victims ought to receive proper compensation.
+ex: 問題が起きたら、しかるべき部署に相談してください。 | Nếu có vấn đề, hãy trao đổi với bộ phận thích hợp. | If a problem comes up, please consult the appropriate department.
+
+## koto-tote | N1 | 〜こととて
+conn: 普通形 / Nの + こととて
+alias: 〜ので (lý do xin lỗi)
+match: こととて
+vi: vì là … nên (xin thông cảm)
+en: since it's … (please excuse)
+vi.e: Văn viết, nêu lý do để xin lỗi, xin thông cảm: 慣れぬこととて、失礼いたしました (vì chưa quen việc nên đã thất lễ).
+en.e: Written, giving a reason in order to apologise: 慣れぬこととて、失礼いたしました (being unused to this, I was rude, and I apologise).
+vi.n: Rất trang trọng, hơi cổ. Hay đi với 知らぬ, 慣れぬ, 子どものしたこと.
+en.n: Very formal, slightly old-fashioned. Often with 知らぬ, 慣れぬ or 子どものしたこと.
+ex: 何分子どものしたこととて、どうかお許しください。 | Dù sao cũng là việc trẻ con làm, xin hãy bỏ qua cho. | It was only a child's doing, so please forgive it.
+ex: 急なこととて、十分な準備ができませんでした。 | Vì việc gấp nên chúng tôi đã không chuẩn bị chu đáo được. | As it was so sudden, we couldn't prepare properly.
+
+## to-mieru | N1 | 〜とみえる / 〜とみえて
+conn: 普通形 + とみえる
+alias: 〜らしい
+match: と(み|見)え(る|て)
+vi: hình như là …, có vẻ như (suy từ dấu hiệu)
+en: it seems that … (judging from signs)
+vi.e: Suy đoán dựa trên điều nhìn thấy: よほど疲れたとみえて、すぐ寝てしまった (hình như mệt lắm nên ngủ ngay).
+en.e: A guess from what you can see: よほど疲れたとみえて、すぐ寝てしまった (they must have been really tired, they fell asleep at once).
+vi.n: Văn viết. Hay dùng dạng とみえて + kết quả.
+en.n: Written. Often とみえて followed by the result.
+ex: 試験がうまくいったとみえて、彼は機嫌がいい。 | Có vẻ bài thi suôn sẻ nên anh ấy vui ra mặt. | His exam seems to have gone well, judging by his good mood.
+ex: 誰か来たとみえて、玄関に靴がある。 | Hình như có ai đến, ngoài cửa có giày. | Someone seems to have come, there are shoes in the entryway.
+
+## hitori-nomi | N1 | ひとり〜だけでなく / ひとり〜のみならず
+conn: ひとり + N + だけでなく
+alias: 〜だけでなく
+match: ひとり[^、。]{1,10}(だけ|のみ)(で|なら)
+vi: không chỉ riêng …
+en: not just … alone
+vi.e: Vấn đề không chỉ của một người, một nơi mà rộng hơn: これはひとり日本だけの問題ではない (đây không chỉ là vấn đề riêng của Nhật).
+en.e: The issue isn't one person's or place's but wider: これはひとり日本だけの問題ではない (this isn't Japan's problem alone).
+vi.n: Văn viết. ひとり ở đây là "chỉ", không phải "một người".
+en.n: Written. Here ひとり means "only", not "one person".
+ex: 少子化は、ひとり日本だけの問題ではない。 | Tỉ lệ sinh giảm không chỉ là vấn đề riêng của Nhật. | The falling birth rate is not Japan's problem alone.
+ex: 環境汚染は、ひとり一国のみならず世界全体に関わる。 | Ô nhiễm môi trường không chỉ liên quan riêng một nước mà cả thế giới. | Pollution concerns not just one country but the whole world.
+
+## tada-nomi | N1 | ただ〜のみ / ただ〜のみならず
+conn: ただ + N / Vる + のみ
+alias: 〜だけ
+match: ただ[^、。]{1,10}のみ
+vi: chỉ có … mà thôi
+en: only …; nothing but
+vi.e: Văn viết của だけ, nhấn mạnh: あとはただ結果を待つのみだ (giờ chỉ còn chờ kết quả mà thôi). ただ〜のみならず: không chỉ … mà còn.
+en.e: A written, emphatic だけ: あとはただ結果を待つのみだ (now all we can do is wait for the result). ただ〜のみならず: not only … but also.
+vi.n: Văn viết, trang trọng.
+en.n: Written and formal.
+ex: 準備は終わった。あとはただ全力を尽くすのみだ。 | Chuẩn bị xong rồi. Giờ chỉ còn dốc toàn lực mà thôi. | The preparation is done. Now we just give it everything.
+ex: 彼はただ歌が上手なのみならず、作曲もする。 | Anh ấy không chỉ hát hay mà còn sáng tác nhạc. | He doesn't just sing well, he also composes.
+
+## ni-todomarazu | N1 | 〜にとどまらず
+conn: N + にとどまらず
+alias: 〜だけでなく
+match: にとどまらず|に止まらず
+vi: không dừng lại ở …, vượt ra ngoài …
+en: not limited to …
+vi.e: Phạm vi lan rộng ra ngoài N: 被害は都市部にとどまらず、地方にも広がった (thiệt hại không dừng ở thành thị mà lan ra cả địa phương).
+en.e: The scope spreads beyond N: 被害は都市部にとどまらず、地方にも広がった (the damage spread beyond the cities to the regions).
+vi.n: Vế sau hay có も, まで.
+en.n: The second part often has も or まで.
+ex: そのアニメの人気は、国内にとどまらず海外にも広がっている。 | Độ nổi tiếng của bộ anime đó không dừng ở trong nước mà lan ra cả nước ngoài. | That anime's popularity has spread beyond Japan to other countries.
+ex: 彼の研究は、医学にとどまらず多くの分野に影響を与えた。 | Nghiên cứu của ông không chỉ trong y học mà ảnh hưởng tới nhiều lĩnh vực. | His research influenced many fields, not just medicine.
+
+## te-wa-kanawanai | N1 | 〜てはかなわない
+conn: Vて / Aくて + はかなわない
+alias: 〜て困る
+match: (て|で)はかなわない|ちゃかなわない
+vi: … thì chịu không nổi
+en: … is more than I can take
+vi.e: Tình trạng đó gây phiền, không chịu đựng được: こう暑くてはかなわない (nóng thế này thì chịu không nổi).
+en.e: That state is too much to bear: こう暑くてはかなわない (this heat is more than I can stand).
+vi.n: Văn nói: 〜ちゃかなわない. Hay đi với こう, こんなに.
+en.n: Spoken form: 〜ちゃかなわない. Often with こう or こんなに.
+ex: 毎晩こんなに残業させられてはかなわない。 | Tối nào cũng bị bắt làm thêm thế này thì chịu không nổi. | Being made to work this late every night is too much.
+ex: こう毎日雨では、かなわないね。 | Ngày nào cũng mưa thế này thì chịu sao nổi. | Rain every single day like this is unbearable.
+
+## wo-ukete | N1 | 〜を受けて
+conn: N + を受けて
+alias: 〜に影響されて / 〜に応じて
+match: を受けて
+vi: tiếp nhận …, đáp lại …
+en: in response to; following
+vi.e: Phản ứng lại một sự kiện, kết quả, yêu cầu: 事故を受けて、安全基準が見直された (sau vụ tai nạn, tiêu chuẩn an toàn đã được xem xét lại).
+en.e: Reacting to an event, result or request: 事故を受けて、安全基準が見直された (following the accident, safety standards were reviewed).
+vi.n: Báo chí, văn bản. Khác 受ける nghĩa "nhận" thông thường.
+en.n: News and documents. Different from the plain "receive" sense of 受ける.
+ex: 住民の要望を受けて、公園に街灯が設置された。 | Đáp lại nguyện vọng của cư dân, đèn đường đã được lắp trong công viên. | In response to residents' requests, street lights were put up in the park.
+ex: 台風の接近を受けて、イベントは中止になった。 | Do bão đến gần, sự kiện đã bị hủy. | With the typhoon approaching, the event was cancelled.
+
+## ni-nottotte | N1 | 〜にのっとって / 〜にのっとり
+conn: N + にのっとって
+alias: 〜に従って
+match: に(のっと|則)(って|り)
+vi: tuân theo, dựa theo (quy tắc, truyền thống)
+en: in accordance with
+vi.e: Làm theo quy tắc, truyền thống, luật đã định: 伝統にのっとって式を行う (tổ chức nghi lễ theo truyền thống).
+en.e: Following established rules, tradition or law: 伝統にのっとって式を行う (to hold the ceremony in accordance with tradition).
+vi.n: Văn viết, trang trọng. Viết 則って.
+en.n: Written and formal. Also written 則って.
+ex: 試合はルールにのっとって公正に行われた。 | Trận đấu diễn ra công bằng theo đúng luật. | The match was played fairly according to the rules.
+ex: 古いしきたりにのっとり、結婚式が行われた。 | Đám cưới được tổ chức theo phong tục cũ. | The wedding was held according to old custom.
+
+## ni-hishite | N1 | 〜に比して
+conn: N + に比して
+alias: 〜に比べて
+match: に比し(て|)
+vi: so với … (văn viết)
+en: compared with (formal)
+vi.e: Văn viết của に比べて: 昨年に比して、売り上げが伸びた (so với năm ngoái, doanh thu đã tăng).
+en.e: A written に比べて: 昨年に比して、売り上げが伸びた (sales rose compared with last year).
+vi.n: Báo cáo, văn bản trang trọng.
+en.n: Reports and formal writing.
+ex: 都市部に比して、地方は医師の数が少ない。 | So với thành thị, vùng địa phương có ít bác sĩ hơn. | The regions have fewer doctors than the cities.
+ex: 努力に比して、成果はあまり大きくなかった。 | So với công sức bỏ ra, thành quả không lớn lắm. | The results were small compared with the effort.
+
+## to-oboshiki | N1 | 〜とおぼしき
+conn: N + とおぼしき + N
+alias: 〜と思われる
+match: と(おぼ|思|覚)しき
+vi: có vẻ là …, được cho là …
+en: apparently …; who seems to be
+vi.e: Văn viết, nhìn thì có vẻ là N: 犯人とおぼしき男 (người đàn ông có vẻ là hung thủ).
+en.e: Written, appears to be N: 犯人とおぼしき男 (a man who appears to be the culprit).
+vi.n: Văn viết, báo chí, tiểu thuyết.
+en.n: Written: news and fiction.
+ex: 現場近くで、犯人とおぼしき人物が目撃された。 | Gần hiện trường có người nhìn thấy một nhân vật có vẻ là hung thủ. | Someone who appears to be the culprit was seen near the scene.
+ex: 四十代とおぼしき女性が、店に入ってきた。 | Một người phụ nữ trông chừng ngoài bốn mươi bước vào cửa hàng. | A woman who looked to be in her forties came into the shop.
+
+## n-to-suru | N1 | 〜んとする
+conn: Vない(ない→) + んとする
+alias: 〜ようとする
+match: [らかさたなまがばわ]んとする
+vi: sắp …, định … (văn viết)
+en: be about to …; try to (literary)
+vi.e: Văn viết của ようとする: 今まさに日が沈まんとしている (mặt trời đang sắp lặn). する → せんとする.
+en.e: A literary ようとする: 今まさに日が沈まんとしている (the sun is just about to set). する becomes せんとする.
+vi.n: Văn viết, giàu hình ảnh. Cùng gốc với んがため, んばかり.
+en.n: Written and vivid. Same root as んがため and んばかり.
+ex: 長い冬が終わり、春が訪れんとしている。 | Mùa đông dài kết thúc, mùa xuân đang sắp đến. | The long winter is over and spring is about to arrive.
+ex: 彼は何かを言わんとしたが、口を閉じた。 | Anh ấy định nói điều gì đó nhưng lại im lặng. | He was about to say something, but closed his mouth.
+
+## karou | N1 | 〜かろう / 〜なかろう
+conn: Aい(い→) + かろう / Vない(い→) + かろう
+alias: 〜だろう / 〜ないだろう
+match: (かろう|なかろう)
+vi: có lẽ … (dạng cổ của だろう)
+en: probably … (literary だろう)
+vi.e: Dạng phỏng đoán cổ, văn viết: 寒かろう (chắc lạnh lắm). 問題はなかろう (chắc không có vấn đề gì). ではなかろうか = ではないだろうか.
+en.e: An old-style guess used in writing: 寒かろう (it must be cold). 問題はなかろう (there's probably no problem). ではなかろうか = ではないだろうか.
+vi.n: Văn viết, diễn văn, lời người già.
+en.n: Written, in speeches, or in older people's speech.
+ex: これほどの雪では、さぞ寒かろう。 | Tuyết nhiều thế này chắc là lạnh lắm. | With this much snow, it must be terribly cold.
+ex: 原因は、運動不足ではなかろうか。 | Nguyên nhân chẳng phải là do thiếu vận động sao. | Isn't the cause perhaps a lack of exercise?
+
+## de-arou | N1 | 〜であろう / 〜であろうと
+conn: N / Na + であろう
+alias: 〜だろう
+match: であろう
+vi: có lẽ là …; dù là … đi nữa
+en: is probably …; whether it be
+vi.e: (1) Văn viết của だろう: これは重要な発見であろう (đây có lẽ là phát hiện quan trọng). (2) であろうと: dù là gì đi nữa: 誰であろうと (dù là ai đi nữa).
+en.e: (1) A written だろう: これは重要な発見であろう (this is probably an important discovery). (2) であろうと: whatever it may be: 誰であろうと (whoever it may be).
+vi.n: Đi cùng である. Khác でなくてなんであろう (tu từ).
+en.n: Goes with である. Different from the rhetorical でなくてなんであろう.
+ex: この技術は、将来さらに発展するであろう。 | Công nghệ này có lẽ sẽ còn phát triển hơn nữa trong tương lai. | This technology will probably develop further in the future.
+ex: 相手が誰であろうと、言うべきことは言う。 | Dù đối phương là ai, điều cần nói tôi vẫn nói. | Whoever they are, I'll say what needs saying.
+
+## mo-sokosoko-ni | N1 | 〜もそこそこに
+conn: N + もそこそこに
+alias: 十分に〜しないで
+match: もそこそこに
+vi: làm qua loa … rồi vội
+en: barely … before rushing to
+vi.e: Chưa làm xong việc đó tử tế đã vội làm việc khác: 食事もそこそこに出かけた (ăn qua loa rồi vội đi).
+en.e: Hurrying on before doing something properly: 食事もそこそこに出かけた (barely ate before dashing out).
+vi.n: N là việc bình thường: 食事, 挨拶, 準備.
+en.n: The noun is an everyday act: 食事, 挨拶, 準備.
+ex: 彼は挨拶もそこそこに、本題に入った。 | Anh ấy chào hỏi qua loa rồi vào ngay vấn đề chính. | He barely said hello before getting down to business.
+ex: 子どもたちは宿題もそこそこに、遊びに行ってしまった。 | Bọn trẻ làm bài tập qua loa rồi chạy đi chơi. | The kids rushed off to play, barely touching their homework.
+
+## ni-kamakete | N1 | 〜にかまけて
+conn: N + にかまけて
+alias: 〜に夢中で
+match: にかまけ
+vi: vì mải … mà bỏ bê
+en: so caught up in … that
+vi.e: Mải mê việc này nên lơ là việc khác: 仕事にかまけて、家族をほったらかしにした (vì mải công việc mà bỏ bê gia đình).
+en.e: So absorbed in one thing that you neglect another: 仕事にかまけて、家族をほったらかしにした (so wrapped up in work that I neglected my family).
+vi.n: Hàm ý tự trách, phê phán.
+en.n: Carries self-reproach or criticism.
+ex: ゲームにかまけて、勉強がおろそかになった。 | Vì mải chơi game mà lơ là việc học. | I got so caught up in games that I neglected my studies.
+ex: 忙しさにかまけて、友人に連絡するのを忘れていた。 | Vì bận rộn mà quên liên lạc với bạn. | I was so busy I forgot to get in touch with my friend.
+
+## ni-kakatte-iru | N1 | 〜にかかっている
+conn: N / 〜かどうか + にかかっている
+alias: 〜次第だ
+match: にかかって(いる|います)
+vi: phụ thuộc vào …
+en: depends on …
+vi.e: Kết quả được quyết định bởi N: 成功するかどうかは、君の努力にかかっている (thành công hay không phụ thuộc vào nỗ lực của cậu).
+en.e: The result is decided by N: 成功するかどうかは、君の努力にかかっている (whether you succeed depends on your effort).
+vi.n: Gần 次第だ (N2) nhưng nhấn trách nhiệm.
+en.n: Close to 次第だ (N2) but stresses responsibility.
+ex: この会社の将来は、若い社員にかかっている。 | Tương lai công ty này phụ thuộc vào những nhân viên trẻ. | This company's future rests on its young employees.
+ex: 勝てるかどうかは、最後の一分にかかっている。 | Thắng hay không phụ thuộc vào phút cuối cùng. | Whether we win comes down to the final minute.
+
+## ni-arazu | N1 | 〜にあらず / 〜にあらずんば
+conn: N + にあらず
+alias: 〜ではない
+match: にあらず|ずんば
+vi: không phải là … (cổ)
+en: is not … (classical)
+vi.e: Dạng cổ của ではない, còn trong thành ngữ, khẩu hiệu: 人にあらず (không phải là người). 虎穴に入らずんば虎子を得ず (không vào hang hổ sao bắt được hổ con).
+en.e: A classical ではない, still found in sayings and slogans: 人にあらず (is not human). 虎穴に入らずんば虎子を得ず (nothing ventured, nothing gained).
+vi.n: Văn viết, thành ngữ.
+en.n: Written and in idioms.
+ex: 勝負は最後まで分からない。油断すべきにあらず。 | Thắng thua chưa biết đến phút chót. Không được lơ là. | The contest is undecided till the end. Do not relax your guard.
+ex: 「虎穴に入らずんば虎子を得ず」というように、挑戦しなければ何も得られない。 | Như câu "không vào hang hổ sao bắt được hổ con", không thử thách thì chẳng được gì. | As the saying goes, nothing ventured, nothing gained: without a challenge you get nothing.
+
+## sube-ga-nai | N1 | 〜すべがない / 〜すべもない
+conn: Vる + すべがない
+alias: 〜方法がない
+match: (す|術)べ(が|も)ない|術(が|も)ない
+vi: không có cách nào để …
+en: there's no way to …
+vi.e: Văn viết của 方法がない: 知るすべもない (không có cách nào biết được). なすすべもなく (bó tay, không biết làm gì).
+en.e: A written 方法がない: 知るすべもない (no way of knowing). なすすべもなく (helplessly).
+vi.n: Viết 術. Hay đi với なす, 知る, 伝える.
+en.n: Written 術. Often with なす, 知る, 伝える.
+ex: 洪水が町を襲い、人々はなすすべもなく見ていた。 | Lũ tràn vào thị trấn, mọi người chỉ biết bất lực nhìn. | The flood hit the town and people could only watch helplessly.
+ex: 彼が今どこにいるのか、知るすべがない。 | Không có cách nào biết anh ấy giờ đang ở đâu. | There's no way to know where he is now.
+
+## ni-sakigakete | N1 | 〜に先駆けて
+conn: N + に先駆けて
+alias: 〜より先に
+match: に先(駆|が)け(て|)
+vi: đi trước …, trước cả …
+en: ahead of …
+vi.e: Làm trước người khác, nơi khác: 全国に先駆けて導入した (đưa vào sử dụng trước cả nước).
+en.e: Doing it before others: 全国に先駆けて導入した (introduced it ahead of the rest of the country).
+vi.n: Nhấn ý tiên phong. Khác に先立って (N2, trước khi làm việc chính).
+en.n: Stresses being a pioneer. Different from に先立って (before the main event).
+ex: この町は、全国に先駆けてごみの分別を始めた。 | Thị trấn này đã bắt đầu phân loại rác trước cả nước. | This town began sorting rubbish ahead of the rest of the country.
+ex: 発売に先駆けて、ファン向けの試写会が開かれた。 | Trước khi phát hành, một buổi chiếu thử cho người hâm mộ đã được tổ chức. | Ahead of the release, a preview screening was held for fans.
+
+## koto-no-nai-you | N1 | 〜ことのないよう(に)
+conn: Vる + ことのないよう(に)
+alias: 〜しないように
+match: ことのないよう
+vi: để không …, tránh để …
+en: so as not to …; make sure … doesn't
+vi.e: Cách nói trang trọng của ないように, hay dùng trong thông báo: 忘れることのないようにお願いします (xin đừng để quên).
+en.e: A formal ないように, common in notices: 忘れることのないようにお願いします (please make sure you don't forget).
+vi.n: Thông báo, văn bản, lời dặn.
+en.n: Notices, documents and instructions.
+ex: 二度とこのような事故が起こることのないよう、対策を強化します。 | Để những tai nạn như thế này không bao giờ xảy ra nữa, chúng tôi sẽ tăng cường biện pháp. | We will strengthen our measures so that such an accident never happens again.
+ex: 忘れ物をすることのないよう、ご注意ください。 | Xin chú ý để không bỏ quên đồ. | Please take care not to leave anything behind.
+
+## zuku | N1 | 〜ずく / 〜ずくで
+conn: N + ずく(で)
+alias: 〜だけで / 〜を使って
+match: (力|金|計算|納得|欲|腕)ずく
+vi: chỉ dựa vào …, bằng …
+en: purely by …; by force of
+vi.e: Chỉ dựa vào một yếu tố đó (thường xấu): 力ずくで奪う (cướp bằng sức mạnh). 計算ずく (tính toán từ trước). 納得ずく (đã đồng ý cả).
+en.e: Relying only on that one thing, often bad: 力ずくで奪う (take by force). 計算ずく (calculated). 納得ずく (with full agreement).
+vi.n: Dùng với số danh từ cố định.
+en.n: Used with a fixed set of nouns.
+ex: 力ずくで相手を従わせても、心は動かせない。 | Dùng sức mạnh bắt người khác phục tùng cũng không lay chuyển được lòng họ. | You can force someone to obey, but you can't move their heart.
+ex: 彼の優しさは、すべて計算ずくだった。 | Sự tử tế của anh ta đều là tính toán cả. | His kindness was all calculated.
+
+## gurumi | N1 | 〜ぐるみ
+conn: N + ぐるみ
+alias: 〜全体で
+match: (家族|町|村|会社|組織|国|地域|身)ぐるみ
+vi: cả …, toàn bộ …
+en: the whole …; all of
+vi.e: Cả tập thể cùng tham gia: 家族ぐるみの付き合い (quan hệ thân thiết cả gia đình). 町ぐるみで (cả thị trấn cùng). 身ぐるみはがされる (bị lột sạch).
+en.e: The whole group takes part: 家族ぐるみの付き合い (a friendship between whole families). 町ぐるみで (the whole town together). 身ぐるみはがされる (to be stripped of everything).
+vi.n: Dùng với danh từ chỉ tập thể. Khác ぐるみ (thú nhồi bông).
+en.n: Used with group nouns. Different from ぬいぐるみ (a stuffed toy).
+ex: お隣とは、家族ぐるみで仲良くしている。 | Chúng tôi thân thiết với nhà hàng xóm cả gia đình. | Our whole family is close with the family next door.
+ex: 町ぐるみで、祭りの準備に取り組んだ。 | Cả thị trấn cùng chuẩn bị cho lễ hội. | The whole town worked together to prepare the festival.
+
+## biru | N1 | 〜びる / 〜びた
+conn: N + びる
+alias: 〜らしくなる
+match: (大人|古|田舎|ひな|鄙)び
+vi: trông như …, ra dáng …
+en: to take on the air of
+vi.e: Mang dáng vẻ, tính chất của N: 大人びた子ども (đứa trẻ ra dáng người lớn). 古びた家 (ngôi nhà cũ kỹ). 田舎びた (quê mùa).
+en.e: Taking on the look of N: 大人びた子ども (a grown-up-looking child). 古びた家 (a timeworn house). 田舎びた (rustic).
+vi.n: Dùng với một số từ cố định. Hay ở dạng びた + N.
+en.n: Used with a fixed set of words, often as びた + N.
+ex: 彼女は十歳なのに、大人びた話し方をする。 | Cô bé mới mười tuổi mà ăn nói ra dáng người lớn. | She's only ten, but she talks like an adult.
+ex: 山の中に、古びた神社がひっそりと建っていた。 | Trong núi có một ngôi đền cũ kỹ nằm lặng lẽ. | An old weathered shrine stood quietly in the mountains.
+
+## jimiru | N1 | 〜じみる / 〜じみた
+conn: N + じみる
+alias: 〜のように見える
+match: (子ども|子供|年寄り|説教|芝居|狂気|気違い|所帯|汗|油)じみ
+vi: có vẻ như …, nhuốm màu … (tiêu cực)
+en: smack of …; be tinged with
+vi.e: Mang tính chất của N, thường tiêu cực: 子どもじみたまね (hành động trẻ con). 説教じみた話 (câu chuyện như lên lớp). 汗じみたシャツ (áo thấm mồ hôi).
+en.e: Having the quality of N, usually negative: 子どもじみたまね (childish behaviour). 説教じみた話 (preachy talk). 汗じみたシャツ (a sweat-stained shirt).
+vi.n: Khác めく (N2): じみる thường chê bai.
+en.n: Unlike めく (N2), じみる is usually disapproving.
+ex: いい大人が、そんな子どもじみたことを言うな。 | Người lớn rồi mà đừng nói những chuyện trẻ con như thế. | You're a grown adult. Don't say such childish things.
+ex: 父の説教じみた話には、もううんざりだ。 | Tôi chán ngấy những câu chuyện lên lớp của bố rồi. | I'm sick of my dad's lectures.
+
+## gamashii | N1 | 〜がましい
+conn: N / Vます + がましい
+alias: 〜のような感じだ
+match: (押しつけ|押し付け|恩着せ|未練|言い訳|催促|差し出)がまし
+vi: có vẻ như …, mang tính … (gây khó chịu)
+en: smacking of …; sounding like
+vi.e: Mang sắc thái đó, gây khó chịu: 押しつけがましい (áp đặt). 恩着せがましい (kể ơn). 言い訳がましい (nghe như bao biện). 差し出がましい (tọc mạch, xen vào).
+en.e: Having that unpleasant flavour: 押しつけがましい (pushy). 恩着せがましい (making a show of a favour). 言い訳がましい (sounding like an excuse). 差し出がましい (presumptuous).
+vi.n: Dùng với một số từ cố định. 差し出がましいようですが = xin lỗi nếu tôi xen vào.
+en.n: A fixed set of words. 差し出がましいようですが = forgive me for butting in.
+ex: 恩着せがましい言い方をされると、素直に喜べない。 | Bị nói giọng kể ơn thì không vui thật lòng được. | When someone makes a show of the favour, it's hard to feel grateful.
+ex: 差し出がましいようですが、一言よろしいでしょうか。 | Xin lỗi nếu tôi xen vào, cho tôi nói một câu được không. | Forgive me for butting in, but may I say something?
