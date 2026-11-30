@@ -181,7 +181,7 @@ export default function ReaderClient({
 
   const sceneOf = (i: number): Scene => {
     const s = story.sentences[i];
-    return { kind: "story", id: story.id, i, ja: s.ja, f: s.furigana, t: slimTranslations(s.translations, lang), audio: s.audio };
+    return { kind: "story", id: story.id, i, ja: s.ja, f: s.furigana, t: slimTranslations(s.translations, lang), audio: s.audio, title: slimTranslations(story.titles, lang) };
   };
   const cover = coverage(vocab, status);
   const gameLines: GameLine[] = story.sentences.map((s) => ({ ja: s.ja, f: s.furigana, t: s.translations, vocab: s.vocab }));
