@@ -16,7 +16,8 @@
     "qc:report": "node scripts/qc-standard.mjs --report",
     "postbuild": "node scripts/gen-locked.mjs && node scripts/prune-out.mjs",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
-    "deploy": "npm run build && npx wrangler@4 deploy"
+    "deploy": "npm run build && npx wrangler@4 deploy",
+    "audio:sync": "node scripts/sync-audio-r2.mjs"
   },
   "dependencies": {
     "firebase": "13.4.0",
