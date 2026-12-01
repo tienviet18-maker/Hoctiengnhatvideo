@@ -58,22 +58,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 71
  },
  {
-  "id": "teppei-study-how-long",
-  "youtubeId": "FGX5AfwTS38",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #2: How Long Have You Studied?",
-   "vi": "Podcast cho người mới học #2: Bạn học tiếng Nhật bao lâu rồi?"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 235,
-  "free": true,
-  "lineCount": 5,
-  "episode": false,
-  "clipStart": 41,
-  "clipEnd": 100
- },
- {
   "id": "akane-directions",
   "youtubeId": "Ev2X87SCcHc",
   "titles": {
@@ -88,22 +72,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 80,
   "clipEnd": 177
- },
- {
-  "id": "teppei-what-time",
-  "youtubeId": "e652Gs53vPE",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #4: What Time Is It?",
-   "vi": "Podcast cho người mới học #4: Bây giờ là mấy giờ?"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 229,
-  "free": true,
-  "lineCount": 5,
-  "episode": false,
-  "clipStart": 71,
-  "clipEnd": 116
  },
  {
   "id": "akane-self-intro",
@@ -2151,6 +2119,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 245
+ },
+ {
+  "id": "teppei-what-time-is-it",
+  "youtubeId": "e652Gs53vPE",
+  "titles": {
+   "vi": "Teppei: Bây giờ là mấy giờ?",
+   "en": "Teppei: What Time Is It?",
+   "zh-Hans": "Teppei：现在几点？",
+   "zh-Hant": "Teppei：現在幾點？",
+   "ko": "Teppei: 지금 몇 시예요?",
+   "tl": "Teppei: Anong oras na?",
+   "ne": "Teppei: अहिले कति बज्यो?",
+   "id": "Teppei: Jam berapa sekarang?",
+   "pt": "Teppei: Que horas são?",
+   "my": "Teppei: အခု ဘယ်နှနာရီလဲ",
+   "th": "Teppei: ตอนนี้กี่โมง"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 235,
+  "free": true,
+  "lineCount": 43,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 235
+ },
+ {
+  "id": "teppei-how-long-have-you",
+  "youtubeId": "FGX5AfwTS38",
+  "titles": {
+   "vi": "Teppei: Bạn học tiếng Nhật bao lâu rồi?",
+   "en": "Teppei: How Long Have You Studied Japanese?",
+   "zh-Hans": "Teppei：你学日语多久了？",
+   "zh-Hant": "Teppei：你學日語多久了？",
+   "ko": "Teppei: 일본어를 얼마나 공부했어요?",
+   "tl": "Teppei: Gaano ka na katagal nag-aaral ng Japanese?",
+   "ne": "Teppei: कति समयदेखि जापानी पढ्दै हुनुहुन्छ?",
+   "id": "Teppei: Sudah berapa lama belajar bahasa Jepang?",
+   "pt": "Teppei: Há quanto tempo você estuda japonês?",
+   "my": "Teppei: ဂျပန်စာ ဘယ်လောက်ကြာကြာ လေ့လာနေပြီလဲ",
+   "th": "Teppei: เรียนภาษาญี่ปุ่นมานานแค่ไหนแล้ว"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 235,
+  "free": true,
+  "lineCount": 30,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 235
  }
 ];
 
@@ -19359,7 +19377,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "peppa-shopping-cake": "peppa-shopping-full-episode",
   "peppa-shopping-spaghetti": "peppa-shopping-full-episode",
   "teppei-grammar-balance": "teppei-about-grammar",
-  "teppei-one-method": "teppei-choosing-study-resources"
+  "teppei-one-method": "teppei-choosing-study-resources",
+  "teppei-what-time": "teppei-what-time-is-it",
+  "teppei-study-how-long": "teppei-how-long-have-you"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */

@@ -41,9 +41,7 @@ import bcMukashiKintaro from "../../content/stories/mukashi-kintaro.json";
 import bcMukashiKasajizo from "../../content/stories/mukashi-kasajizo.json";
 // --- hết kệ B/C: import ---
 import video1 from "../../content/videos/teppei-genki-01.json";
-import video2 from "../../content/videos/teppei-study-how-long.json";
 import video3 from "../../content/videos/akane-directions.json";
-import video4 from "../../content/videos/teppei-what-time.json";
 import video5 from "../../content/videos/akane-self-intro.json";
 import video6 from "../../content/videos/teppei-cold-gym.json";
 import video7 from "../../content/videos/teppei-slept-well.json";
@@ -159,6 +157,8 @@ import video125 from "../../content/videos/shun-taking-taxis-in-japan.json";
 import video126 from "../../content/videos/cooking3min-stir-fried-beef-konnyaku.json";
 import video127 from "../../content/videos/teppei-about-grammar.json";
 import video128 from "../../content/videos/teppei-choosing-study-resources.json";
+import video129 from "../../content/videos/teppei-what-time-is-it.json";
+import video130 from "../../content/videos/teppei-how-long-have-you.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -919,9 +919,7 @@ import v2LifeToho4 from "../../content/stories/life-toho-4.json";
 
 export const VIDEOS: VideoContent[] = [
   video1 as unknown as VideoContent,
-  video2 as unknown as VideoContent,
   video3 as unknown as VideoContent,
-  video4 as unknown as VideoContent,
   video5 as unknown as VideoContent,
   video6 as unknown as VideoContent,
   video7 as unknown as VideoContent,
@@ -1037,6 +1035,8 @@ export const VIDEOS: VideoContent[] = [
   video126 as unknown as VideoContent,
   video127 as unknown as VideoContent,
   video128 as unknown as VideoContent,
+  video129 as unknown as VideoContent,
+  video130 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
