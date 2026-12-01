@@ -1,0 +1,24 @@
+[Script Info]
+Title: Teaser 200.0-244.98 of shun-taking-taxis-in-japan
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: JP,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,60,1
+Style: VI,Arial,34,&H00FFF2B2,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,24,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:09.30,JP,,0,0,0,,だから、私はいつもタクシーに乗る前に、3つか4つの他のタクシーに値段を聞いて、
+Dialogue: 1,0:00:00.00,0:00:09.30,VI,,0,0,0,,Vì vậy trước khi đi taxi, mình luôn hỏi giá 3, 4 xe khác,
+Dialogue: 0,0:00:14.12,0:00:17.80,JP,,0,0,0,,比べて、交渉して乗っていました。
+Dialogue: 1,0:00:14.12,0:00:17.80,VI,,0,0,0,,so sánh, trả giá rồi mới lên xe.
+Dialogue: 0,0:00:21.35,0:00:26.09,JP,,0,0,0,,これが毎回だと大変ですよね。
+Dialogue: 1,0:00:21.35,0:00:26.09,VI,,0,0,0,,Lần nào cũng thế thì mệt lắm nhỉ.
+Dialogue: 0,0:00:28.96,0:00:34.80,JP,,0,0,0,,皆さんは日本でタクシーに乗ったことがありますか？
+Dialogue: 1,0:00:28.96,0:00:34.80,VI,,0,0,0,,Mọi người đã từng đi taxi ở Nhật chưa?
+Dialogue: 0,0:00:37.26,0:00:44.98,JP,,0,0,0,,私の外国の友達は、日本のタクシーに乗ってびっくりしたと言っていました。
+Dialogue: 1,0:00:37.26,0:00:44.98,VI,,0,0,0,,Bạn nước ngoài của mình nói là đi taxi ở Nhật đã rất ngạc nhiên.
