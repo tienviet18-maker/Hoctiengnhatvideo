@@ -116,8 +116,8 @@ export default function WebVipCheckout({
       <img
         src={qrUrl(bank, o.payVnd, o.transferNote)}
         alt="VietQR"
-        width={220}
-        height={220}
+        width={240}
+        height={240}
         style={{ display: "block", margin: "12px auto 4px", borderRadius: 12, border: "1px solid var(--border)" }}
       />
       <div style={{ border: "1px solid var(--border)", borderRadius: 12, marginTop: 10 }}>
