@@ -122,22 +122,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 233
  },
  {
-  "id": "teppei-hotel-japanese",
-  "youtubeId": "JN8g7_P4IRM",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1588: Japanese at Hotels",
-   "vi": "Podcast cho người mới học #1588: Tiếng Nhật ở khách sạn"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 320,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 28,
-  "clipEnd": 168
- },
- {
   "id": "teppei-restaurant-japanese",
   "youtubeId": "C2h06jqJcH0",
   "titles": {
@@ -184,38 +168,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 66,
   "clipEnd": 267
- },
- {
-  "id": "teppei-making-study-time",
-  "youtubeId": "o98AN6fmnug",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1604: Making Study Time",
-   "vi": "Podcast cho người mới học #1604: Tạo thời gian học"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 320,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 49,
-  "clipEnd": 318
- },
- {
-  "id": "teppei-keeping-motivation",
-  "youtubeId": "WDpZjB_1PHE",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1603: Keeping Your Motivation",
-   "vi": "Podcast cho người mới học #1603: Giữ động lực học"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 271,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 17,
-  "clipEnd": 250
  },
  {
   "id": "teppei-vocabulary-memory",
@@ -2214,6 +2166,81 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 295
+ },
+ {
+  "id": "teppei-how-to-stay-motivated",
+  "youtubeId": "WDpZjB_1PHE",
+  "titles": {
+   "vi": "Teppei: Cách giữ động lực học",
+   "en": "Teppei: How to Stay Motivated",
+   "zh-Hans": "Teppei：如何保持学习动力",
+   "zh-Hant": "Teppei：如何保持學習動力",
+   "ko": "Teppei: 의욕을 유지하는 방법",
+   "tl": "Teppei: Paano manatiling motivated",
+   "ne": "Teppei: प्रेरणा कसरी कायम राख्ने",
+   "id": "Teppei: Cara menjaga motivasi",
+   "pt": "Teppei: Como manter a motivação",
+   "my": "Teppei: စိတ်အားကို ဘယ်လို ထိန်းထားမလဲ",
+   "th": "Teppei: วิธีรักษาแรงจูงใจ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 275,
+  "free": true,
+  "lineCount": 56,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 275
+ },
+ {
+  "id": "teppei-making-time-to-study",
+  "youtubeId": "o98AN6fmnug",
+  "titles": {
+   "vi": "Teppei: Tìm thời gian học khi bận rộn",
+   "en": "Teppei: Making Time to Study",
+   "zh-Hans": "Teppei：如何挤出学习时间",
+   "zh-Hant": "Teppei：如何擠出學習時間",
+   "ko": "Teppei: 공부할 시간 만들기",
+   "tl": "Teppei: Paglalaan ng oras para mag-aral",
+   "ne": "Teppei: पढ्ने समय कसरी निकाल्ने",
+   "id": "Teppei: Menyisihkan waktu belajar",
+   "pt": "Teppei: Como arranjar tempo para estudar",
+   "my": "Teppei: လေ့လာချိန် ဖန်တီးခြင်း",
+   "th": "Teppei: หาเวลาเรียนเมื่อยุ่ง"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 325,
+  "free": true,
+  "lineCount": 69,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 325
+ },
+ {
+  "id": "teppei-japanese-at-hotels-and",
+  "youtubeId": "JN8g7_P4IRM",
+  "titles": {
+   "vi": "Teppei: Tiếng Nhật dùng ở khách sạn, nhà trọ ryokan",
+   "en": "Teppei: Japanese at Hotels and Ryokan",
+   "zh-Hans": "Teppei：在酒店和日式旅馆用的日语",
+   "zh-Hant": "Teppei：在酒店和日式旅館用的日語",
+   "ko": "Teppei: 호텔·료칸에서 쓰는 일본어",
+   "tl": "Teppei: Japanese sa hotel at ryokan",
+   "ne": "Teppei: होटल र र्योकानमा प्रयोग हुने जापानी",
+   "id": "Teppei: Bahasa Jepang di hotel dan ryokan",
+   "pt": "Teppei: Japonês em hotéis e ryokan",
+   "my": "Teppei: ဟိုတယ်နဲ့ ရျိုကန်မှာ သုံးတဲ့ ဂျပန်စကား",
+   "th": "Teppei: ภาษาญี่ปุ่นที่โรงแรมและเรียวกัง"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 325,
+  "free": true,
+  "lineCount": 57,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 325
  }
 ];
 
@@ -19429,7 +19456,10 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-genki-01": "teppei-how-are-you-names",
   "teppei-listening-tests": "teppei-listening-and-the-jlpt",
   "teppei-cold-gym": "teppei-cold-day-gym-and",
-  "teppei-speaking-confidence": "teppei-not-confident-speaking-japanese"
+  "teppei-speaking-confidence": "teppei-not-confident-speaking-japanese",
+  "teppei-keeping-motivation": "teppei-how-to-stay-motivated",
+  "teppei-making-study-time": "teppei-making-time-to-study",
+  "teppei-hotel-japanese": "teppei-japanese-at-hotels-and"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
