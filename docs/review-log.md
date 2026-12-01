@@ -1894,3 +1894,7 @@ Còn mở (cần nội dung, không phải lỗi code):
 ## 2026-12-01 — Claude: audio tua được cả khi lấy từ bản tĩnh
 
 - iMac đo: Workers Static Assets bỏ qua Range với tệp đã nằm trong cache biên (200 cả tệp), nên audio phổ biến không tua được, có lẽ từ trước khi chuyển R2. `rangeFromFull()` trong Worker: có Range mà bản tĩnh trả 200 thì tự cắt, trả 206 (hoặc 416). Tệp trên R2 đã trả 206 sẵn. Test mới.
+
+## 2026-12-01 — Claude: tự tải lại trang khi gặp file JS cũ sau deploy
+
+- Tab đang mở lúc deploy chuyển trang thì báo "This page couldn't load" (ChunkLoadError: file JS bản cũ đã bị xoá). `src/lib/chunk-reload.ts` + `src/app/error.tsx` + `ChunkReload` trong layout: gặp lỗi đó thì tải lại trang một lần (chặn lặp 30 giây). Lỗi khác hiện "Trang chưa tải được" + nút Tải lại (12 ngôn ngữ).

@@ -9,6 +9,7 @@ import { SEARCH_INDEXING } from "../lib/firebase-config";
 import TabBar from "../components/TabBar";
 import MiniPlayer from "../components/MiniPlayer";
 import AccountRoot from "../components/AccountRoot";
+import ChunkReload from "../components/ChunkReload";
 
 const bvp = Be_Vietnam_Pro({
   variable: "--font-bvp",
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full">
         <LangProvider>
           <AccountRoot />
+          <ChunkReload />
           <div className="app-shell">
             {children}
             <Suspense fallback={null}>
