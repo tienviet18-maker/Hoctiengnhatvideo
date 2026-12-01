@@ -1,0 +1,38 @@
+[Script Info]
+Title: Teaser 69.92-114.74 of teppei-what-time-is-it
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: JP,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,60,1
+Style: VI,Arial,34,&H00FFF2B2,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,24,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.92,JP,,0,0,0,,勉強しましょう。
+Dialogue: 1,0:00:00.00,0:00:00.92,VI,,0,0,0,,Cùng học nào.
+Dialogue: 0,0:00:03.40,0:00:08.50,JP,,0,0,0,,今日は「今何時ですか？」について話します。
+Dialogue: 1,0:00:03.40,0:00:08.50,VI,,0,0,0,,Hôm nay mình nói về "Bây giờ là mấy giờ?".
+Dialogue: 0,0:00:09.40,0:00:10.94,JP,,0,0,0,,今何時ですか？
+Dialogue: 1,0:00:09.40,0:00:10.94,VI,,0,0,0,,Bây giờ là mấy giờ?
+Dialogue: 0,0:00:12.30,0:00:15.72,JP,,0,0,0,,東京はですね。僕は東京に住んでいます。
+Dialogue: 1,0:00:12.30,0:00:15.72,VI,,0,0,0,,Ở Tokyo thì... Mình sống ở Tokyo.
+Dialogue: 0,0:00:17.72,0:00:19.92,JP,,0,0,0,,東京は今、
+Dialogue: 1,0:00:17.72,0:00:19.92,VI,,0,0,0,,Ở Tokyo bây giờ,
+Dialogue: 0,0:00:22.58,0:00:23.94,JP,,0,0,0,,今3時ですね。
+Dialogue: 1,0:00:22.58,0:00:23.94,VI,,0,0,0,,đang là 3 giờ.
+Dialogue: 0,0:00:24.98,0:00:26.62,JP,,0,0,0,,昼の3時。
+Dialogue: 1,0:00:24.98,0:00:26.62,VI,,0,0,0,,3 giờ chiều.
+Dialogue: 0,0:00:28.30,0:00:30.38,JP,,0,0,0,,午後3時。
+Dialogue: 1,0:00:28.30,0:00:30.38,VI,,0,0,0,,3 giờ chiều (buổi chiều).
+Dialogue: 0,0:00:33.82,0:00:36.14,JP,,0,0,0,,皆さんは今何時ですか？
+Dialogue: 1,0:00:33.82,0:00:36.14,VI,,0,0,0,,Các bạn bây giờ là mấy giờ?
+Dialogue: 0,0:00:37.56,0:00:38.68,JP,,0,0,0,,朝ですか？
+Dialogue: 1,0:00:37.56,0:00:38.68,VI,,0,0,0,,Buổi sáng à?
+Dialogue: 0,0:00:40.26,0:00:41.40,JP,,0,0,0,,昼ですか？
+Dialogue: 1,0:00:40.26,0:00:41.40,VI,,0,0,0,,Buổi trưa à?
+Dialogue: 0,0:00:43.10,0:00:44.82,JP,,0,0,0,,それとも夜ですか？
+Dialogue: 1,0:00:43.10,0:00:44.82,VI,,0,0,0,,Hay buổi tối?
