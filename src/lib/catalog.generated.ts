@@ -346,22 +346,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 244
  },
  {
-  "id": "teppei-grammar-balance",
-  "youtubeId": "Uc9kHUWaEv0",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1596: How Much Grammar?",
-   "vi": "Podcast cho người mới học #1596: Học ngữ pháp bao nhiêu là đủ?"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 196,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 26,
-  "clipEnd": 186
- },
- {
   "id": "teppei-keigo-polite",
   "youtubeId": "-eF7RvHi7ug",
   "titles": {
@@ -392,22 +376,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 66,
   "clipEnd": 229
- },
- {
-  "id": "teppei-one-method",
-  "youtubeId": "jK02ZIbPlAU",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1598: Pick One Method",
-   "vi": "Podcast cho người mới học #1598: Chọn một phương pháp"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 240,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 18,
-  "clipEnd": 240
  },
  {
   "id": "teppei-speaking-styles",
@@ -2133,6 +2101,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 384
+ },
+ {
+  "id": "teppei-about-grammar",
+  "youtubeId": "Uc9kHUWaEv0",
+  "titles": {
+   "vi": "Teppei: Nói về ngữ pháp",
+   "en": "Teppei: About Grammar",
+   "zh-Hans": "Teppei：聊聊语法",
+   "zh-Hant": "Teppei：聊聊語法",
+   "ko": "Teppei: 문법에 대해",
+   "tl": "Teppei: Tungkol sa grammar",
+   "ne": "Teppei: व्याकरणको बारेमा",
+   "id": "Teppei: Tentang tata bahasa",
+   "pt": "Teppei: Sobre gramática",
+   "my": "Teppei: သဒ္ဒါအကြောင်း",
+   "th": "Teppei: เรื่องไวยากรณ์"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 200,
+  "free": false,
+  "lineCount": 37,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 200
+ },
+ {
+  "id": "teppei-choosing-study-resources",
+  "youtubeId": "jK02ZIbPlAU",
+  "titles": {
+   "vi": "Teppei: Chọn tài liệu học thế nào",
+   "en": "Teppei: Choosing Study Resources",
+   "zh-Hans": "Teppei：怎么选学习资料",
+   "zh-Hant": "Teppei：怎麼選學習資料",
+   "ko": "Teppei: 학습 자료 고르기",
+   "tl": "Teppei: Pagpili ng mga materyales sa pag-aaral",
+   "ne": "Teppei: अध्ययन सामग्री कसरी छान्ने",
+   "id": "Teppei: Memilih bahan belajar",
+   "pt": "Teppei: Como escolher materiais de estudo",
+   "my": "Teppei: လေ့လာရေး အရင်းအမြစ် ရွေးချယ်ခြင်း",
+   "th": "Teppei: เลือกสื่อการเรียนอย่างไร"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 245,
+  "free": false,
+  "lineCount": 56,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 245
  }
 ];
 
@@ -19339,7 +19357,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teded-habits-change": "teded-why-its-so-hard",
   "peppa-shopping-list": "peppa-shopping-full-episode",
   "peppa-shopping-cake": "peppa-shopping-full-episode",
-  "peppa-shopping-spaghetti": "peppa-shopping-full-episode"
+  "peppa-shopping-spaghetti": "peppa-shopping-full-episode",
+  "teppei-grammar-balance": "teppei-about-grammar",
+  "teppei-one-method": "teppei-choosing-study-resources"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
