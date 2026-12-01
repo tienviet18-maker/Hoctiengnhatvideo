@@ -42,7 +42,6 @@ import bcMukashiKasajizo from "../../content/stories/mukashi-kasajizo.json";
 // --- hết kệ B/C: import ---
 import video3 from "../../content/videos/akane-directions.json";
 import video5 from "../../content/videos/akane-self-intro.json";
-import video6 from "../../content/videos/teppei-cold-gym.json";
 import video7 from "../../content/videos/teppei-slept-well.json";
 import video8 from "../../content/videos/teppei-cinema-tickets.json";
 import video9 from "../../content/videos/teppei-cinema-day.json";
@@ -52,9 +51,7 @@ import video13 from "../../content/videos/teppei-supermarket-japanese.json";
 import video14 from "../../content/videos/teppei-no-progress-feeling.json";
 import video15 from "../../content/videos/teppei-making-study-time.json";
 import video16 from "../../content/videos/teppei-keeping-motivation.json";
-import video17 from "../../content/videos/teppei-speaking-confidence.json";
 import video18 from "../../content/videos/teppei-vocabulary-memory.json";
-import video19 from "../../content/videos/teppei-listening-tests.json";
 import video21 from "../../content/videos/teppei-keigo-polite.json";
 import video22 from "../../content/videos/teppei-pronunciation-pitch.json";
 import video24 from "../../content/videos/teppei-speaking-styles.json";
@@ -159,6 +156,9 @@ import video133 from "../../content/videos/shun-taking-taxis-in-japan.json";
 import video134 from "../../content/videos/teppei-choosing-study-resources.json";
 import video135 from "../../content/videos/teppei-what-time-is-it.json";
 import video136 from "../../content/videos/teppei-how-long-have-you.json";
+import video137 from "../../content/videos/teppei-listening-and-the-jlpt.json";
+import video138 from "../../content/videos/teppei-cold-day-gym-and.json";
+import video139 from "../../content/videos/teppei-not-confident-speaking-japanese.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -920,7 +920,6 @@ import v2LifeToho4 from "../../content/stories/life-toho-4.json";
 export const VIDEOS: VideoContent[] = [
   video3 as unknown as VideoContent,
   video5 as unknown as VideoContent,
-  video6 as unknown as VideoContent,
   video7 as unknown as VideoContent,
   video8 as unknown as VideoContent,
   video9 as unknown as VideoContent,
@@ -930,9 +929,7 @@ export const VIDEOS: VideoContent[] = [
   video14 as unknown as VideoContent,
   video15 as unknown as VideoContent,
   video16 as unknown as VideoContent,
-  video17 as unknown as VideoContent,
   video18 as unknown as VideoContent,
-  video19 as unknown as VideoContent,
   video21 as unknown as VideoContent,
   video22 as unknown as VideoContent,
   video24 as unknown as VideoContent,
@@ -1037,6 +1034,9 @@ export const VIDEOS: VideoContent[] = [
   video134 as unknown as VideoContent,
   video135 as unknown as VideoContent,
   video136 as unknown as VideoContent,
+  video137 as unknown as VideoContent,
+  video138 as unknown as VideoContent,
+  video139 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
