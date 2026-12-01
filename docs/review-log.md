@@ -1889,4 +1889,4 @@ Còn mở (cần nội dung, không phải lỗi code):
 
 ## 2026-12-01 — Claude: audio R2 có đường lui
 
-- Tải 6.872 tệp lên R2 bằng wrangler mất ~2 giờ. Để deploy màn mua VIP mới ngay mà không làm hỏng audio: Worker không thấy tệp trên R2 thì lấy bản tĩnh; `KEEP_AUDIO=1 npm run build` giữ audio trong out/ (19.486 tệp, dưới ngưỡng). Khi R2 đủ, build thường.
+- Tải 6.872 tệp lên R2 bằng wrangler mất ~2 giờ. Để deploy màn mua VIP mới ngay mà không làm hỏng audio: Worker không thấy tệp trên R2 thì lấy bản tĩnh; `KEEP_AUDIO=1 npm run build` giữ audio trong out/ trừ audio truyện ẩn (19.486 tệp, dưới ngưỡng; bản đầu quên bỏ audio truyện ẩn nên ra 21.135, đã sửa). Khi R2 đủ, build thường.
