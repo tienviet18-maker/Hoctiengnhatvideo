@@ -47,7 +47,8 @@ export default function Paywall({ onClose, onUnlocked }: { onClose: () => void; 
 
 function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?: () => void }) {
   const { ui, lang } = useLang();
-  const [plan, setPlan] = useState<PlanKey>("yearly");
+  // Việt 01/12: không chọn sẵn gói nào; người mua tự xem giá và chọn rồi mới mua
+  const [plan, setPlan] = useState<PlanKey | null>(null);
   const [step, setStep] = useState<"plans" | "pay">("plans");
   const [signIn, setSignIn] = useState(false);
   const [welcome, setWelcome] = useState(false);
@@ -70,7 +71,6 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
   const offerEnd = lastDayText(WEB_VIP_LAUNCH_ENDS_AT, lang);
   const priceOf = (k: PlanKey) => prices.find((p) => p.plan === WEB_PLAN[k]) ?? WEB_VIP_PRICES.find((p) => p.plan === WEB_PLAN[k])!;
   const offerOn = prices.some((p) => p.launch);
-  const month = priceOf("monthly");
 
   if (welcome) {
     return (
@@ -82,35 +82,55 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
       />
     );
   }
+  const chosen = plan ? priceOf(plan) : null;
+  const stepNo = step === "pay" ? 3 : 1;
   return (
     <div style={overlay} onClick={onClose}>
       <div style={sheet} onClick={(e) => e.stopPropagation()}>
-        <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: ".08em", color: "var(--accent)" }}>VIP</div>
-        <h2 style={{ fontSize: 21, fontWeight: 800, marginTop: 6, color: "var(--navy)" }}>{ui.paywall.title}</h2>
-        <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 6, lineHeight: 1.55 }}>{ui.paywall.subtitle}</p>
-        {step === "pay" ? (
-          <WebVipCheckout plan={WEB_PLAN[plan]} onBack={() => setStep("plans")} onPaid={paid} onNeedSignIn={needSignIn} />
+        <div style={{ display: "flex", alignItems: "center", gap: 8, minHeight: 36 }}>
+          {step === "pay" ? (
+            <button type="button" onClick={() => setStep("plans")} style={topBtn}>
+              ‹ {ui.common.back}
+            </button>
+          ) : (
+            <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: ".08em", color: "var(--accent)" }}>VIP</div>
+          )}
+          <button type="button" onClick={onClose} aria-label={ui.game.close} style={{ ...topBtn, marginLeft: "auto", width: 36, padding: 0, fontSize: 20 }}>
+            ×
+          </button>
+        </div>
+        <Steps labels={[ui.webvip.step1, ui.webvip.step2, ui.webvip.step3]} current={signedIn && stepNo === 1 ? 1 : stepNo} done={signedIn ? [2] : []} />
+        {step === "pay" && plan && chosen ? (
+          <>
+            <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginTop: 14, padding: "10px 12px", background: "#F4F7FB", borderRadius: 10 }}>
+              <span style={{ fontSize: 14, fontWeight: 700 }}>{ui.webvip.planName.replace("{plan}", ui.paywall[plan])}</span>
+              <span style={{ marginLeft: "auto", fontWeight: 800, fontSize: 16, color: "var(--navy)" }}>{formatVnd(chosen.payVnd)}</span>
+            </div>
+            <WebVipCheckout plan={WEB_PLAN[plan]} onBack={() => setStep("plans")} onPaid={paid} onNeedSignIn={needSignIn} />
+            <LegalLinks items={["help", "refund", "seller"]} />
+          </>
         ) : (
           <>
+            <h2 style={{ fontSize: 21, fontWeight: 800, marginTop: 12, color: "var(--navy)" }}>{ui.paywall.title}</h2>
+            <p style={{ fontSize: 14, color: "var(--muted)", marginTop: 6, lineHeight: 1.55 }}>{ui.paywall.subtitle}</p>
             {offerOn && (
-              <div style={{ marginTop: 14, display: "inline-flex", alignItems: "center", gap: 8, background: "#FDECEC", color: "#B91C2B", borderRadius: 8, padding: "6px 10px", fontSize: 12.5, fontWeight: 700 }}>
+              <div style={{ marginTop: 12, display: "inline-flex", alignItems: "center", gap: 8, background: "#FDECEC", color: "#B91C2B", borderRadius: 8, padding: "6px 10px", fontSize: 12.5, fontWeight: 700 }}>
                 {ui.paywall.launchOffer} −50% · {ui.paywall.until.replace("{date}", offerEnd)}
               </div>
             )}
-            <div role="radiogroup" style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 18 }}>
+            <div role="radiogroup" style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 14 }}>
               {PLANS.map((p) => {
                 const on = plan === p.key;
                 const price = priceOf(p.key);
                 const perMonth = Math.round(price.payVnd / p.months / 1000) * 1000;
-                const savePct = Math.round((1 - price.payVnd / (month.payVnd * p.months)) * 100);
                 return (
                   <button key={p.key} type="button" role="radio" aria-checked={on} onClick={() => setPlan(p.key)} style={planBtn(on)}>
+                    <span aria-hidden style={radio(on)} />
                     <span>
                       <span style={{ display: "block", fontWeight: 700, fontSize: 15 }}>{ui.paywall[p.key]}</span>
-                      {savePct > 0 && (
-                        <span style={{ display: "block", fontSize: 12, fontWeight: 700, color: "var(--accent)", marginTop: 2 }}>
-                          {ui.paywall.save.replace("{n}", String(savePct))}
-                          {p.key === "yearly" ? ` · ${ui.paywall.bestValue}` : ""}
+                      {p.key === "yearly" && (
+                        <span style={{ display: "inline-block", fontSize: 11.5, fontWeight: 700, color: "#fff", background: "var(--accent)", borderRadius: 6, padding: "1px 6px", marginTop: 3 }}>
+                          {ui.paywall.bestValue}
                         </span>
                       )}
                     </span>
@@ -118,7 +138,7 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
                       {price.launch && (
                         <span style={{ display: "block", fontSize: 12, color: "var(--muted)", textDecoration: "line-through" }}>{formatVnd(price.listVnd)}</span>
                       )}
-                      <span style={{ display: "block", fontWeight: 800, fontSize: 18, color: price.launch ? "var(--accent)" : "var(--navy)" }}>{formatVnd(price.payVnd)}</span>
+                      <span style={{ display: "block", fontWeight: 800, fontSize: 18, color: "var(--navy)" }}>{formatVnd(price.payVnd)}</span>
                       {p.months > 1 && (
                         <span style={{ display: "block", fontSize: 12, color: "var(--muted)" }}>
                           ≈ {formatVnd(perMonth)}{ui.paywall.perMonth}
@@ -129,7 +149,6 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
                 );
               })}
             </div>
-            <p style={{ fontSize: 12, color: "var(--muted)", marginTop: 10, lineHeight: 1.5 }}>{ui.webvip.terms.replace("{date}", offerEnd)}</p>
             {signedIn ? (
               <p style={{ fontSize: 12.5, color: "var(--muted)", marginTop: 12 }}>
                 {ui.account.signedInAs.replace("{email}", account.user.email ?? account.user.name ?? "")}
@@ -143,15 +162,17 @@ function PaywallWeb({ onClose, onUnlocked }: { onClose: () => void; onUnlocked?:
               <button type="button" className="btn-primary" style={{ marginTop: 14, opacity: 0.55 }} disabled>
                 {ui.webvip.salesSoon}
               </button>
+            ) : !plan || !chosen ? (
+              <button type="button" className="btn-primary" style={{ marginTop: 14, opacity: 0.55 }} disabled>
+                {ui.webvip.pickPlan}
+              </button>
             ) : (
               <button type="button" className="btn-primary" style={{ marginTop: 14 }} onClick={() => (signedIn ? setStep("pay") : setSignIn(true))}>
-                {signedIn ? ui.webvip.buy : `${ui.account.signIn} · ${ui.webvip.buy}`}
+                {ui.webvip.payAmount.replace("{amount}", formatVnd(chosen.payVnd))}
               </button>
             )}
-            <button type="button" className="btn-ghost" style={{ marginTop: 10 }} onClick={onClose}>
-              {ui.paywall.later}
-            </button>
-            <LegalLinks items={["terms", "privacy", "refund", "seller"]} />
+            <p style={{ fontSize: 11.5, color: "var(--muted)", marginTop: 10, lineHeight: 1.5, textAlign: "center" }}>{ui.webvip.terms.replace("{date}", offerEnd)}</p>
+            <LegalLinks items={["terms", "privacy", "refund", "seller", "help"]} />
           </>
         )}
       </div>
@@ -171,6 +192,36 @@ const overlay: React.CSSProperties = {
 const sheet: React.CSSProperties = {
   background: "#fff", color: "var(--text)", width: "100%", maxWidth: 430, borderRadius: "20px 20px 0 0",
   padding: "24px 20px 28px", maxHeight: "94vh", overflowY: "auto",
+};
+/** Thanh 3 bước: Chọn gói → Đăng nhập → Chuyển khoản. */
+function Steps({ labels, current, done }: { labels: string[]; current: number; done: number[] }) {
+  return (
+    <ol style={{ display: "flex", gap: 6, listStyle: "none", padding: 0, margin: "10px 0 0" }}>
+      {labels.map((l, i) => {
+        const n = i + 1;
+        const on = n === current;
+        const ok = n < current || done.includes(n);
+        return (
+          <li key={l} aria-current={on ? "step" : undefined} style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ height: 4, borderRadius: 2, background: on || ok ? "var(--navy)" : "var(--border)" }} />
+            <div style={{ fontSize: 11.5, marginTop: 5, fontWeight: on ? 800 : 600, color: on ? "var(--navy)" : "var(--muted)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+              {ok && !on ? "✓ " : `${n}. `}
+              {l}
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+const radio = (on: boolean): React.CSSProperties => ({
+  width: 20, height: 20, borderRadius: 10, flexShrink: 0,
+  border: on ? "6px solid var(--navy)" : "2px solid var(--border)", background: "#fff",
+});
+const topBtn: React.CSSProperties = {
+  height: 36, borderRadius: 18, border: "1px solid var(--border)", background: "#fff", color: "var(--navy)",
+  padding: "0 12px", fontSize: 14, fontWeight: 700, cursor: "pointer", fontFamily: "inherit",
+  display: "inline-flex", alignItems: "center", justifyContent: "center",
 };
 const planBtn = (on: boolean): React.CSSProperties => ({
   border: on ? "2px solid var(--navy)" : "1px solid var(--border)",

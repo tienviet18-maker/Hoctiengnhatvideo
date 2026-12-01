@@ -1880,3 +1880,9 @@ Còn mở (cần nội dung, không phải lỗi code):
 - `wrangler.toml`: R2 bucket `miraigo-media` (binding `MEDIA`), `/audio/*` đi qua Worker. `worker/index.ts` `audioFile()`: đọc R2, hỗ trợ Range (tua audio, Safari bắt buộc), ETag/304, chặn key lạ và `_manifest.json`. Test mới trong `tests/worker.test.ts`.
 - `scripts/prune-out.mjs` bỏ hẳn out/audio và out/grammar/audio (7.664 + 858 tệp). `scripts/sync-audio-r2.mjs` (`npm run audio:sync`): tải tệp mới/đổi theo md5, xoá tệp thừa, bỏ truyện ẩn, dừng nếu tổng R2 cả tài khoản (các bucket khác + bộ audio này) chạm 9 GB. Bộ audio: 6.872 tệp, ~1,0 GB; cả tài khoản sau khi tải ~2,2 GB.
 - `docs/deploy.md`: thêm bước `npm run audio:sync` trước `wrangler deploy`.
+
+## 2026-12-01 — Claude: làm lại màn mua VIP web
+
+- Việt 01/12 (ảnh màn QR): không có nút quay lại, gói bị chọn sẵn, phải hiện giá cho người mua chọn trước; "thiếu chuyên nghiệp".
+- `Paywall.tsx` (web): nút × đóng ở mọi bước, nút "‹ Quay lại" ở bước chuyển khoản; thanh 3 bước Chọn gói → Đăng nhập → Chuyển khoản; không chọn sẵn gói (nút mờ "Chọn một gói ở trên" tới khi chọn); nút chính ghi số tiền "Thanh toán 749.000đ"; bỏ dòng "Tiết kiệm x%" (trùng với −50%, chỉ giữ một con số giảm giá); ô chọn có vòng radio; điều khoản nhỏ dưới nút; thêm link Trợ giúp & liên hệ. Bước chuyển khoản có dòng tóm tắt gói + số tiền, QR 240px, link Trợ giúp / Hoàn tiền / Người bán.
+- Chuỗi mới `webvip.pickPlan/step1/step2/step3/payAmount/planName` đủ 12 ngôn ngữ. Đã chụp kiểm cỡ iPhone 13.
