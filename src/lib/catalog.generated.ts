@@ -1941,6 +1941,30 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 18,
   "clipStart": 0,
   "clipEnd": 172
+ },
+ {
+  "id": "cooking3min-meatball-soup-with-lots",
+  "youtubeId": "jeNYfsjLiZY",
+  "titles": {
+   "vi": "Nấu ăn 3 phút: Canh thịt viên nhiều củ cải",
+   "en": "3-Minute Cooking: Meatball soup with lots of daikon",
+   "zh-Hans": "三分钟料理：满满萝卜肉丸汤",
+   "zh-Hant": "三分鐘料理：滿滿蘿蔔肉丸湯",
+   "ko": "3분 쿠킹: 무 듬뿍 미트볼국",
+   "tl": "3-Minutong Luto: Sabaw ng bola-bola at labanos",
+   "ne": "३ मिनेट खाना: मुला मासु डल्ला झोल",
+   "id": "Masak 3 Menit: Sup bakso lobak",
+   "pt": "Culinária 3 min: Sopa de almôndega com nabo",
+   "my": "၃ မိနစ် ချက်ပြုတ်: မုန်လာဥ အသားလုံးဟင်းချို",
+   "th": "ทำอาหาร 3 นาที: แกงจืดลูกชิ้นหัวไชเท้า"
+  },
+  "level": "N3",
+  "category": "cooking",
+  "durationSec": 389,
+  "free": false,
+  "lineCount": 130,
+  "clipStart": 0,
+  "clipEnd": 389
  }
 ];
 
