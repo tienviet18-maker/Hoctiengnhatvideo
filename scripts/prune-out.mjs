@@ -24,7 +24,9 @@ let pages = 0;
 const countDir = (d) => (existsSync(d) ? readdirSync(d).length : 0);
 const countAll = (d) => (existsSync(d) ? count(d) : 0);
 let removed = 0;
-for (const d of [join(out, "audio"), join(out, "grammar", "audio")]) {
+// KEEP_AUDIO=1: giữ audio trong out/ (khi R2 chưa tải xong); Worker dùng R2 trước, thiếu thì lấy bản tĩnh
+const audioDirs = process.env.KEEP_AUDIO === "1" ? [] : [join(out, "audio"), join(out, "grammar", "audio")];
+for (const d of audioDirs) {
   removed += countAll(d);
   rmSync(d, { recursive: true, force: true });
 }
