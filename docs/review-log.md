@@ -1868,3 +1868,8 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Mỗi mẫu: cách nối, bí danh, giải thích, lỗi hay gặp, 2 ví dụ furigana + audio TTS (202 file mới, 0 thiếu).
 - Dịch đủ 12 ngôn ngữ, cả 12 đều 857/857 mẫu. zh-Hant chuyển từ zh-Hans bằng bảng cũ cộng OpenCC s2tw để bắt chữ bảng cũ bỏ sót, giữ nguyên chữ Nhật; nhờ vậy sửa luôn 11 dòng N2 còn sót chữ giản thể (丝, 奥, 兰, 瞒, 悦, 松懈, 昼夜).
 - `npm run verify` xanh. out/ còn 19.479 tệp, chỉ dư 21 tệp tới ngưỡng an toàn 19.500 (Cloudflare tối đa 20.000). Bất kỳ nội dung mới nào có file (truyện, video, audio) sẽ làm build đỏ: cần chuyển public/audio sang R2 hoặc nâng Workers Paid trước đợt nội dung tiếp theo.
+## 2026-12-01 — Claude: mở bán VIP web
+
+- Việt 01/12: "Bật lại kiếm tiền thôi". `PRELAUNCH = false` trong `src/lib/firebase-config.ts`: nút mua VIP trong paywall web bật lại (đăng nhập rồi chuyển khoản VietQR qua vimai.jp, SePay). Giá ra mắt 159.000đ / 749.000đ / 1.299.000đ, gạch giá gấp đôi, hạn ra mắt 31/3/2027.
+- Đã kiểm: máy chủ vimai.jp không có cờ chặn riêng cho MiraiGo (`/api/webvip/start` nhận `app: "miraigo"`), Google đã được phép lập chỉ mục từ 30/11 (robots.txt mở, sitemap.xml 200).
+- Còn lại bên vimai.jp: trang sản phẩm MiraiGo vẫn ghi "VIP sắp mở bán" (vimai-ecosystem `src/lib/seed.ts`).
