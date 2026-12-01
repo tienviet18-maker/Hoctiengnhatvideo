@@ -11,8 +11,22 @@ test("VIP còn hiệu lực: chưa thu hồi và chưa hết hạn", () => {
   assert.equal(grantActive({ revoked_at: null, expires_at: "2026-11-26T09:59:59Z" }, now), false);
 });
 
+const audioObj = (size: number, range?: { offset?: number; length?: number; suffix?: number }, body = true) => ({
+  size,
+  httpEtag: '"e1"',
+  range,
+  httpMetadata: { contentType: "audio/mpeg" },
+  body: body ? new Blob(["x".repeat(range?.length ?? size)]).stream() : undefined,
+});
 const env = {
   ASSETS: { fetch: async () => new Response("asset") },
+  MEDIA: {
+    get: async (key: string, o?: { range?: Headers; onlyIf?: Headers }) => {
+      if (key !== "audio/akazukin/001.mp3" && key !== "grammar/audio/ni-atte.mp3") return null;
+      if (o?.onlyIf?.get("if-none-match") === '"e1"') return audioObj(100, undefined, false);
+      return o?.range ? audioObj(100, { offset: 10, length: 20 }) : audioObj(100);
+    },
+  },
   DB: { prepare: () => ({ bind: () => ({ first: async () => null }) }) },
   FIREBASE_PROJECT_ID: "miraigo-vimai",
 };
@@ -59,4 +73,23 @@ test("truyện ẩn: link cũ chuyển sang bản thay hoặc về /books", asyn
   assert.equal(r.headers.get("location"), "https://miraigo.vimai.jp/books");
   assert.equal((await get("/read/a-christmas-carol/__next._tree.txt")).status, 404);
   assert.equal(await (await get("/read/world-akazukin")).text(), "asset");
+});
+
+test("audio đọc từ R2: 200, Range 206, ETag 304, key lạ 404", async () => {
+  const get = (p: string, h: Record<string, string> = {}, method = "GET") =>
+    worker.fetch(new Request(`https://miraigo.vimai.jp${p}`, { headers: h, method }), env as never);
+  let r = await get("/audio/akazukin/001.mp3");
+  assert.equal(r.status, 200);
+  assert.equal(r.headers.get("content-type"), "audio/mpeg");
+  assert.equal(r.headers.get("content-length"), "100");
+  r = await get("/audio/akazukin/001.mp3", { range: "bytes=10-29" });
+  assert.equal(r.status, 206);
+  assert.equal(r.headers.get("content-range"), "bytes 10-29/100");
+  assert.equal(r.headers.get("content-length"), "20");
+  assert.equal((await get("/audio/akazukin/001.mp3", { "if-none-match": '"e1"' })).status, 304);
+  assert.equal((await get("/grammar/audio/ni-atte.mp3")).status, 200);
+  assert.equal((await get("/audio/nope/001.mp3")).status, 404);
+  assert.equal((await get("/audio/_manifest.json")).status, 404);
+  assert.equal((await get("/audio/a%2F..%2F..%2Fx.mp3")).status, 404);
+  assert.equal((await get("/audio/akazukin/001.mp3", {}, "POST")).status, 405);
 });

@@ -12,8 +12,9 @@ binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
 # Các đường này luôn đi qua Worker trước (không trả file tĩnh thẳng).
+# /audio/*, /grammar/audio/*: audio nằm ở R2 (binding MEDIA bên dưới), không có trong out/.
 # /read/*, /watch/*, /paths/*, /drive/*: để Worker trả file prefetch có "$" trong tên (worker/index.ts segmentFile).
-run_worker_first = ["/api/*", "/_locked/*", "/__/*", "/read/*", "/watch/*", "/paths/*", "/drive/*"]
+run_worker_first = ["/audio/*", "/grammar/audio/*", "/api/*", "/_locked/*", "/__/*", "/read/*", "/watch/*", "/paths/*", "/drive/*"]
 
 [vars]
 FIREBASE_PROJECT_ID = "miraigo-vimai"
@@ -23,3 +24,9 @@ FIREBASE_PROJECT_ID = "miraigo-vimai"
 binding = "DB"
 database_name = "vimai-cms"
 database_id = "73aff58e-9876-442c-9816-a2da61f87f1c"
+
+# Audio (public/audio, public/grammar/audio) nằm ở R2 thay vì out/, để bản tĩnh dưới 20.000 tệp.
+# Tải lên: npm run audio:sync (scripts/sync-audio-r2.mjs). Luật Việt 01/12/2026: tổng R2 cả tài khoản dưới 9 GB.
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "miraigo-media"

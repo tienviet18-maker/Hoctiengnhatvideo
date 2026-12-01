@@ -10,6 +10,9 @@
  *   để đăng nhập Google chạy được trên iOS Safari và trình duyệt chặn cookie bên thứ ba.
  * - /read/<id>, /drive/<id> của truyện ẩn (content/hidden-stories.json): trang đã bị bỏ khỏi out/ để giữ dưới
  *   giới hạn 20.000 tệp; chuyển 301 sang bản thay, hoặc về /books nếu truyện không có bản thay.
+ * - /audio/*, /grammar/audio/*: audio nằm ở R2 (bucket miraigo-media, binding MEDIA, key = đường dẫn bỏ "/"),
+ *   không nằm trong out/, để giữ bản tĩnh dưới 20.000 tệp. Tải lên bằng scripts/sync-audio-r2.mjs
+ *   (luật Việt 01/12/2026: tổng R2 cả tài khoản dưới 9 GB).
  * Còn lại: file tĩnh.
  */
 import { HIDDEN_STORIES } from "./hidden.generated.ts";
@@ -19,8 +22,20 @@ interface D1Like {
   prepare(sql: string): { bind(...values: unknown[]): { first<T>(): Promise<T | null> } };
 }
 
+interface R2ObjectLike {
+  size: number;
+  httpEtag: string;
+  range?: { offset?: number; length?: number; suffix?: number };
+  httpMetadata?: { contentType?: string };
+  body?: ReadableStream;
+}
+export interface R2Like {
+  get(key: string, options?: { range?: Headers; onlyIf?: Headers }): Promise<R2ObjectLike | null>;
+}
+
 export interface Env {
   ASSETS: { fetch(req: Request | string): Promise<Response> };
+  MEDIA: R2Like;
   DB: D1Like;
   FIREBASE_PROJECT_ID: string;
 }
@@ -110,6 +125,45 @@ export function hiddenRedirect(url: URL): Response | null {
   return new Response("Not found", { status: 404 });
 }
 
+const AUDIO_KEY_RE = /^(audio|grammar\/audio)(\/[a-z0-9][a-z0-9._-]*)+\.mp3$/i;
+
+/** Đường audio nằm ở R2 (cùng danh sách với scripts/sync-audio-r2.mjs). */
+export const isMediaPath = (path: string) => path.startsWith("/audio/") || path.startsWith("/grammar/audio/");
+
+/** /audio/... và /grammar/audio/...: đọc từ R2, hỗ trợ Range (trình duyệt tua audio) và If-None-Match. */
+export async function audioFile(req: Request, env: Env, path: string): Promise<Response> {
+  if (req.method !== "GET" && req.method !== "HEAD") return new Response("Method not allowed", { status: 405 });
+  let key: string;
+  try {
+    key = decodeURIComponent(path.slice(1));
+  } catch {
+    return new Response("Not found", { status: 404 });
+  }
+  if (!AUDIO_KEY_RE.test(key) || key.includes("..")) return new Response("Not found", { status: 404 });
+  const wantsRange = req.headers.has("range");
+  const obj = await env.MEDIA.get(key, { range: wantsRange ? req.headers : undefined, onlyIf: req.headers });
+  if (!obj) return new Response("Not found", { status: 404 });
+  const headers = new Headers({
+    "content-type": obj.httpMetadata?.contentType || "audio/mpeg",
+    etag: obj.httpEtag,
+    "accept-ranges": "bytes",
+    "cache-control": "public, max-age=604800",
+  });
+  // onlyIf không khớp (ETag trùng): R2 trả object không có body
+  if (!obj.body) return new Response(null, { status: 304, headers });
+  let status = 200;
+  let length = obj.size;
+  if (wantsRange && obj.range) {
+    const r = obj.range;
+    const offset = r.suffix !== undefined ? Math.max(0, obj.size - r.suffix) : (r.offset ?? 0);
+    length = r.suffix !== undefined ? obj.size - offset : (r.length ?? obj.size - offset);
+    headers.set("content-range", `bytes ${offset}-${offset + length - 1}/${obj.size}`);
+    status = 206;
+  }
+  headers.set("content-length", String(length));
+  return new Response(req.method === "HEAD" ? null : obj.body, { status, headers });
+}
+
 const worker = {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -121,6 +175,7 @@ const worker = {
       if (req.method !== "GET") return json({ error: "method" }, 405);
       return lockedContent(req, env, m[1], m[2]);
     }
+    if (isMediaPath(path)) return audioFile(req, env, path);
     if (path.startsWith("/api/")) return json({ error: "not_found" }, 404);
     const moved = hiddenRedirect(url);
     if (moved) return moved;

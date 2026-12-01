@@ -1873,3 +1873,10 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Việt 01/12: "Bật lại kiếm tiền thôi". `PRELAUNCH = false` trong `src/lib/firebase-config.ts`: nút mua VIP trong paywall web bật lại (đăng nhập rồi chuyển khoản VietQR qua vimai.jp, SePay). Giá ra mắt 159.000đ / 749.000đ / 1.299.000đ, gạch giá gấp đôi, hạn ra mắt 31/3/2027.
 - Đã kiểm: máy chủ vimai.jp không có cờ chặn riêng cho MiraiGo (`/api/webvip/start` nhận `app: "miraigo"`), Google đã được phép lập chỉ mục từ 30/11 (robots.txt mở, sitemap.xml 200).
 - Còn lại bên vimai.jp: trang sản phẩm MiraiGo vẫn ghi "VIP sắp mở bán" (vimai-ecosystem `src/lib/seed.ts`).
+
+## 2026-12-01 — Claude: chuyển audio truyện sang R2
+
+- Việt 01/12 chọn R2 (miễn phí 10 GB), luật: dùng dưới 9 GB. Bản dựng đang 19.486/19.500 tệp, không còn chỗ cho nội dung mới.
+- `wrangler.toml`: R2 bucket `miraigo-media` (binding `MEDIA`), `/audio/*` đi qua Worker. `worker/index.ts` `audioFile()`: đọc R2, hỗ trợ Range (tua audio, Safari bắt buộc), ETag/304, chặn key lạ và `_manifest.json`. Test mới trong `tests/worker.test.ts`.
+- `scripts/prune-out.mjs` bỏ hẳn out/audio và out/grammar/audio (7.664 + 858 tệp). `scripts/sync-audio-r2.mjs` (`npm run audio:sync`): tải tệp mới/đổi theo md5, xoá tệp thừa, bỏ truyện ẩn, dừng nếu tổng R2 cả tài khoản (các bucket khác + bộ audio này) chạm 9 GB. Bộ audio: 6.872 tệp, ~1,0 GB; cả tài khoản sau khi tải ~2,2 GB.
+- `docs/deploy.md`: thêm bước `npm run audio:sync` trước `wrangler deploy`.

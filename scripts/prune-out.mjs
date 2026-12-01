@@ -1,14 +1,13 @@
 /**
  * Chạy sau gen-locked (postbuild). Cloudflare Workers gói miễn phí chỉ nhận tối đa
  * 20.000 tệp tĩnh mỗi lần deploy, nên:
- *  1. Bỏ audio của các truyện đã ẩn (content/hidden-stories.json) khỏi out/audio/.
- *     Truyện ẩn đã có bản v2 thay thế; link cũ vẫn mở được chữ, chỉ không còn audio.
+ *  1. Bỏ hẳn out/audio/ và out/grammar/audio/: audio nằm ở R2 (Worker phục vụ /audio/*, tải lên bằng
+ *     scripts/sync-audio-r2.mjs, bỏ qua truyện ẩn).
  *  2. Bỏ trang /read/<id> và /drive/<id> của truyện ẩn (mỗi truyện ~10 tệp html + prefetch).
  *     Worker chuyển link cũ sang bản thay thế (worker/hidden.generated.ts, ghi lại ở đây
  *     mỗi lần build cho khớp content/hidden-stories.json), hoặc về /books nếu không có bản thay.
  *  3. Đếm tổng số tệp trong out/ và dừng build nếu vượt ngưỡng an toàn, để lỗi hiện
  *     ngay ở bước build thay vì lúc wrangler deploy.
- * Hướng lâu dài: chuyển public/audio sang R2 (xem docs/engineering-standard.md).
  */
 import { existsSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -21,13 +20,15 @@ const SAFE = 19500;
 
 const hidden = JSON.parse(readFileSync(join(root, "content", "hidden-stories.json"), "utf8"));
 const ids = Object.keys(hidden).filter((id) => !id.startsWith("_"));
-let removed = 0;
 let pages = 0;
 const countDir = (d) => (existsSync(d) ? readdirSync(d).length : 0);
+const countAll = (d) => (existsSync(d) ? count(d) : 0);
+let removed = 0;
+for (const d of [join(out, "audio"), join(out, "grammar", "audio")]) {
+  removed += countAll(d);
+  rmSync(d, { recursive: true, force: true });
+}
 for (const id of ids) {
-  const dir = join(out, "audio", id);
-  removed += countDir(dir);
-  rmSync(dir, { recursive: true, force: true });
   for (const section of ["read", "drive"]) {
     const base = join(out, section, id);
     pages += countDir(base);
@@ -42,16 +43,16 @@ for (const id of ids) {
 }
 writeFileSync(join(root, "worker", "hidden.generated.ts"), renderHidden(hidden));
 
-const count = (d) => {
+function count(d) {
   let n = 0;
   for (const name of readdirSync(d)) {
     const p = join(d, name);
     n += statSync(p).isDirectory() ? count(p) : 1;
   }
   return n;
-};
+}
 const total = count(out);
-console.log(`prune-out: bỏ ${removed} tệp audio + ${pages} tệp trang của ${ids.length} truyện ẩn; out/ còn ${total} tệp (giới hạn ${LIMIT})`);
+console.log(`prune-out: bỏ ${removed} tệp audio (nằm ở R2) + ${pages} tệp trang của ${ids.length} truyện ẩn; out/ còn ${total} tệp (giới hạn ${LIMIT})`);
 if (total > SAFE) {
   console.error(`prune-out: ${total} tệp vượt ngưỡng an toàn ${SAFE}; Cloudflare sẽ từ chối deploy khi quá ${LIMIT}.`);
   process.exit(1);
