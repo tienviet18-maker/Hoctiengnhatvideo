@@ -134,7 +134,7 @@ def main():
                 en = round(st + min(12, 1.5 + 0.2 * len(ja)), 2)
             kept.append(dict(start=st, end=en, ja=ja,
                              translations={x: al["translations"][x].strip() for x in LANGS},
-                             grammarNote={x: al["grammarNote"][x].strip() for x in LANGS}, _vocab=al.get("vocab", []),
+                             grammarNote=({x: al["grammarNote"][x].strip() for x in LANGS} if al.get("grammarNote") else None), _vocab=al.get("vocab", []),
                              _readings=al.get("readings", [])))
         for run in ([kept] if d.get("episode") and kept else split_rules(kept)):
             F = furigana([l["ja"] for l in run])
@@ -158,8 +158,10 @@ def main():
                             tail = surf[len(g["surface"]):]  # okurigana: 引き -> 引(ひ)き
                             if not KANJI.search(tail) and r.endswith(k2h(tail)): g["reading"] = r[: len(r) - len(tail)]
                     if not g["reading"]: g["reading"] = "?"
-                lines.append(dict(start=l["start"], end=l["end"], ja=l["ja"], furigana=f["furigana"], romaji=romaji(f["romaji"]),
-                                  translations=l["translations"], grammarNote=l["grammarNote"], vocab=voc))
+                ln = dict(start=l["start"], end=l["end"], ja=l["ja"], furigana=f["furigana"], romaji=romaji(f["romaji"]),
+                          translations=l["translations"], vocab=voc)
+                if l["grammarNote"]: ln["grammarNote"] = l["grammarNote"]  # câu đệm ngắn có thể không có giải thích
+                lines.append(ln)
             if any(g["reading"] == "?" for l in lines for g in l["furigana"]):
                 print("  skip run: kanji without reading"); continue
             base = f"{series}-{slug(c['titles']['en'].split(':')[-1])}"
