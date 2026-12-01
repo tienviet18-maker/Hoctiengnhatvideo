@@ -1861,3 +1861,9 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Dịch đủ 12 ngôn ngữ, cả 12 đều 655/655 mẫu. zh-Hant chuyển từ zh-Hans, giữ nguyên chữ Nhật trong câu ví dụ và chọn từ Đài Loan, rồi tự rà.
 - `npm run verify` xanh.
 - Sau khi gộp PR #166 (bỏ trang read/drive của truyện ẩn), bản build có N2 vẫn nằm dưới ngưỡng an toàn 19.500 tệp.
+
+## 2026-12-01 — Claude: mở bán VIP web
+
+- Việt 01/12: "Bật lại kiếm tiền thôi". `PRELAUNCH = false` trong `src/lib/firebase-config.ts`: nút mua VIP trong paywall web bật lại (đăng nhập rồi chuyển khoản VietQR qua vimai.jp, SePay). Giá ra mắt 159.000đ / 749.000đ / 1.299.000đ, gạch giá gấp đôi, hạn ra mắt 31/3/2027.
+- Đã kiểm: máy chủ vimai.jp không có cờ chặn riêng cho MiraiGo (`/api/webvip/start` nhận `app: "miraigo"`), Google đã được phép lập chỉ mục từ 30/11 (robots.txt mở, sitemap.xml 200).
+- Còn lại bên vimai.jp: trang sản phẩm MiraiGo vẫn ghi "VIP sắp mở bán" (vimai-ecosystem `src/lib/seed.ts`).

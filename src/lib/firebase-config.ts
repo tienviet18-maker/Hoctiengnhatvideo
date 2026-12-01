@@ -19,11 +19,11 @@ export const WEBVIP_API = "https://vimai.jp";
 export const WEBVIP_APP = "miraigo";
 
 /**
- * Chưa mở bán (Việt 27/11: "data còn quá mỏng, không thể tung ra thị trường"): tắt nút mua VIP trên web.
- * Mở bán: đổi PRELAUNCH = false rồi deploy lại, và cập nhật trang MiraiGo trên vimai.jp
+ * Bán VIP web. Việt 27/11 tạm tắt ("data còn quá mỏng"); Việt 01/12/2026 bật lại kiếm tiền.
+ * true = tắt nút mua VIP trên web. Đổi lại: đổi PRELAUNCH = false rồi deploy lại, và cập nhật trang MiraiGo trên vimai.jp
  * (vimai-ecosystem: src/lib/seed.ts, src/content/i18n/*.json, D1) cho khớp.
  */
-export const PRELAUNCH = true;
+export const PRELAUNCH = false;
 
 /**
  * Cho máy tìm kiếm lập chỉ mục (Việt bật 30/11/2026, tách khỏi PRELAUNCH): app dùng được, chỉ chưa
