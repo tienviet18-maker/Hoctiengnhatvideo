@@ -49,7 +49,7 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
         if (!s.reading && last && !last.reading) last.surface += s.surface; else segs.push({ ...s });
       }
       const p = PUNCT[t.surface_form];
-      if (p) { words.push({ p }); continue; }
+      if (p) { words.push({ p, open: t.surface_form === "「" }); continue; }
       let pron = t.pronunciation && t.pronunciation !== "*" ? t.pronunciation : rd;
       if (/[A-Za-z0-9]/.test(t.surface_form)) pron = t.surface_form;
       const prevPos = words.length && !words[words.length-1].p ? words[words.length-1].pos : null;
@@ -58,6 +58,7 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
     }
     let rom = "";
     for (const w of words) {
+      if (w.p && w.open) { rom += w.p; continue; }  // 「 mở ngoặc: dính vào từ sau
       if (w.p) { rom = rom.replace(/ $/, "") + w.p + " "; continue; }
       if (w.j) rom = rom.replace(/ $/, "") + w.r + " "; else rom += w.r + " ";
     }

@@ -42,22 +42,6 @@ export interface StoryIndexItem {
 
 export const VIDEO_INDEX: VideoIndexItem[] = [
  {
-  "id": "teppei-genki-01",
-  "youtubeId": "drTGtJEvRCA",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1: How Are You?",
-   "vi": "Podcast cho người mới học #1: Bạn có khỏe không?"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 235,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 23,
-  "clipEnd": 71
- },
- {
   "id": "akane-directions",
   "youtubeId": "Ev2X87SCcHc",
   "titles": {
@@ -152,22 +136,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 9,
   "clipEnd": 233
- },
- {
-  "id": "teppei-dont-worry",
-  "youtubeId": "56oAploHxfU",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1589: Don't Worry About Mistakes",
-   "vi": "Podcast cho người mới học #1589: Đến Nhật đừng lo, sai cũng không sao"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 241,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 37,
-  "clipEnd": 188
  },
  {
   "id": "teppei-hotel-japanese",
@@ -2021,31 +1989,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 389
  },
  {
-  "id": "shun-taking-taxis-in-japan",
-  "youtubeId": "9nmHbGCVURE",
-  "titles": {
-   "vi": "Shun: Đi taxi ở Nhật",
-   "en": "Shun: Taking Taxis in Japan",
-   "zh-Hans": "Shun：在日本坐出租车",
-   "zh-Hant": "Shun：在日本坐出租車",
-   "ko": "Shun: 일본에서 택시 타기",
-   "tl": "Shun: Pagsakay ng taxi sa Japan",
-   "ne": "Shun: जापानमा ट्याक्सी चढ्ने",
-   "id": "Shun: Naik taksi di Jepang",
-   "pt": "Shun: Andar de táxi no Japão",
-   "my": "Shun: ဂျပန်မှာ တက္ကစီ စီးခြင်း",
-   "th": "Shun: นั่งแท็กซี่ที่ญี่ปุ่น"
-  },
-  "level": "N5",
-  "category": "conversation",
-  "durationSec": 826,
-  "free": false,
-  "lineCount": 82,
-  "episode": true,
-  "clipStart": 0,
-  "clipEnd": 826
- },
- {
   "id": "cooking3min-stir-fried-beef-konnyaku",
   "youtubeId": "u8Qwq_wRlSI",
   "titles": {
@@ -2094,6 +2037,81 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 200
+ },
+ {
+  "id": "teppei-coming-to-japan-dont",
+  "youtubeId": "56oAploHxfU",
+  "titles": {
+   "vi": "Teppei: Đến Nhật đừng lo, nói sai cũng không sao",
+   "en": "Teppei: Coming to Japan? Don't Worry About Mistakes",
+   "zh-Hans": "Teppei：来日本别担心，说错也没关系",
+   "zh-Hant": "Teppei：來日本別擔心，說錯也沒關係",
+   "ko": "Teppei: 일본에 와도 걱정 마세요, 틀려도 괜찮아요",
+   "tl": "Teppei: Pupunta sa Japan? Huwag mag-alala sa mali",
+   "ne": "Teppei: जापान आउँदा चिन्ता नगर्नुहोस्, गल्ती भए पनि ठिक छ",
+   "id": "Teppei: Ke Jepang? Jangan khawatir salah",
+   "pt": "Teppei: Vem ao Japão? Não se preocupe em errar",
+   "my": "Teppei: ဂျပန်ကို လာရင် မပူပါနဲ့၊ မှားလည်း ရတယ်",
+   "th": "Teppei: มาญี่ปุ่นไม่ต้องกังวล พูดผิดก็ไม่เป็นไร"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 245,
+  "free": true,
+  "lineCount": 52,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 245
+ },
+ {
+  "id": "teppei-how-are-you-names",
+  "youtubeId": "drTGtJEvRCA",
+  "titles": {
+   "vi": "Teppei: Bạn có khỏe không? Tên, quốc tịch",
+   "en": "Teppei: How Are You? Names and Nationalities",
+   "zh-Hans": "Teppei：你好吗？名字和国籍",
+   "zh-Hant": "Teppei：你好嗎？名字和國籍",
+   "ko": "Teppei: 잘 지내요? 이름과 국적",
+   "tl": "Teppei: Kumusta ka? Pangalan at nasyonalidad",
+   "ne": "Teppei: सन्चै हुनुहुन्छ? नाम र राष्ट्रियता",
+   "id": "Teppei: Apa kabar? Nama dan kewarganegaraan",
+   "pt": "Teppei: Tudo bem? Nomes e nacionalidades",
+   "my": "Teppei: နေကောင်းလား။ နာမည်နဲ့ နိုင်ငံသား",
+   "th": "Teppei: สบายดีไหม? ชื่อและสัญชาติ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 235,
+  "free": true,
+  "lineCount": 38,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 235
+ },
+ {
+  "id": "shun-taking-taxis-in-japan",
+  "youtubeId": "9nmHbGCVURE",
+  "titles": {
+   "vi": "Shun: Đi taxi ở Nhật",
+   "en": "Shun: Taking Taxis in Japan",
+   "zh-Hans": "Shun：在日本坐出租车",
+   "zh-Hant": "Shun：在日本坐出租車",
+   "ko": "Shun: 일본에서 택시 타기",
+   "tl": "Shun: Pagsakay ng taxi sa Japan",
+   "ne": "Shun: जापानमा ट्याक्सी चढ्ने",
+   "id": "Shun: Naik taksi di Jepang",
+   "pt": "Shun: Andar de táxi no Japão",
+   "my": "Shun: ဂျပန်မှာ တက္ကစီ စီးခြင်း",
+   "th": "Shun: นั่งแท็กซี่ที่ญี่ปุ่น"
+  },
+  "level": "N5",
+  "category": "conversation",
+  "durationSec": 826,
+  "free": false,
+  "lineCount": 82,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 826
  },
  {
   "id": "teppei-choosing-study-resources",
@@ -19379,7 +19397,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-grammar-balance": "teppei-about-grammar",
   "teppei-one-method": "teppei-choosing-study-resources",
   "teppei-what-time": "teppei-what-time-is-it",
-  "teppei-study-how-long": "teppei-how-long-have-you"
+  "teppei-study-how-long": "teppei-how-long-have-you",
+  "teppei-dont-worry": "teppei-coming-to-japan-dont",
+  "teppei-genki-01": "teppei-how-are-you-names"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */

@@ -40,14 +40,12 @@ import bcMukashiHanasaka from "../../content/stories/mukashi-hanasaka.json";
 import bcMukashiKintaro from "../../content/stories/mukashi-kintaro.json";
 import bcMukashiKasajizo from "../../content/stories/mukashi-kasajizo.json";
 // --- hết kệ B/C: import ---
-import video1 from "../../content/videos/teppei-genki-01.json";
 import video3 from "../../content/videos/akane-directions.json";
 import video5 from "../../content/videos/akane-self-intro.json";
 import video6 from "../../content/videos/teppei-cold-gym.json";
 import video7 from "../../content/videos/teppei-slept-well.json";
 import video8 from "../../content/videos/teppei-cinema-tickets.json";
 import video9 from "../../content/videos/teppei-cinema-day.json";
-import video10 from "../../content/videos/teppei-dont-worry.json";
 import video11 from "../../content/videos/teppei-hotel-japanese.json";
 import video12 from "../../content/videos/teppei-restaurant-japanese.json";
 import video13 from "../../content/videos/teppei-supermarket-japanese.json";
@@ -153,12 +151,14 @@ import video121 from "../../content/videos/teded-why-its-so-hard.json";
 import video122 from "../../content/videos/peppa-shopping-full-episode.json";
 import video123 from "../../content/videos/annnews-autumn-leaves-reach-tokyo.json";
 import video124 from "../../content/videos/cooking3min-meatball-soup-with-lots.json";
-import video125 from "../../content/videos/shun-taking-taxis-in-japan.json";
 import video126 from "../../content/videos/cooking3min-stir-fried-beef-konnyaku.json";
 import video127 from "../../content/videos/teppei-about-grammar.json";
-import video128 from "../../content/videos/teppei-choosing-study-resources.json";
-import video129 from "../../content/videos/teppei-what-time-is-it.json";
-import video130 from "../../content/videos/teppei-how-long-have-you.json";
+import video131 from "../../content/videos/teppei-coming-to-japan-dont.json";
+import video132 from "../../content/videos/teppei-how-are-you-names.json";
+import video133 from "../../content/videos/shun-taking-taxis-in-japan.json";
+import video134 from "../../content/videos/teppei-choosing-study-resources.json";
+import video135 from "../../content/videos/teppei-what-time-is-it.json";
+import video136 from "../../content/videos/teppei-how-long-have-you.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -918,14 +918,12 @@ import v2LifeToho4 from "../../content/stories/life-toho-4.json";
 // --- hết kệ S sách nổi tiếng: import ---
 
 export const VIDEOS: VideoContent[] = [
-  video1 as unknown as VideoContent,
   video3 as unknown as VideoContent,
   video5 as unknown as VideoContent,
   video6 as unknown as VideoContent,
   video7 as unknown as VideoContent,
   video8 as unknown as VideoContent,
   video9 as unknown as VideoContent,
-  video10 as unknown as VideoContent,
   video11 as unknown as VideoContent,
   video12 as unknown as VideoContent,
   video13 as unknown as VideoContent,
@@ -1031,12 +1029,14 @@ export const VIDEOS: VideoContent[] = [
   video122 as unknown as VideoContent,
   video123 as unknown as VideoContent,
   video124 as unknown as VideoContent,
-  video125 as unknown as VideoContent,
   video126 as unknown as VideoContent,
   video127 as unknown as VideoContent,
-  video128 as unknown as VideoContent,
-  video129 as unknown as VideoContent,
-  video130 as unknown as VideoContent,
+  video131 as unknown as VideoContent,
+  video132 as unknown as VideoContent,
+  video133 as unknown as VideoContent,
+  video134 as unknown as VideoContent,
+  video135 as unknown as VideoContent,
+  video136 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
