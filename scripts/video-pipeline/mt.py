@@ -22,10 +22,19 @@ MODEL = os.path.expanduser(os.environ.get("MT_MODEL", "~/ytsub-test/nllb-1.3b-ct
 LANGS = ["vi", "en", "zh-Hans", "zh-Hant", "ko", "tl", "ne", "id", "pt", "my", "th"]
 NLLB = {"vi": "vie_Latn", "en": "eng_Latn", "zh-Hans": "zho_Hans", "ko": "kor_Hang", "tl": "tgl_Latn",
         "ne": "npi_Deva", "id": "ind_Latn", "pt": "por_Latn", "my": "mya_Mymr", "th": "tha_Thai"}
+FLAG = float(os.environ.get("MT_FLAG", "0.45"))  # dưới ngưỡng này em (Claude) phải xem lại
 LNUM = {"N5": 5, "N4": 4, "N3": 3, "N2": 2, "N1": 1}
 
-tr = ctranslate2.Translator(MODEL, device="cpu", compute_type="int8", inter_threads=1, intra_threads=os.cpu_count() or 4)
-sp = spm.SentencePieceProcessor(model_file=os.path.join(MODEL, "sentencepiece.bpe.model"))
+class _Lazy:
+    """Chỉ nạp mô hình dịch khi thật sự cần (chế độ --draft / --hand không cần)."""
+    def __init__(self, make): self._make, self._o = make, None
+    def __getattr__(self, k):
+        if self._o is None: self._o = self._make()
+        return getattr(self._o, k)
+
+
+tr = _Lazy(lambda: ctranslate2.Translator(MODEL, device="cpu", compute_type="int8", inter_threads=1, intra_threads=os.cpu_count() or 4))
+sp = _Lazy(lambda: spm.SentencePieceProcessor(model_file=os.path.join(MODEL, "sentencepiece.bpe.model")))
 s2t = OpenCC("s2t")
 
 
@@ -62,6 +71,47 @@ def _tr(texts, lang, src_lang="jpn_Jpan"):
     res = tr.translate_batch(src, target_prefix=[[NLLB[lang]]] * len(src), beam_size=4, max_batch_size=32,
                              repetition_penalty=1.2, no_repeat_ngram_size=4, max_decoding_length=160)
     return [re.sub(r"\s*⁇\s*", " ", sp.decode(r.hypotheses[0][1:])).strip().lstrip(",，、 ") for r in res]
+
+
+def chrf(hyp, ref, n=6, beta=2.0):
+    """Độ giống nhau theo n-gram ký tự (chrF), 0–1."""
+    h, r = re.sub(r"\s+", " ", hyp.lower()).strip(), re.sub(r"\s+", " ", ref.lower()).strip()
+    ps, rs = [], []
+    for k in range(1, n + 1):
+        hg = {}; rg = {}
+        for i in range(len(h) - k + 1): hg[h[i:i + k]] = hg.get(h[i:i + k], 0) + 1
+        for i in range(len(r) - k + 1): rg[r[i:i + k]] = rg.get(r[i:i + k], 0) + 1
+        if not hg or not rg:
+            continue
+        m = sum(min(c, rg.get(g, 0)) for g, c in hg.items())
+        ps.append(m / sum(hg.values())); rs.append(m / sum(rg.values()))
+    if not ps:
+        return 0.0
+    P, R = sum(ps) / len(ps), sum(rs) / len(rs)
+    return 0.0 if P + R == 0 else (1 + beta ** 2) * P * R / (beta ** 2 * P + R)
+
+
+def safe_from_en(ens, lang, nh=4):
+    """Dịch câu tiếng Anh đã duyệt sang `lang`, sinh vài phương án, dịch ngược về tiếng Anh và chọn phương án
+    giữ nghĩa sát nhất. Trả về (bản dịch, điểm 0–1, bản dịch ngược)."""
+    if not ens:
+        return []
+    src = [sp.encode(t, out_type=str) + ["</s>", "eng_Latn"] for t in ens]
+    res = tr.translate_batch(src, target_prefix=[[NLLB[lang]]] * len(src), beam_size=max(5, nh), num_hypotheses=nh,
+                             max_batch_size=16, repetition_penalty=1.2, no_repeat_ngram_size=4, max_decoding_length=160)
+    split_ver = translate(ens, lang, "eng_Latn")
+    cands = []
+    for k, r in enumerate(res):
+        cs = [re.sub(r"\s*⁇\s*", " ", sp.decode(h[1:])).strip().lstrip(",，、 ") for h in r.hypotheses]
+        cands.append(list(dict.fromkeys([split_ver[k]] + cs)))
+    flat = [(k, c) for k, cs in enumerate(cands) for c in cs]
+    back = _tr([c for _, c in flat], "en", NLLB[lang])
+    best = [("", -1.0, "")] * len(ens)
+    for (k, c), b in zip(flat, back):
+        sc = chrf(b, ens[k])
+        if sc > best[k][1]:
+            best[k] = (c, sc, b)
+    return best
 
 
 # --- Sổ ngữ pháp: id -> regex, và nội dung 11 ngôn ngữ
@@ -221,7 +271,7 @@ def table(vid):
             continue
         a = r.get("asr", "")
         a = "" if a.replace(" ", "") == l["ja"].replace(" ", "") else f"\t|asr {a[:60]}"
-        print(f"{l['i']}\t{l['ja']}{a}\t|vi {l['translations']['vi']}\t|en {l['translations']['en']}\t|g {','.join(l.get('g', []))}")
+        print(f"{l['i']}\t{round(r['start'])}s\t{l['ja']}{a}\t|g {','.join(l.get('g', []))}")
 
 
 def apply(vid, fixes):
@@ -233,7 +283,7 @@ def apply(vid, fixes):
     A = json.load(open(ap, encoding="utf-8")); c = A["clips"]["0"]
     level = raw.get("level", "N4")
     by = {l["i"]: l for l in c["lines"]}
-    gset, changed = {}, set()
+    gset, changed, over = {}, set(), {}
     for row in open(fixes, encoding="utf-8"):
         f = row.rstrip("\n").split("\t")
         if not f[0] or f[0].startswith("#"):
@@ -245,6 +295,8 @@ def apply(vid, fixes):
             by[i] = {"i": i, "keep": False}; continue
         if f[1] == "g":
             gset[i] = [x for x in (f[2] if len(f) > 2 else "").split(",") if x in GB]; continue
+        if f[1].startswith("L:"):  # Claude sửa thẳng một ngôn ngữ: `i L:th <bản dịch>`
+            over[(i, f[1][2:])] = f[2]; continue
         if f[1] == "n":  # giải thích riêng do Claude viết (vi, en); 9 ngôn ngữ kia dịch từ en
             l["note"] = {"vi": f[2], "en": f[3]}; continue
         if f[1] == "+":
@@ -258,7 +310,15 @@ def apply(vid, fixes):
     kept = [l for l in c["lines"] if l["keep"]]
     TK = tokenize([l["ja"] for l in kept])
     ens = [l["translations"]["en"] for l in kept]
-    T = {x: translate(ens, x, "eng_Latn") for x in NLLB if x not in ("vi", "en")}
+    T, flags = {}, []
+    for x in NLLB:
+        if x in ("vi", "en"):
+            continue
+        B = safe_from_en(ens, x)
+        T[x] = [b[0] for b in B]
+        for j, b in enumerate(B):
+            if b[1] < FLAG:
+                flags.append((kept[j]["i"], x, b[1], ens[j], b[0], b[2]))
     T["zh-Hant"] = [s2t.convert(s) for s in T["zh-Hans"]]
     tt = {x: translate([c["titles"]["en"].split(":", 1)[-1].strip()], x, "eng_Latn")[0] for x in T if x != "zh-Hant"}
     tt["zh-Hant"] = s2t.convert(tt["zh-Hans"])
@@ -267,7 +327,9 @@ def apply(vid, fixes):
         c["titles"][x] = f"{ch}: {tt[x]}"
     for j, l in enumerate(kept):
         for x in T:
-            l["translations"][x] = T[x][j]
+            l["translations"][x] = over.get((l["i"], x), T[x][j])
+            if x == "zh-Hant" and (l["i"], "zh-Hans") in over and (l["i"], x) not in over:
+                l["translations"][x] = s2t.convert(over[(l["i"], "zh-Hans")])
         if l["i"] in changed or l["i"] in gset or "g" not in l:
             l["vocab"] = vocab(TK[j][1], level)
             l["g"] = gset.get(l["i"], note(l["ja"], level, TK[j][0]))
@@ -281,12 +343,107 @@ def apply(vid, fixes):
         g = l.get("grammarNote") or {}
         mine = {"vi": l["note"]["vi"], "en": l["note"]["en"], **{x: NT[x][j] for x in NT}}
         l["grammarNote"] = {x: (mine[x] + (" " + g[x] if g.get(x) else "")) for x in LANGS}
+    fp = os.path.join(HERE, "review", f"{vid}.flags.tsv")
+    os.makedirs(os.path.dirname(fp), exist_ok=True)
+    with open(fp, "w", encoding="utf-8") as fo:
+        fo.write("# i\tlang\tđiểm\ten đã duyệt\tbản dịch máy\tdịch ngược\n")
+        for fl in sorted(flags, key=lambda z: z[2]):
+            if (fl[0], fl[1]) not in over:
+                fo.write(f"{fl[0]}\t{fl[1]}\t{fl[2]:.2f}\t{fl[3]}\t{fl[4]}\t{fl[5]}\n")
+    print(f"  flagged {len([f for f in flags if (f[0], f[1]) not in over])} line×lang (< {FLAG}) -> {fp}")
     A["reviewed"] = "claude: ja/vi/en + grammar tags; 9 langs NLLB from reviewed en"
     json.dump(A, open(ap, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{vid}: applied, {len(kept)} lines, {len(changed)} ja fixes")
 
 
-if sys.argv[1] == "--table":
+HAND = ["vi", "en", "zh-Hans", "ko", "tl", "ne", "id", "pt", "my", "th"]  # zh-Hant đổi từ zh-Hans
+
+
+def draft(vid):
+    """Nháp không dịch máy: ja (Whisper), mẫu ngữ pháp tự gắn, từ vựng. Bản dịch để trống cho Claude viết."""
+    raw = json.load(open(os.path.join(HERE, "raw", f"{vid}.json"), encoding="utf-8"))
+    level = raw.get("level", "N4"); L = raw["lines"]
+    lines = []
+    for i, l in enumerate(L):
+        t = l["text"].strip()
+        bad = l.get("agree", 1) < 0.5 or len(re.sub(r"[\s、。！？!?…]", "", t)) < 2 or "♪" in t
+        lines.append({"i": i, "keep": False} if bad else {"i": i, "keep": True, "ja": t, "translations": {x: "" for x in LANGS}, "vocab": [], "readings": []})
+    kept = [l for l in lines if l["keep"]]
+    TK = tokenize([l["ja"] for l in kept])
+    for j, l in enumerate(kept):
+        l["g"] = note(l["ja"], level, TK[j][0]); l["vocab"] = vocab(TK[j][1], level)
+    raw["clips"] = [list(range(len(L)))]; raw["episode"] = True
+    json.dump(raw, open(os.path.join(HERE, "raw", f"{vid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"clips": {"0": {"titles": {x: "" for x in LANGS}, "lines": lines}}, "episode": True, "usage": [{"model": "claude (hand) + machine draft"}]},
+              open(os.path.join(HERE, "raw", f"{vid}.ann.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{vid}: draft {len(kept)}/{len(L)} lines")
+
+
+def hand(vid, fixes):
+    """Claude viết tay bản dịch 11 ngôn ngữ (TAB):
+    `title vi en zh-Hans ko tl ne id pt my th` | `i T ja vi en zh-Hans ko tl ne id pt my th` ('=' giữ ja)
+    | `i x` bỏ | `i g id1,id2` mẫu ngữ pháp | `i N <giải thích 10 cột như T, không có ja>`.
+    Dòng giữ lại mà thiếu ngôn ngữ nào -> lỗi, không đưa bản máy lên."""
+    raw = json.load(open(os.path.join(HERE, "raw", f"{vid}.json"), encoding="utf-8"))
+    ap = os.path.join(HERE, "raw", f"{vid}.ann.json")
+    A = json.load(open(ap, encoding="utf-8")); c = A["clips"]["0"]; level = raw.get("level", "N4")
+    by = {l["i"]: l for l in c["lines"]}
+    gset, notes, changed = {}, {}, set()
+    for row in open(fixes, encoding="utf-8"):
+        f = row.rstrip("\n").split("\t")
+        if not f[0] or f[0].startswith("#"):
+            continue
+        if f[0] == "title":
+            c["titles"] = dict(zip(HAND, f[1:11])); c["titles"]["zh-Hant"] = s2t.convert(c["titles"]["zh-Hans"]); continue
+        i = int(f[0])
+        if f[1] == "x":
+            by[i] = {"i": i, "keep": False}; continue
+        if f[1] == "g":
+            gset[i] = [x for x in (f[2] if len(f) > 2 else "").split(",") if x in GB]; continue
+        if f[1] == "N":
+            notes[i] = dict(zip(HAND, f[2:12])); continue
+        if f[1] == "T":
+            l = by.get(i)
+            if not l or not l.get("keep"):
+                l = by[i] = {"i": i, "keep": True, "ja": raw["lines"][i]["text"].strip(), "vocab": [], "readings": []}
+            if f[2] != "=" and f[2] != l["ja"]:
+                l["ja"] = f[2]; changed.add(i)
+            l["translations"] = dict(zip(HAND, f[3:13])); l["translations"]["zh-Hant"] = s2t.convert(l["translations"]["zh-Hans"])
+    c["lines"] = [by[k] for k in sorted(by)]
+    kept = [l for l in c["lines"] if l["keep"]]
+    TK = tokenize([l["ja"] for l in kept])
+    errs = []
+    for j, l in enumerate(kept):
+        if l["i"] in changed or "g" not in l:
+            l["vocab"] = vocab(TK[j][1], level); l["g"] = note(l["ja"], level, TK[j][0])
+        if l["i"] in gset:
+            l["g"] = gset[l["i"]]
+        l.pop("grammarNote", None)
+        gn = note_text(l["g"]) if l["g"] else None
+        if l["i"] in notes:
+            mine = dict(notes[l["i"]]); mine["zh-Hant"] = s2t.convert(mine.get("zh-Hans", ""))
+            gn = {x: (mine[x] + (" " + gn[x] if gn else "")).strip() for x in LANGS}
+        if gn:
+            l["grammarNote"] = gn
+        if "日本" in l["ja"] and not any(r.get("surface") == "日本" for r in l.get("readings", [])):
+            l.setdefault("readings", []).append({"surface": "日本", "reading": "にほん"})  # kuromoji hay đọc にっぽん
+        miss = [x for x in LANGS if not str(l.get("translations", {}).get(x, "")).strip()]
+        if miss:
+            errs.append(f"{l['i']} thiếu {','.join(miss)}")
+    if any(not str(c["titles"].get(x, "")).strip() for x in LANGS):
+        errs.append("title thiếu")
+    A["reviewed"] = "claude: 11 ngôn ngữ viết tay; furigana/ngữ pháp/từ vựng do máy"
+    json.dump(A, open(ap, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{vid}: {len(kept)} lines, {len(changed)} ja fixes, {len(errs)} lỗi")
+    for e in errs[:30]: print("  ", e)
+    if errs: sys.exit(1)
+
+
+if sys.argv[1] == "--draft":
+    for v in sys.argv[2:]: draft(v)
+elif sys.argv[1] == "--hand":
+    hand(sys.argv[2], sys.argv[3])
+elif sys.argv[1] == "--table":
     for v in sys.argv[2:]: table(v)
 elif sys.argv[1] == "--apply":
     apply(sys.argv[2], sys.argv[3])

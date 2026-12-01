@@ -47,3 +47,15 @@ Một lô = 5–10 video. Gộp main trước khi mở PR; nếu `src/lib/conten
    - `i n <giải thích vi> <giải thích en>`: câu không có mẫu trong sổ.
    - `title vi en`: sửa tiêu đề.
 4. `mt.py --apply <id> review/<id>.tsv`: 9 ngôn ngữ còn lại được dịch lại từ câu tiếng Anh đã duyệt. Sau đó chạy `build.py` như bình thường.
+
+## Cập nhật 2/12/2026: không đưa bản dịch máy lên app
+NLLB dịch sai từ vựng cơ bản ở ko, th, my, ne (ví dụ キュウリ thành "óc chó"), và bước kiểm tra chéo không bắt được. Vì vậy:
+1. `mt.py --draft <id>`: máy làm nháp ja và tự gắn mẫu ngữ pháp, từ vựng. Không dịch.
+2. `mt.py --table <id>`: in bảng duyệt.
+3. Claude viết tay `review/<id>.tsv`, các cột cách nhau bằng TAB, ngôn ngữ theo thứ tự vi en zh-Hans ko tl ne id pt my th (zh-Hant do OpenCC đổi từ zh-Hans):
+   - `i T ja <10 bản dịch>`: dòng có bản dịch.
+   - `i x`: bỏ dòng.
+   - `i g id,id`: đặt mẫu ngữ pháp.
+   - `i N <10 giải thích>`: giải thích riêng.
+   - `title <10>`: tiêu đề.
+4. `mt.py --hand <id> review/<id>.tsv`: dòng nào thiếu ngôn ngữ thì báo lỗi, không ghi gói. Sau đó chạy `build.py`.

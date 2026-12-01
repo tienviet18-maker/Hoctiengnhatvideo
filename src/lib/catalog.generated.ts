@@ -1965,6 +1965,54 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "lineCount": 130,
   "clipStart": 0,
   "clipEnd": 389
+ },
+ {
+  "id": "shun-taking-taxis-in-japan",
+  "youtubeId": "9nmHbGCVURE",
+  "titles": {
+   "vi": "Shun: Đi taxi ở Nhật",
+   "en": "Shun: Taking Taxis in Japan",
+   "zh-Hans": "Shun：在日本坐出租车",
+   "zh-Hant": "Shun：在日本坐出租車",
+   "ko": "Shun: 일본에서 택시 타기",
+   "tl": "Shun: Pagsakay ng taxi sa Japan",
+   "ne": "Shun: जापानमा ट्याक्सी चढ्ने",
+   "id": "Shun: Naik taksi di Jepang",
+   "pt": "Shun: Andar de táxi no Japão",
+   "my": "Shun: ဂျပန်မှာ တက္ကစီ စီးခြင်း",
+   "th": "Shun: นั่งแท็กซี่ที่ญี่ปุ่น"
+  },
+  "level": "N5",
+  "category": "conversation",
+  "durationSec": 826,
+  "free": false,
+  "lineCount": 82,
+  "clipStart": 0,
+  "clipEnd": 826
+ },
+ {
+  "id": "cooking3min-stir-fried-beef-konnyaku",
+  "youtubeId": "u8Qwq_wRlSI",
+  "titles": {
+   "vi": "3 Phút Nấu Ăn: Bò xào ngưu bàng và konnyaku",
+   "en": "3-Minute Cooking: Stir-fried Beef, Konnyaku and Burdock",
+   "zh-Hans": "3分钟料理：牛肉魔芋牛蒡炒",
+   "zh-Hant": "3分鐘料理：牛肉魔芋牛蒡炒",
+   "ko": "3분 쿠킹: 소고기 곤약 우엉볶음",
+   "tl": "3-Minute Cooking: Ginisang baka, konnyaku at burdock",
+   "ne": "३ मिनेट कुकिङ: गाईको मासु, कोन्याकु र बर्डक भुटेको",
+   "id": "3-Minute Cooking: Tumis sapi, konnyaku, dan gobo",
+   "pt": "Culinária em 3 Minutos: Refogado de carne, konnyaku e bardana",
+   "my": "၃ မိနစ် ချက်ပြုတ်နည်း- အမဲသား၊ ကွန်ညာကူနဲ့ ဂေါ်ဘိုး ကြော်",
+   "th": "ทำอาหาร 3 นาที: ผัดเนื้อ บุก และโกโบ"
+  },
+  "level": "N3",
+  "category": "cooking",
+  "durationSec": 384,
+  "free": false,
+  "lineCount": 103,
+  "clipStart": 0,
+  "clipEnd": 384
  }
 ];
 
