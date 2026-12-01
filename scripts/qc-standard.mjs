@@ -43,7 +43,9 @@ function checkPack(d) {
   const badTags = [];
   for (const s of items) {
     if (!fullLangs(s.translations)) missTr++;
-    if (!fullLangs(s.grammarNote)) missNote++;
+    // Câu đệm ngắn của video (はい, số đếm, cảm thán ≤ 6 ký tự) được phép không có giải thích; có thì phải đủ 11 ngôn ngữ
+    const filler = !d.sentences && s.ja.replace(/[\s、。！？!?…ー〜・「」]/g, "").length <= 6;
+    if (filler ? s.grammarNote && !fullLangs(s.grammarNote) : !fullLangs(s.grammarNote)) missNote++;
     for (const v of s.vocab ?? []) {
       const l = vocabLevel(v.word, v.reading);
       if (l && LEVEL_NUM[v.level] !== l) { badTag++; if (badTags.length < 3) badTags.push(`${v.word} ${v.level}→N${l}`); }

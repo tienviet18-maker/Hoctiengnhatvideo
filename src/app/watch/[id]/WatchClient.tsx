@@ -480,6 +480,14 @@ export default function WatchClient({
                   {pickText(line.translations, lang)}
                 </div>
               )}
+              {/* Giải thích ngữ pháp / cách dùng của câu đang phát (trước đây có trong gói nhưng không hiện) */}
+              {i === activeIdx && line.grammarNote && Object.keys(line.grammarNote).length > 0 && (
+                <div
+                  style={{ fontSize: 13, lineHeight: 1.6, color: "#CBD5E1", marginTop: 6, padding: "8px 10px", borderRadius: 10, background: "rgba(148,163,184,0.12)", borderLeft: "3px solid var(--accent, #F59E0B)" }}
+                >
+                  {pickText(line.grammarNote, lang)}
+                </div>
+              )}
             </div>
           ))}
           {preview && lines.length > FREE_VIDEO_LINES && (
