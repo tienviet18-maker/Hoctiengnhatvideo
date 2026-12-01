@@ -35,3 +35,15 @@ node scripts/gen-catalog.mjs && npm run qc
 ```
 Một lô = 5–10 video. Gộp main trước khi mở PR; nếu `src/lib/content.ts` xung đột: lấy bản của main rồi chạy `python3 scripts/video-pipeline/register.py`.
 `npm run verify` trên bản clone sạch, ghi `docs/review-log.md`, mở PR.
+
+## Cách mới (12/2026): máy làm nháp, Claude chỉ sửa chỗ sai
+1. `~/ytsub-test/whisper-env/bin/python scripts/video-pipeline/mt.py <id>`: dùng NLLB-200 1.3B (chạy trên iMac, `~/ytsub-test/nllb-1.3b-ct2`) để dịch nháp 11 ngôn ngữ, tự gắn mẫu ngữ pháp từ sổ ngữ pháp (`match:`) và lấy từ vựng đã duyệt.
+2. `mt.py --table <id>`: in bảng duyệt gồm i | ja | asr | vi | en | mẫu ngữ pháp.
+3. Claude viết `review/<id>.tsv`, chỉ cho những dòng cần sửa (các cột cách nhau bằng TAB):
+   - `i ja vi en`: sửa dòng; `=` là giữ nguyên.
+   - `i x`: bỏ dòng.
+   - `i + ja vi en`: mở lại dòng máy đã bỏ.
+   - `i g id1,id2`: đặt mẫu ngữ pháp theo id trong sổ.
+   - `i n <giải thích vi> <giải thích en>`: câu không có mẫu trong sổ.
+   - `title vi en`: sửa tiêu đề.
+4. `mt.py --apply <id> review/<id>.tsv`: 9 ngôn ngữ còn lại được dịch lại từ câu tiếng Anh đã duyệt. Sau đó chạy `build.py` như bình thường.
