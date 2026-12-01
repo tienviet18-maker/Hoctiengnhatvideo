@@ -74,22 +74,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 113
  },
  {
-  "id": "teppei-cold-gym",
-  "youtubeId": "loB0J_3AMd0",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1617: A Little Cold",
-   "vi": "Podcast cho người mới học #1617: Trời hơi lạnh, không muốn đi tập gym"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 290,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 14,
-  "clipEnd": 73
- },
- {
   "id": "teppei-slept-well",
   "youtubeId": "3z_NgINAyak",
   "titles": {
@@ -234,22 +218,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 250
  },
  {
-  "id": "teppei-speaking-confidence",
-  "youtubeId": "K65rdMF4tuo",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1602: Confidence in Speaking",
-   "vi": "Podcast cho người mới học #1602: Tự tin khi nói"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 294,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 82,
-  "clipEnd": 275
- },
- {
   "id": "teppei-vocabulary-memory",
   "youtubeId": "GAKCj6UFOc8",
   "titles": {
@@ -264,22 +232,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 32,
   "clipEnd": 231
- },
- {
-  "id": "teppei-listening-tests",
-  "youtubeId": "yKREZjuPTAw",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1599: Listening and the JLPT",
-   "vi": "Podcast cho người mới học #1599: Nghe và bài thi JLPT"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 276,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 52,
-  "clipEnd": 244
  },
  {
   "id": "teppei-keigo-polite",
@@ -2187,6 +2139,81 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 235
+ },
+ {
+  "id": "teppei-listening-and-the-jlpt",
+  "youtubeId": "yKREZjuPTAw",
+  "titles": {
+   "vi": "Teppei: Nghe hiểu và bài thi nghe JLPT",
+   "en": "Teppei: Listening and the JLPT Listening Test",
+   "zh-Hans": "Teppei：听力与JLPT听力考试",
+   "zh-Hant": "Teppei：聽力與JLPT聽力考試",
+   "ko": "Teppei: 청해와 JLPT 청해 시험",
+   "tl": "Teppei: Pakikinig at ang JLPT listening test",
+   "ne": "Teppei: सुन्ने क्षमता र JLPT सुन्ने परीक्षा",
+   "id": "Teppei: Mendengarkan dan tes mendengar JLPT",
+   "pt": "Teppei: Compreensão auditiva e a prova de audição do JLPT",
+   "my": "Teppei: နားထောင်ခြင်းနဲ့ JLPT နားထောင်စာမေးပွဲ",
+   "th": "Teppei: การฟังและข้อสอบฟัง JLPT"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 280,
+  "free": true,
+  "lineCount": 56,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 280
+ },
+ {
+  "id": "teppei-cold-day-gym-and",
+  "youtubeId": "loB0J_3AMd0",
+  "titles": {
+   "vi": "Teppei: Trời lạnh, lười đi gym và chuyện than phiền",
+   "en": "Teppei: Cold Day, Gym, and Complaining",
+   "zh-Hans": "Teppei：天冷、去健身房和发牢骚",
+   "zh-Hant": "Teppei：天冷、去健身房和發牢騷",
+   "ko": "Teppei: 추운 날, 헬스장, 그리고 불평",
+   "tl": "Teppei: Malamig, gym, at pagrereklamo",
+   "ne": "Teppei: चिसो दिन, जिम र गुनासो",
+   "id": "Teppei: Hari dingin, gym, dan mengeluh",
+   "pt": "Teppei: Dia frio, academia e reclamar",
+   "my": "Teppei: အေးတဲ့နေ့၊ ဂျင်နဲ့ ညည်းညူခြင်း",
+   "th": "Teppei: วันหนาว ยิม และการบ่น"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 290,
+  "free": true,
+  "lineCount": 54,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 290
+ },
+ {
+  "id": "teppei-not-confident-speaking-japanese",
+  "youtubeId": "K65rdMF4tuo",
+  "titles": {
+   "vi": "Teppei: Không tự tin khi nói tiếng Nhật",
+   "en": "Teppei: Not Confident Speaking Japanese",
+   "zh-Hans": "Teppei：对说日语没自信",
+   "zh-Hant": "Teppei：對說日語沒自信",
+   "ko": "Teppei: 일본어 회화에 자신이 없어요",
+   "tl": "Teppei: Walang kumpiyansa sa pagsasalita ng Japanese",
+   "ne": "Teppei: जापानी बोल्न आत्मविश्वास छैन",
+   "id": "Teppei: Tidak percaya diri bicara bahasa Jepang",
+   "pt": "Teppei: Sem confiança para falar japonês",
+   "my": "Teppei: ဂျပန်စကား ပြောဖို့ ယုံကြည်မှု မရှိခြင်း",
+   "th": "Teppei: ไม่มั่นใจในการพูดภาษาญี่ปุ่น"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 295,
+  "free": true,
+  "lineCount": 55,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 295
  }
 ];
 
@@ -19399,7 +19426,10 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-what-time": "teppei-what-time-is-it",
   "teppei-study-how-long": "teppei-how-long-have-you",
   "teppei-dont-worry": "teppei-coming-to-japan-dont",
-  "teppei-genki-01": "teppei-how-are-you-names"
+  "teppei-genki-01": "teppei-how-are-you-names",
+  "teppei-listening-tests": "teppei-listening-and-the-jlpt",
+  "teppei-cold-gym": "teppei-cold-day-gym-and",
+  "teppei-speaking-confidence": "teppei-not-confident-speaking-japanese"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
