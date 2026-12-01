@@ -157,7 +157,6 @@ import video121 from "../../content/videos/teded-why-its-so-hard.json";
 import video122 from "../../content/videos/peppa-shopping-full-episode.json";
 import video123 from "../../content/videos/annnews-autumn-leaves-reach-tokyo.json";
 import video124 from "../../content/videos/cooking3min-meatball-soup-with-lots.json";
-import video125 from "../../content/videos/peppa-lunch.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -1034,7 +1033,6 @@ export const VIDEOS: VideoContent[] = [
   video122 as unknown as VideoContent,
   video123 as unknown as VideoContent,
   video124 as unknown as VideoContent,
-  video125 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
