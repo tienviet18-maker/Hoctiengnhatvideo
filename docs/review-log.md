@@ -1886,3 +1886,7 @@ Còn mở (cần nội dung, không phải lỗi code):
 - Việt 01/12 (ảnh màn QR): không có nút quay lại, gói bị chọn sẵn, phải hiện giá cho người mua chọn trước; "thiếu chuyên nghiệp".
 - `Paywall.tsx` (web): nút × đóng ở mọi bước, nút "‹ Quay lại" ở bước chuyển khoản; thanh 3 bước Chọn gói → Đăng nhập → Chuyển khoản; không chọn sẵn gói (nút mờ "Chọn một gói ở trên" tới khi chọn); nút chính ghi số tiền "Thanh toán 749.000đ"; bỏ dòng "Tiết kiệm x%" (trùng với −50%, chỉ giữ một con số giảm giá); ô chọn có vòng radio; điều khoản nhỏ dưới nút; thêm link Trợ giúp & liên hệ. Bước chuyển khoản có dòng tóm tắt gói + số tiền, QR 240px, link Trợ giúp / Hoàn tiền / Người bán.
 - Chuỗi mới `webvip.pickPlan/step1/step2/step3/payAmount/planName` đủ 12 ngôn ngữ. Đã chụp kiểm cỡ iPhone 13.
+
+## 2026-12-01 — Claude: audio R2 có đường lui
+
+- Tải 6.872 tệp lên R2 bằng wrangler mất ~2 giờ. Để deploy màn mua VIP mới ngay mà không làm hỏng audio: Worker không thấy tệp trên R2 thì lấy bản tĩnh; `KEEP_AUDIO=1 npm run build` giữ audio trong out/ (19.486 tệp, dưới ngưỡng). Khi R2 đủ, build thường.

@@ -142,7 +142,8 @@ export async function audioFile(req: Request, env: Env, path: string): Promise<R
   if (!AUDIO_KEY_RE.test(key) || key.includes("..")) return new Response("Not found", { status: 404 });
   const wantsRange = req.headers.has("range");
   const obj = await env.MEDIA.get(key, { range: wantsRange ? req.headers : undefined, onlyIf: req.headers });
-  if (!obj) return new Response("Not found", { status: 404 });
+  // Chưa có trên R2 (đang tải dần): thử bản tĩnh, nếu bản dựng còn giữ audio (KEEP_AUDIO=1)
+  if (!obj) return env.ASSETS.fetch(req);
   const headers = new Headers({
     "content-type": obj.httpMetadata?.contentType || "audio/mpeg",
     etag: obj.httpEtag,

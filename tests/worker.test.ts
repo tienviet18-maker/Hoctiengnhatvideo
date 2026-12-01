@@ -88,7 +88,7 @@ test("audio đọc từ R2: 200, Range 206, ETag 304, key lạ 404", async () =>
   assert.equal(r.headers.get("content-length"), "20");
   assert.equal((await get("/audio/akazukin/001.mp3", { "if-none-match": '"e1"' })).status, 304);
   assert.equal((await get("/grammar/audio/ni-atte.mp3")).status, 200);
-  assert.equal((await get("/audio/nope/001.mp3")).status, 404);
+  assert.equal(await (await get("/audio/nope/001.mp3")).text(), "asset");
   assert.equal((await get("/audio/_manifest.json")).status, 404);
   assert.equal((await get("/audio/a%2F..%2F..%2Fx.mp3")).status, 404);
   assert.equal((await get("/audio/akazukin/001.mp3", {}, "POST")).status, 405);
