@@ -1890,3 +1890,7 @@ Còn mở (cần nội dung, không phải lỗi code):
 ## 2026-12-01 — Claude: audio R2 có đường lui
 
 - Tải 6.872 tệp lên R2 bằng wrangler mất ~2 giờ. Để deploy màn mua VIP mới ngay mà không làm hỏng audio: Worker không thấy tệp trên R2 thì lấy bản tĩnh; `KEEP_AUDIO=1 npm run build` giữ audio trong out/ trừ audio truyện ẩn (19.486 tệp, dưới ngưỡng; bản đầu quên bỏ audio truyện ẩn nên ra 21.135, đã sửa). Khi R2 đủ, build thường.
+
+## 2026-12-01 — Claude: audio tua được cả khi lấy từ bản tĩnh
+
+- iMac đo: Workers Static Assets bỏ qua Range với tệp đã nằm trong cache biên (200 cả tệp), nên audio phổ biến không tua được, có lẽ từ trước khi chuyển R2. `rangeFromFull()` trong Worker: có Range mà bản tĩnh trả 200 thì tự cắt, trả 206 (hoặc 416). Tệp trên R2 đã trả 206 sẵn. Test mới.

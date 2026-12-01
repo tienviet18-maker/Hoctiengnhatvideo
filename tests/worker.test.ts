@@ -93,3 +93,19 @@ test("audio đọc từ R2: 200, Range 206, ETag 304, key lạ 404", async () =>
   assert.equal((await get("/audio/a%2F..%2F..%2Fx.mp3")).status, 404);
   assert.equal((await get("/audio/akazukin/001.mp3", {}, "POST")).status, 405);
 });
+
+test("bản tĩnh trả 200 cả tệp khi có Range: tự cắt thành 206", async () => {
+  const { rangeFromFull } = await import("../worker/index.ts");
+  const full = () => new Response("0123456789", { status: 200, headers: { "content-type": "audio/mpeg" } });
+  const req = (r?: string) => new Request("https://x/audio/a/1.mp3", { headers: r ? { range: r } : {} });
+  let r = await rangeFromFull(req("bytes=2-4"), full());
+  assert.equal(r.status, 206);
+  assert.equal(r.headers.get("content-range"), "bytes 2-4/10");
+  assert.equal(await r.text(), "234");
+  r = await rangeFromFull(req("bytes=7-"), full());
+  assert.equal(await r.text(), "789");
+  r = await rangeFromFull(req("bytes=-3"), full());
+  assert.equal(await r.text(), "789");
+  assert.equal((await rangeFromFull(req("bytes=20-"), full())).status, 416);
+  assert.equal((await rangeFromFull(req(), full())).status, 200);
+});

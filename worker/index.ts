@@ -143,7 +143,7 @@ export async function audioFile(req: Request, env: Env, path: string): Promise<R
   const wantsRange = req.headers.has("range");
   const obj = await env.MEDIA.get(key, { range: wantsRange ? req.headers : undefined, onlyIf: req.headers });
   // Chưa có trên R2 (đang tải dần): thử bản tĩnh, nếu bản dựng còn giữ audio (KEEP_AUDIO=1)
-  if (!obj) return env.ASSETS.fetch(req);
+  if (!obj) return rangeFromFull(req, await env.ASSETS.fetch(req));
   const headers = new Headers({
     "content-type": obj.httpMetadata?.contentType || "audio/mpeg",
     etag: obj.httpEtag,
@@ -163,6 +163,38 @@ export async function audioFile(req: Request, env: Env, path: string): Promise<R
   }
   headers.set("content-length", String(length));
   return new Response(req.method === "HEAD" ? null : obj.body, { status, headers });
+}
+
+/**
+ * Static Assets bỏ qua Range khi tệp đã nằm trong cache biên (trả 200 cả tệp), nên audio không tua được.
+ * Có Range mà nhận 200: tự cắt đoạn và trả 206.
+ */
+export async function rangeFromFull(req: Request, res: Response): Promise<Response> {
+  const range = req.headers.get("range");
+  if (!range || res.status !== 200) return res;
+  const m = /^bytes=(\d*)-(\d*)$/.exec(range.trim());
+  if (!m || (m[1] === "" && m[2] === "")) return res;
+  const buf = new Uint8Array(await res.arrayBuffer());
+  const size = buf.length;
+  let start: number;
+  let end: number;
+  if (m[1] === "") {
+    start = Math.max(0, size - Number(m[2]));
+    end = size - 1;
+  } else {
+    start = Number(m[1]);
+    end = m[2] === "" ? size - 1 : Math.min(Number(m[2]), size - 1);
+  }
+  const headers = new Headers(res.headers);
+  headers.set("accept-ranges", "bytes");
+  if (start >= size || start > end) {
+    headers.set("content-range", `bytes */${size}`);
+    headers.delete("content-length");
+    return new Response(null, { status: 416, headers });
+  }
+  headers.set("content-range", `bytes ${start}-${end}/${size}`);
+  headers.set("content-length", String(end - start + 1));
+  return new Response(req.method === "HEAD" ? null : buf.slice(start, end + 1), { status: 206, headers });
 }
 
 const worker = {
