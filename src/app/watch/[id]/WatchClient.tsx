@@ -349,6 +349,11 @@ export default function WatchClient({
         <span style={{ fontSize: 14, fontWeight: 600, flex: 1, minWidth: 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
           {video ? pickText(video.titles, lang) : youtubeId}
         </span>
+        {video && !video.episode && (
+          <span style={{ fontSize: 11, fontWeight: 700, padding: "3px 8px", borderRadius: 999, background: "rgba(245,158,11,0.18)", color: "#FCD34D", whiteSpace: "nowrap" }}>
+            {ui.player.excerpt}
+          </span>
+        )}
         {video && <span className="lvl">{video.level}</span>}
       </div>
 

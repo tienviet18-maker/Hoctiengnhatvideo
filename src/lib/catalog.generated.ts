@@ -14,6 +14,7 @@ export interface VideoIndexItem {
   free: boolean;
   lineCount: number;
   /** Đoạn học (giây) trong video YouTube: trình phát mở đúng đoạn này */
+  episode: boolean;
   clipStart: number;
   clipEnd: number;
 }
@@ -52,8 +53,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 235,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 235
+  "episode": false,
+  "clipStart": 23,
+  "clipEnd": 71
  },
  {
   "id": "teppei-study-how-long",
@@ -67,8 +69,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 235,
   "free": true,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 235
+  "episode": false,
+  "clipStart": 41,
+  "clipEnd": 100
  },
  {
   "id": "akane-directions",
@@ -82,8 +85,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 785,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 785
+  "episode": false,
+  "clipStart": 80,
+  "clipEnd": 177
  },
  {
   "id": "teppei-what-time",
@@ -97,8 +101,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 229,
   "free": true,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 229
+  "episode": false,
+  "clipStart": 71,
+  "clipEnd": 116
  },
  {
   "id": "akane-self-intro",
@@ -112,8 +117,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 252,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 252
+  "episode": false,
+  "clipStart": 19,
+  "clipEnd": 113
  },
  {
   "id": "teppei-cold-gym",
@@ -127,8 +133,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 290,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 290
+  "episode": false,
+  "clipStart": 14,
+  "clipEnd": 73
  },
  {
   "id": "teppei-slept-well",
@@ -142,8 +149,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 301,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 301
+  "episode": false,
+  "clipStart": 8,
+  "clipEnd": 72
  },
  {
   "id": "teppei-cinema-tickets",
@@ -157,8 +165,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 404,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 404
+  "episode": false,
+  "clipStart": 19,
+  "clipEnd": 140
  },
  {
   "id": "teppei-cinema-day",
@@ -172,8 +181,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 425,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 425
+  "episode": false,
+  "clipStart": 9,
+  "clipEnd": 233
  },
  {
   "id": "teppei-dont-worry",
@@ -187,8 +197,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 241,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 241
+  "episode": false,
+  "clipStart": 37,
+  "clipEnd": 188
  },
  {
   "id": "teppei-hotel-japanese",
@@ -202,8 +213,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 320,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 320
+  "episode": false,
+  "clipStart": 28,
+  "clipEnd": 168
  },
  {
   "id": "teppei-restaurant-japanese",
@@ -217,8 +229,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 561,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 561
+  "episode": false,
+  "clipStart": 99,
+  "clipEnd": 268
  },
  {
   "id": "teppei-supermarket-japanese",
@@ -232,8 +245,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 582,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 582
+  "episode": false,
+  "clipStart": 118,
+  "clipEnd": 320
  },
  {
   "id": "teppei-no-progress-feeling",
@@ -247,8 +261,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 313,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 313
+  "episode": false,
+  "clipStart": 66,
+  "clipEnd": 267
  },
  {
   "id": "teppei-making-study-time",
@@ -262,8 +277,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 320,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 320
+  "episode": false,
+  "clipStart": 49,
+  "clipEnd": 318
  },
  {
   "id": "teppei-keeping-motivation",
@@ -277,8 +293,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 271,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 271
+  "episode": false,
+  "clipStart": 17,
+  "clipEnd": 250
  },
  {
   "id": "teppei-speaking-confidence",
@@ -292,8 +309,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 294,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 294
+  "episode": false,
+  "clipStart": 82,
+  "clipEnd": 275
  },
  {
   "id": "teppei-vocabulary-memory",
@@ -307,8 +325,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 342,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 342
+  "episode": false,
+  "clipStart": 32,
+  "clipEnd": 231
  },
  {
   "id": "teppei-listening-tests",
@@ -322,8 +341,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 276,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 276
+  "episode": false,
+  "clipStart": 52,
+  "clipEnd": 244
  },
  {
   "id": "teppei-grammar-balance",
@@ -337,8 +357,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 196,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 196
+  "episode": false,
+  "clipStart": 26,
+  "clipEnd": 186
  },
  {
   "id": "teppei-keigo-polite",
@@ -352,8 +373,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 281,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 281
+  "episode": false,
+  "clipStart": 26,
+  "clipEnd": 245
  },
  {
   "id": "teppei-pronunciation-pitch",
@@ -367,8 +389,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 379,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 379
+  "episode": false,
+  "clipStart": 66,
+  "clipEnd": 229
  },
  {
   "id": "teppei-one-method",
@@ -382,7 +405,8 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 240,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
+  "episode": false,
+  "clipStart": 18,
   "clipEnd": 240
  },
  {
@@ -397,8 +421,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 405,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 405
+  "episode": false,
+  "clipStart": 48,
+  "clipEnd": 198
  },
  {
   "id": "akane-cafe-order",
@@ -412,8 +437,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 657,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 657
+  "episode": false,
+  "clipStart": 327,
+  "clipEnd": 374
  },
  {
   "id": "akane-yakiniku-order",
@@ -427,8 +453,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 823,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 823
+  "episode": false,
+  "clipStart": 171,
+  "clipEnd": 212
  },
  {
   "id": "akane-hotel-checkin",
@@ -442,8 +469,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 715,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 715
+  "episode": false,
+  "clipStart": 43,
+  "clipEnd": 114
  },
  {
   "id": "akane-museum-tickets",
@@ -457,8 +485,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 924,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 924
+  "episode": false,
+  "clipStart": 72,
+  "clipEnd": 188
  },
  {
   "id": "akane-sweets-expiry",
@@ -472,8 +501,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 753,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 753
+  "episode": false,
+  "clipStart": 249,
+  "clipEnd": 314
  },
  {
   "id": "akane-interview-weakness",
@@ -487,8 +517,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 719,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 719
+  "episode": false,
+  "clipStart": 269,
+  "clipEnd": 532
  },
  {
   "id": "akane-coffee-order",
@@ -502,8 +533,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 743,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 743
+  "episode": false,
+  "clipStart": 41,
+  "clipEnd": 111
  },
  {
   "id": "akane-changing-jobs",
@@ -517,8 +549,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 621,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 621
+  "episode": false,
+  "clipStart": 87,
+  "clipEnd": 456
  },
  {
   "id": "akane-dictation-n3",
@@ -532,8 +565,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 830,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 830
+  "episode": false,
+  "clipStart": 669,
+  "clipEnd": 748
  },
  {
   "id": "akane-book-words",
@@ -547,8 +581,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 717,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 717
+  "episode": false,
+  "clipStart": 94,
+  "clipEnd": 404
  },
  {
   "id": "akane-phone-reservation",
@@ -562,8 +597,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 934,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 934
+  "episode": false,
+  "clipStart": 37,
+  "clipEnd": 78
  },
  {
   "id": "akane-bakery",
@@ -577,8 +613,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 700,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 700
+  "episode": false,
+  "clipStart": 259,
+  "clipEnd": 356
  },
  {
   "id": "akane-souvenir-shopping",
@@ -592,8 +629,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 825,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 825
+  "episode": false,
+  "clipStart": 73,
+  "clipEnd": 697
  },
  {
   "id": "akane-restaurant-lunch",
@@ -607,8 +645,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 799,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 799
+  "episode": false,
+  "clipStart": 128,
+  "clipEnd": 225
  },
  {
   "id": "akane-burger-order",
@@ -622,8 +661,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 733,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 733
+  "episode": false,
+  "clipStart": 104,
+  "clipEnd": 257
  },
  {
   "id": "akane-grammar-koshita",
@@ -637,8 +677,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 715,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 715
+  "episode": false,
+  "clipStart": 153,
+  "clipEnd": 334
  },
  {
   "id": "akane-grammar-zaru",
@@ -652,8 +693,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 715,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 715
+  "episode": false,
+  "clipStart": 398,
+  "clipEnd": 487
  },
  {
   "id": "akane-shibuya-cafe",
@@ -667,8 +709,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 691,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 691
+  "episode": false,
+  "clipStart": 125,
+  "clipEnd": 178
  },
  {
   "id": "akane-cafe-phrases",
@@ -682,8 +725,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1190,
   "free": true,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 1190
+  "episode": false,
+  "clipStart": 27,
+  "clipEnd": 171
  },
  {
   "id": "akane-grammar-shoganai",
@@ -697,8 +741,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 863,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 863
+  "episode": false,
+  "clipStart": 206,
+  "clipEnd": 329
  },
  {
   "id": "akane-grammar-tabini",
@@ -712,8 +757,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 863,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 863
+  "episode": false,
+  "clipStart": 497,
+  "clipEnd": 677
  },
  {
   "id": "akane-cafe-phrases-2",
@@ -727,8 +773,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1190,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 1190
+  "episode": false,
+  "clipStart": 186,
+  "clipEnd": 310
  },
  {
   "id": "akane-cafe-phrases-3",
@@ -742,8 +789,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1190,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 1190
+  "episode": false,
+  "clipStart": 626,
+  "clipEnd": 698
  },
  {
   "id": "akane-cafe-phrases-4",
@@ -757,8 +805,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1190,
   "free": false,
   "lineCount": 8,
-  "clipStart": 0,
-  "clipEnd": 1190
+  "episode": false,
+  "clipStart": 714,
+  "clipEnd": 901
  },
  {
   "id": "akane-cafe-dictation",
@@ -772,7 +821,8 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1190,
   "free": false,
   "lineCount": 9,
-  "clipStart": 0,
+  "episode": false,
+  "clipStart": 1001,
   "clipEnd": 1190
  },
  {
@@ -787,8 +837,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 830,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 830
+  "episode": false,
+  "clipStart": 650,
+  "clipEnd": 731
  },
  {
   "id": "akane-hotel-room",
@@ -802,8 +853,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 715,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 715
+  "episode": false,
+  "clipStart": 333,
+  "clipEnd": 461
  },
  {
   "id": "akane-museum-tour",
@@ -817,8 +869,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 924,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 924
+  "episode": false,
+  "clipStart": 302,
+  "clipEnd": 565
  },
  {
   "id": "akane-yakiniku-grilling",
@@ -832,8 +885,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 823,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 823
+  "episode": false,
+  "clipStart": 299,
+  "clipEnd": 702
  },
  {
   "id": "akane-museum-cafe",
@@ -847,8 +901,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 924,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 924
+  "episode": false,
+  "clipStart": 778,
+  "clipEnd": 817
  },
  {
   "id": "akane-cafe-visit",
@@ -862,8 +917,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 934,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 934
+  "episode": false,
+  "clipStart": 422,
+  "clipEnd": 628
  },
  {
   "id": "akane-cafe-change-order",
@@ -877,8 +933,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 934,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 934
+  "episode": false,
+  "clipStart": 636,
+  "clipEnd": 702
  },
  {
   "id": "akane-coffee-brewing",
@@ -892,8 +949,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 743,
   "free": false,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 743
+  "episode": false,
+  "clipStart": 411,
+  "clipEnd": 526
  },
  {
   "id": "akane-sweets-payment",
@@ -907,8 +965,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 753,
   "free": false,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 753
+  "episode": false,
+  "clipStart": 380,
+  "clipEnd": 488
  },
  {
   "id": "akane-interview-questions",
@@ -922,8 +981,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 719,
   "free": false,
   "lineCount": 6,
-  "clipStart": 0,
-  "clipEnd": 719
+  "episode": false,
+  "clipStart": 109,
+  "clipEnd": 246
  },
  {
   "id": "akane-job-hopping",
@@ -937,8 +997,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 621,
   "free": false,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 621
+  "episode": false,
+  "clipStart": 452,
+  "clipEnd": 526
  },
  {
   "id": "akane-grammar-mettani",
@@ -952,8 +1013,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 601,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 601
+  "episode": false,
+  "clipStart": 73,
+  "clipEnd": 146
  },
  {
   "id": "akane-grammar-naradewa",
@@ -967,8 +1029,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 601,
   "free": false,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 601
+  "episode": false,
+  "clipStart": 258,
+  "clipEnd": 420
  },
  {
   "id": "akane-mistakes-i-adjectives",
@@ -982,8 +1045,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 777,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 777
+  "episode": false,
+  "clipStart": 33,
+  "clipEnd": 147
  },
  {
   "id": "akane-mistakes-tagaru",
@@ -997,8 +1061,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 777,
   "free": false,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 777
+  "episode": false,
+  "clipStart": 477,
+  "clipEnd": 520
  },
  {
   "id": "akane-mistakes-oishisou",
@@ -1012,8 +1077,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 777,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 777
+  "episode": false,
+  "clipStart": 605,
+  "clipEnd": 713
  },
  {
   "id": "akane-mistakes-time-words",
@@ -1027,8 +1093,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 777,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 777
+  "episode": false,
+  "clipStart": 150,
+  "clipEnd": 201
  },
  {
   "id": "akane-mistakes-tabenai",
@@ -1042,8 +1109,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 777,
   "free": false,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 777
+  "episode": false,
+  "clipStart": 519,
+  "clipEnd": 609
  },
  {
   "id": "akane-vocab-read-aloud",
@@ -1057,8 +1125,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 736,
   "free": false,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 736
+  "episode": false,
+  "clipStart": 83,
+  "clipEnd": 118
  },
  {
   "id": "akane-vocab-diary",
@@ -1072,8 +1141,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 736,
   "free": false,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 736
+  "episode": false,
+  "clipStart": 136,
+  "clipEnd": 602
  },
  {
   "id": "akane-vocab-name-things",
@@ -1087,8 +1157,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 736,
   "free": false,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 736
+  "episode": false,
+  "clipStart": 600,
+  "clipEnd": 662
  },
  {
   "id": "akane-goals-concrete",
@@ -1102,8 +1173,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 670,
   "free": false,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 670
+  "episode": false,
+  "clipStart": 34,
+  "clipEnd": 212
  },
  {
   "id": "akane-goals-keep-going",
@@ -1117,8 +1189,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 670,
   "free": false,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 670
+  "episode": false,
+  "clipStart": 461,
+  "clipEnd": 558
  },
  {
   "id": "akane-cafe-diary-order",
@@ -1132,8 +1205,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 749,
   "free": true,
   "lineCount": 8,
-  "clipStart": 0,
-  "clipEnd": 749
+  "episode": false,
+  "clipStart": 42,
+  "clipEnd": 91
  },
  {
   "id": "akane-diary-job-stories",
@@ -1147,8 +1221,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 749,
   "free": false,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 749
+  "episode": false,
+  "clipStart": 221,
+  "clipEnd": 245
  },
  {
   "id": "yuta-morning-alarm",
@@ -1162,8 +1237,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 37,
+  "clipEnd": 131
  },
  {
   "id": "yuta-morning-breakfast",
@@ -1177,8 +1253,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 130,
+  "clipEnd": 243
  },
  {
   "id": "yuta-morning-teeth-face",
@@ -1192,8 +1269,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 241,
+  "clipEnd": 304
  },
  {
   "id": "yuta-morning-get-dressed",
@@ -1207,8 +1285,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 307,
+  "clipEnd": 381
  },
  {
   "id": "yuta-konbini-night",
@@ -1222,8 +1301,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 415,
   "free": true,
   "lineCount": 5,
-  "clipStart": 0,
-  "clipEnd": 415
+  "episode": false,
+  "clipStart": 2,
+  "clipEnd": 139
  },
  {
   "id": "yuta-konbini-24h",
@@ -1237,8 +1317,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 415,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 415
+  "episode": false,
+  "clipStart": 249,
+  "clipEnd": 306
  },
  {
   "id": "yuta-weather-sun-rain",
@@ -1252,8 +1333,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 559,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 559
+  "episode": false,
+  "clipStart": 33,
+  "clipEnd": 219
  },
  {
   "id": "yuta-weather-snow-thunder",
@@ -1267,8 +1349,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 559,
   "free": true,
   "lineCount": 4,
-  "clipStart": 0,
-  "clipEnd": 559
+  "episode": false,
+  "clipStart": 330,
+  "clipEnd": 518
  },
  {
   "id": "yuta-clothes-wearing",
@@ -1282,8 +1365,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 490,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 490
+  "episode": false,
+  "clipStart": 15,
+  "clipEnd": 123
  },
  {
   "id": "yuta-clothes-buying",
@@ -1297,8 +1381,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 490,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 490
+  "episode": false,
+  "clipStart": 293,
+  "clipEnd": 403
  },
  {
   "id": "yuta-books-reading",
@@ -1312,8 +1397,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 427,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 427
+  "episode": false,
+  "clipStart": 18,
+  "clipEnd": 128
  },
  {
   "id": "yuta-books-library",
@@ -1327,8 +1413,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 427,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 427
+  "episode": false,
+  "clipStart": 186,
+  "clipEnd": 394
  },
  {
   "id": "yuta-cup-water",
@@ -1342,8 +1429,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 357,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 357
+  "episode": false,
+  "clipStart": 16,
+  "clipEnd": 117
  },
  {
   "id": "yuta-cup-washing",
@@ -1357,8 +1445,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 357,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 357
+  "episode": false,
+  "clipStart": 227,
+  "clipEnd": 322
  },
  {
   "id": "yuta-outside-river",
@@ -1372,8 +1461,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 421,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 421
+  "episode": false,
+  "clipStart": 32,
+  "clipEnd": 126
  },
  {
   "id": "yuta-outside-actions",
@@ -1387,8 +1477,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 421,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 421
+  "episode": false,
+  "clipStart": 126,
+  "clipEnd": 357
  },
  {
   "id": "yuta-kore-are",
@@ -1402,8 +1493,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 470,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 470
+  "episode": false,
+  "clipStart": 17,
+  "clipEnd": 185
  },
  {
   "id": "yuta-kocchi-mukou",
@@ -1417,8 +1509,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 470,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 470
+  "episode": false,
+  "clipStart": 250,
+  "clipEnd": 410
  },
  {
   "id": "yuta-bicycle-ride",
@@ -1432,8 +1525,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 481,
   "free": true,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 481
+  "episode": false,
+  "clipStart": 24,
+  "clipEnd": 168
  },
  {
   "id": "yuta-bicycle-parts",
@@ -1447,8 +1541,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 481,
   "free": true,
   "lineCount": 3,
-  "clipStart": 0,
-  "clipEnd": 481
+  "episode": false,
+  "clipStart": 172,
+  "clipEnd": 399
  },
  {
   "id": "yuta-feelings-happy-sad",
@@ -1462,8 +1557,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 55,
+  "clipEnd": 200
  },
  {
   "id": "yuta-feelings-excited-scared",
@@ -1477,8 +1573,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 402,
   "free": true,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 402
+  "episode": false,
+  "clipStart": 215,
+  "clipEnd": 355
  },
  {
   "id": "akane-failure-challenge",
@@ -1492,8 +1589,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 689,
   "free": false,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 689
+  "episode": false,
+  "clipStart": 196,
+  "clipEnd": 299
  },
  {
   "id": "akane-failure-lesson",
@@ -1507,8 +1605,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 689,
   "free": false,
   "lineCount": 2,
-  "clipStart": 0,
-  "clipEnd": 689
+  "episode": false,
+  "clipStart": 312,
+  "clipEnd": 445
  },
  {
   "id": "peppa-pancake-batter",
@@ -1531,8 +1630,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 307,
   "free": false,
   "lineCount": 17,
-  "clipStart": 0,
-  "clipEnd": 307
+  "episode": false,
+  "clipStart": 24,
+  "clipEnd": 97
  },
  {
   "id": "peppa-pancake-flip",
@@ -1555,8 +1655,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 307,
   "free": false,
   "lineCount": 14,
-  "clipStart": 0,
-  "clipEnd": 307
+  "episode": false,
+  "clipStart": 96,
+  "clipEnd": 155
  },
  {
   "id": "teded-procrastination-cycle",
@@ -1579,8 +1680,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 343,
   "free": false,
   "lineCount": 9,
-  "clipStart": 0,
-  "clipEnd": 343
+  "episode": false,
+  "clipStart": 5,
+  "clipEnd": 57
  },
  {
   "id": "teded-procrastination-brain",
@@ -1603,8 +1705,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 343,
   "free": false,
   "lineCount": 11,
-  "clipStart": 0,
-  "clipEnd": 343
+  "episode": false,
+  "clipStart": 53,
+  "clipEnd": 134
  },
  {
   "id": "yuyu-learning-spanish",
@@ -1627,8 +1730,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1033,
   "free": false,
   "lineCount": 12,
+  "episode": false,
   "clipStart": 0,
-  "clipEnd": 1033
+  "clipEnd": 74
  },
  {
   "id": "yuyu-understand-first",
@@ -1651,8 +1755,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 1033,
   "free": false,
   "lineCount": 9,
-  "clipStart": 0,
-  "clipEnd": 1033
+  "episode": false,
+  "clipStart": 70,
+  "clipEnd": 138
  },
  {
   "id": "shun-moving-saitama",
@@ -1675,8 +1780,9 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 2038,
   "free": false,
   "lineCount": 11,
-  "clipStart": 0,
-  "clipEnd": 2038
+  "episode": false,
+  "clipStart": 70,
+  "clipEnd": 130
  },
  {
   "id": "anpanman-dokin-chan-and-mr",
@@ -1699,6 +1805,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 637,
   "free": false,
   "lineCount": 105,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 637
  },
@@ -1723,6 +1830,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 307,
   "free": false,
   "lineCount": 102,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 307
  },
@@ -1747,6 +1855,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 424,
   "free": false,
   "lineCount": 84,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 424
  },
@@ -1771,6 +1880,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 465,
   "free": false,
   "lineCount": 121,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 465
  },
@@ -1795,6 +1905,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 454,
   "free": false,
   "lineCount": 117,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 454
  },
@@ -1819,6 +1930,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 213,
   "free": false,
   "lineCount": 74,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 213
  },
@@ -1843,6 +1955,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 200,
   "free": false,
   "lineCount": 63,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 200
  },
@@ -1867,6 +1980,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 389,
   "free": false,
   "lineCount": 141,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 389
  },
@@ -1891,6 +2005,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 300,
   "free": false,
   "lineCount": 47,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 300
  },
@@ -1915,6 +2030,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 307,
   "free": false,
   "lineCount": 89,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 307
  },
@@ -1939,6 +2055,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 172,
   "free": false,
   "lineCount": 18,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 172
  },
@@ -1963,6 +2080,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 389,
   "free": false,
   "lineCount": 130,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 389
  },
@@ -1987,6 +2105,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 826,
   "free": false,
   "lineCount": 82,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 826
  },
@@ -2011,6 +2130,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "durationSec": 384,
   "free": false,
   "lineCount": 103,
+  "episode": true,
   "clipStart": 0,
   "clipEnd": 384
  }

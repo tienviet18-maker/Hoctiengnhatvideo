@@ -55,10 +55,10 @@ const videos = videoIds.map((id) => {
     id: v.id, youtubeId: v.youtubeId, titles: v.titles, level: v.level,
     category: v.category, durationSec: v.durationSec, free: v.free,
     lineCount: v.lines.length,
-    // Đoạn học trong video (cùng công thức với src/lib/clip.ts)
-    // Video luôn phát trọn từ 0:00 (cùng quy tắc với src/lib/clip.ts)
-    clipStart: 0,
-    clipEnd: v.durationSec,
+    episode: Boolean(v.episode),
+    // Cùng công thức với src/lib/clip.ts: trọn tập phát 0:00 đến hết, đoạn trích chỉ phát đoạn có phụ đề
+    clipStart: v.episode || !v.lines.length ? 0 : Math.max(0, Math.floor(v.lines[0].start - 2)),
+    clipEnd: v.episode || !v.lines.length ? v.durationSec : Math.min(v.durationSec, Math.ceil(v.lines[v.lines.length - 1].end + 1.5)),
   };
 });
 
@@ -101,6 +101,7 @@ export interface VideoIndexItem {
   free: boolean;
   lineCount: number;
   /** Đoạn học (giây) trong video YouTube: trình phát mở đúng đoạn này */
+  episode: boolean;
   clipStart: number;
   clipEnd: number;
 }
