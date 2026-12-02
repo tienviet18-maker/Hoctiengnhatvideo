@@ -13,7 +13,10 @@ Sau đó: python3 scripts/video-pipeline/build.py <id> như bình thường. Gó
 """
 import glob, json, os, re, subprocess, sys, tempfile
 
-import ctranslate2, sentencepiece as spm
+try:
+    import ctranslate2, sentencepiece as spm
+except ImportError:  # MT đã bỏ; --draft/--table/--hand không cần
+    ctranslate2 = spm = None
 from opencc import OpenCC
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -223,7 +226,7 @@ def run(vid):
     keep = []
     for i, l in enumerate(L):
         t = l["text"].strip()
-        bad = l.get("agree", 1) < 0.5 or len(re.sub(r"[\s、。！？!?…]", "", t)) < 2 or "♪" in t
+        bad = (l.get("agree") if l.get("agree") is not None else 1) < 0.5 or len(re.sub(r"[\s、。！？!?…]", "", t)) < 2 or "♪" in t
         bad = bad or (JUNK.match(t) and len(t) <= 3)
         keep.append(not bad)
     idx = [i for i, k in enumerate(keep) if k]
@@ -366,7 +369,7 @@ def draft(vid):
     lines = []
     for i, l in enumerate(L):
         t = l["text"].strip()
-        bad = l.get("agree", 1) < 0.5 or len(re.sub(r"[\s、。！？!?…]", "", t)) < 2 or "♪" in t
+        bad = (l.get("agree") if l.get("agree") is not None else 1) < 0.5 or len(re.sub(r"[\s、。！？!?…]", "", t)) < 2 or "♪" in t
         lines.append({"i": i, "keep": False} if bad else {"i": i, "keep": True, "ja": t, "translations": {x: "" for x in LANGS}, "vocab": [], "readings": []})
     kept = [l for l in lines if l["keep"]]
     TK = tokenize([l["ja"] for l in kept])

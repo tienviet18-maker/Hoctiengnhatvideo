@@ -9,7 +9,7 @@
 - Ghi content/videos/<id>.json, <id>.qc.md, public/teasers/<id>.ass, đăng ký vào src/lib/content.ts.
 Kênh (series) phải có sẵn trong src/lib/series.ts và nhãn 11 ngôn ngữ (thêm tay một lần cho mỗi kênh mới).
 """
-import argparse, json, os, re, subprocess, sys, unicodedata
+import glob, argparse, json, os, re, subprocess, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -96,6 +96,8 @@ def write_ass(pid, lines, i, j):
 
 def register(ids):
     p = os.path.join(ROOT, "src/lib/content.ts"); s = open(p, encoding="utf-8").read()
+    ids = [i for i in ids if f'/content/videos/{i}.json"' not in s]
+    if not ids: return
     n = max(int(x) for x in re.findall(r"import video(\d+) from", s))
     last_imp = re.search(rf'import video{n} from "[^"]+";\n', s).group(0)
     last_arr = f"  video{n} as unknown as VideoContent,\n"
@@ -159,7 +161,8 @@ def main():
                             if not KANJI.search(tail) and r.endswith(k2h(tail)): g["reading"] = r[: len(r) - len(tail)]
                     if not g["reading"]: g["reading"] = "?"
                 rom = romaji(f["romaji"])
-                for fa, fb in l.pop("_rfix"): rom = rom.replace(fa, fb)  # sửa romaji theo ngữ cảnh (行った = itta, không phải okonatta)
+                for fa, fb in l.pop("_rfix"): rom = rom.replace(fa, fb)
+                rom = re.sub(r"(^|[.!?]\s+)([a-zāīūēō])", lambda m: m.group(1) + m.group(2).upper(), rom)  # viết hoa đầu câu sau khi sửa  # sửa romaji theo ngữ cảnh (行った = itta, không phải okonatta)
                 ln = dict(start=l["start"], end=l["end"], ja=l["ja"], furigana=f["furigana"], romaji=rom,
                           translations=l["translations"], vocab=voc)
                 if l["grammarNote"]: ln["grammarNote"] = l["grammarNote"]  # câu đệm ngắn có thể không có giải thích
@@ -168,13 +171,21 @@ def main():
                 print("  skip run: kanji without reading"); continue
             base = f"{series}-{slug(c['titles']['en'].split(':')[-1])}"
             pid, k = base, 2
-            while os.path.exists(os.path.join(ROOT, f"content/videos/{pid}.json")) or pid in [b[0] for b in built]:
+            _same = [os.path.basename(x)[:-5] for x in glob.glob(os.path.join(ROOT, "content/videos/*.json"))
+                     if json.load(open(x, encoding="utf-8")).get("youtubeId") == a.vid]
+            if len(_same) == 1 and len(d["clips"]) == 1: base = pid = _same[0]  # dựng lại: giữ id cũ (kể cả đã đổi tên)
+            def _taken(q):  # dựng lại cùng video thì ghi đè gói cũ, không tạo -2
+                fp = os.path.join(ROOT, f"content/videos/{q}.json")
+                return q in [b[0] for b in built] or (os.path.exists(fp) and json.load(open(fp, encoding="utf-8")).get("youtubeId") != a.vid)
+            while _taken(pid):
                 pid = f"{base}-{k}"; k += 1
             ti, tj = teaser(lines)
             pack = dict(kind="video", id=pid, youtubeId=a.vid, titles={x: c["titles"][x].strip() for x in LANGS}, level=level,
                         category=d["category"], durationSec=d["meta"]["duration"], lines=lines,
                         teaser=dict(start=lines[ti]["start"], end=lines[tj]["end"], assPath=f"/teasers/{pid}.ass"), free=False, standard=2)
             if d.get("episode"): pack["episode"] = True
+            _fp = os.path.join(ROOT, f"content/videos/{pid}.json")
+            if os.path.exists(_fp) and json.load(open(_fp, encoding="utf-8")).get("free"): pack["free"] = True  # dựng lại giữ free
             span = lines[-1]["end"] - lines[0]["start"]
             built.append((pid, len(lines), span, sum(len(l["vocab"]) for l in lines)))
             if a.dry_run: continue
