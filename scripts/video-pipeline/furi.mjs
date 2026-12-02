@@ -47,6 +47,22 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
       // お腹が空く = すく (kuromoji đọc あく)
       const hara = t.basic_form === "空く" && ti >= 2 && toks[ti-1].surface_form === "が" && /腹$/.test(toks[ti-2].surface_form);
       if (hara && rd.startsWith("ア")) rd = "ス" + rd.slice(1);
+      // 「AとBの間」 = あいだ (kuromoji hay đọc ま)
+      const aida = t.surface_form === "間" && ti >= 1 && toks[ti-1].surface_form === "の" && k2h(rd) !== "あいだ";
+      if (aida) rd = "アイダ";
+      // màu: 緑色 = みどりいろ, 何色 = なにいろ (kuromoji hay đọc しょく/なん)
+      const IRO = { 緑: "ミドリ", 黒: "クロ", 白: "シロ", 赤: "アカ", 青: "アオ", 紫: "ムラサキ", 灰: "ハイ", 黄: "キ", 茶: "チャ", 金: "キン", 銀: "ギン", 桃: "モモ", 水: "ミズ", 翡翠: "ヒスイ" };
+      let iro = null;
+      if (/色$/.test(t.surface_form) && /ショク$/.test(rd)) {
+        const head = t.surface_form.slice(0, -1);
+        if (!head) iro = "イロ"; else if (IRO[head]) iro = IRO[head] + "イロ";
+        if (iro) rd = iro;
+      }
+      const nani = t.surface_form === "何" && toks[ti+1] && toks[ti+1].surface_form === "色";
+      if (nani) rd = "ナニ";
+      // 雨/雪が(たくさん)降ります = ふります, không phải 降ります(おります)
+      const furu = t.surface_form.startsWith("降") && t.basic_form === "降りる" && /[雨雪]が/.test(ja) && rd.startsWith("オ");
+      if (furu) rd = "フ" + rd.slice(1);
       for (const s of furiOf(t.surface_form, t.surface_form === "後" && k2h(rd) === "のち" ? "あと" : rd)) {  // 後 trong văn nói gần như luôn là あと
         const last = segs[segs.length - 1];
         if (!s.reading && last && !last.reading) last.surface += s.surface; else segs.push({ ...s });
@@ -57,6 +73,11 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
       if (/[A-Za-z0-9]/.test(t.surface_form)) pron = t.surface_form;
       if (t.surface_form === "後" && k2h(pron) === "のち") pron = "アト";
       if (hara && pron.startsWith("ア")) pron = "ス" + pron.slice(1);
+      if (aida) pron = "アイダ";
+      if (iro) pron = iro;
+      if (nani) pron = "ナニ";
+      if (furu && pron.startsWith("オ")) pron = "フ" + pron.slice(1);
+      if (t.surface_form.startsWith("日本") && k2h(pron).startsWith("にっぽん")) pron = "ニホン" + pron.slice(4);  // văn nói thường là にほん
       const prevPos = words.length && !words[words.length-1].p ? words[words.length-1].pos : null;
       const joinPrev = (t.pos === "助動詞" && ["動詞","助動詞","形容詞"].includes(prevPos)) || (t.pos === "動詞" && t.pos_detail_1 === "非自立") || t.pos_detail_1 === "接尾" || (t.pos==="助詞" && t.pos_detail_1==="接続助詞" && ["て","で"].includes(t.surface_form));
       words.push({ r: /[A-Za-z0-9]/.test(pron) ? pron : romaji(k2h(pron)), j: joinPrev, pos: t.pos });
