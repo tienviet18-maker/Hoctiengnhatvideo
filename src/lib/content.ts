@@ -47,8 +47,6 @@ import video8 from "../../content/videos/teppei-cinema-tickets.json";
 import video9 from "../../content/videos/teppei-cinema-day.json";
 import video12 from "../../content/videos/teppei-restaurant-japanese.json";
 import video13 from "../../content/videos/teppei-supermarket-japanese.json";
-import video14 from "../../content/videos/teppei-no-progress-feeling.json";
-import video18 from "../../content/videos/teppei-vocabulary-memory.json";
 import video21 from "../../content/videos/teppei-keigo-polite.json";
 import video22 from "../../content/videos/teppei-pronunciation-pitch.json";
 import video24 from "../../content/videos/teppei-speaking-styles.json";
@@ -159,6 +157,8 @@ import video139 from "../../content/videos/teppei-not-confident-speaking-japanes
 import video140 from "../../content/videos/teppei-how-to-stay-motivated.json";
 import video141 from "../../content/videos/teppei-making-time-to-study.json";
 import video142 from "../../content/videos/teppei-japanese-at-hotels-and.json";
+import video143 from "../../content/videos/teppei-when-you-dont-feel.json";
+import video144 from "../../content/videos/teppei-remembering-vocabulary-and-tokyo.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -925,8 +925,6 @@ export const VIDEOS: VideoContent[] = [
   video9 as unknown as VideoContent,
   video12 as unknown as VideoContent,
   video13 as unknown as VideoContent,
-  video14 as unknown as VideoContent,
-  video18 as unknown as VideoContent,
   video21 as unknown as VideoContent,
   video22 as unknown as VideoContent,
   video24 as unknown as VideoContent,
@@ -1037,6 +1035,8 @@ export const VIDEOS: VideoContent[] = [
   video140 as unknown as VideoContent,
   video141 as unknown as VideoContent,
   video142 as unknown as VideoContent,
+  video143 as unknown as VideoContent,
+  video144 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---

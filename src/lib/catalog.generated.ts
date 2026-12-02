@@ -154,38 +154,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 320
  },
  {
-  "id": "teppei-no-progress-feeling",
-  "youtubeId": "Kcivq8GOpA4",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1605: When You Can't Feel Progress",
-   "vi": "Podcast cho người mới học #1605: Khi không cảm thấy tiến bộ"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 313,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 66,
-  "clipEnd": 267
- },
- {
-  "id": "teppei-vocabulary-memory",
-  "youtubeId": "GAKCj6UFOc8",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1601: Remembering Vocabulary",
-   "vi": "Podcast cho người mới học #1601: Nhớ từ vựng"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 342,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 32,
-  "clipEnd": 231
- },
- {
   "id": "teppei-keigo-polite",
   "youtubeId": "-eF7RvHi7ug",
   "titles": {
@@ -2241,6 +2209,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 325
+ },
+ {
+  "id": "teppei-when-you-dont-feel",
+  "youtubeId": "Kcivq8GOpA4",
+  "titles": {
+   "vi": "Teppei: Khi không thấy mình tiến bộ",
+   "en": "Teppei: When You Don't Feel Progress",
+   "zh-Hans": "Teppei：感觉不到进步的时候",
+   "zh-Hant": "Teppei：感覺不到進步的時候",
+   "ko": "Teppei: 실력이 느는 게 안 느껴질 때",
+   "tl": "Teppei: Kapag hindi mo ramdam ang pag-unlad",
+   "ne": "Teppei: प्रगति महसुस नहुँदा",
+   "id": "Teppei: Saat tidak merasa ada kemajuan",
+   "pt": "Teppei: Quando você não sente progresso",
+   "my": "Teppei: တိုးတက်မှု မခံစားရတဲ့အခါ",
+   "th": "Teppei: เมื่อรู้สึกว่าไม่พัฒนา"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 315,
+  "free": true,
+  "lineCount": 65,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 315
+ },
+ {
+  "id": "teppei-remembering-vocabulary-and-tokyo",
+  "youtubeId": "GAKCj6UFOc8",
+  "titles": {
+   "vi": "Teppei: Nhớ từ vựng thế nào (và thông báo tàu ở Tokyo)",
+   "en": "Teppei: Remembering Vocabulary (and Tokyo Train Announcements)",
+   "zh-Hans": "Teppei：怎么记住单词（还有东京电车广播）",
+   "zh-Hant": "Teppei：怎麼記住單詞（還有東京電車廣播）",
+   "ko": "Teppei: 단어 외우는 법 (도쿄 전철 안내 방송)",
+   "tl": "Teppei: Pag-alala sa bokabularyo (at anunsyo sa tren ng Tokyo)",
+   "ne": "Teppei: शब्द कसरी सम्झने (र टोकियो रेलको घोषणा)",
+   "id": "Teppei: Cara mengingat kosakata (dan pengumuman kereta Tokyo)",
+   "pt": "Teppei: Como memorizar vocabulário (e avisos de trem em Tóquio)",
+   "my": "Teppei: ဝေါဟာရ မှတ်နည်း (တိုကျို ရထား ကြေညာချက်)",
+   "th": "Teppei: จำคำศัพท์อย่างไร (กับประกาศรถไฟโตเกียว)"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 345,
+  "free": true,
+  "lineCount": 71,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 345
  }
 ];
 
@@ -19459,7 +19477,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-speaking-confidence": "teppei-not-confident-speaking-japanese",
   "teppei-keeping-motivation": "teppei-how-to-stay-motivated",
   "teppei-making-study-time": "teppei-making-time-to-study",
-  "teppei-hotel-japanese": "teppei-japanese-at-hotels-and"
+  "teppei-hotel-japanese": "teppei-japanese-at-hotels-and",
+  "teppei-no-progress-feeling": "teppei-when-you-dont-feel",
+  "teppei-vocabulary-memory": "teppei-remembering-vocabulary-and-tokyo"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
