@@ -1,7 +1,7 @@
-# QC — gói video teppei-supermarket-japanese
+# QC — teppei-supermarket-japanese
 
-- **Nguồn**: Nihongo con Teppei, series "Japanese podcast for beginners" #1586『スーパーで使う日本語について！』(youtubeId `-rFfjeQfZkY`, 582 giây).
-- **Nguồn phụ đề**: phụ đề TỰ ĐỘNG của YouTube, lấy bằng yt-dlp qua client iOS. Lỗi ASR "加を取って" đã sửa thành 籠を取って (giỏ mua hàng).
-- **Đã sửa lỗi ASR + gộp phụ đề cuộn**: 6 câu trọn (hỏi đồ ở đâu, đừng lo, người dị ứng xem mặt sau bao bì, lấy giỏ, mua trái cây, quầy tự thanh toán) — furigana, romaji, dịch Việt + Anh, 4 từ vựng.
-- **Mốc thời gian**: theo ranh giới đoạn phụ đề tự động, sai số khoảng ±2 giây ở vài ranh — chờ Claude rà bằng tai ở vòng kiểm duyệt cuối.
-- **Teaser**: đoạn 120.92–255.48, file .ass 2 lớp Nhật + Việt sinh tự động từ cùng dữ liệu câu.
+- **Nguồn**: kênh 「Teppei」, video 「Japanese podcast for beginners (Nihongo con Teppei)#1586「スーパーで使う日本語について！」」 (youtubeId `-rFfjeQfZkY`, 585 giây). Kiểm tự động khi làm gói: cho nhúng, công khai, chạy từ IP ở Nhật.
+- **Clip**: 1.39–579.11 (578 giây, 99 dòng).
+- **Dây chuyền**: `scripts/video-pipeline` — Whisper (âm thanh tải tạm, đã xoá) + phụ đề tự động YouTube; Gemini sửa chính tả/dấu câu theo 2 bản nghe, bỏ câu không chắc (0 câu bị bỏ trong đoạn), dịch + giải thích 11 ngôn ngữ; furigana kuromoji; cấp từ vựng theo `data/jlpt/`. Claude duyệt mẫu tiếng Việt/Anh theo lô.
+- **Mốc thời gian**: theo Whisper.
+- **Cấp độ**: N5.

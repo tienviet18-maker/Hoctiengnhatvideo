@@ -1,7 +1,7 @@
-# QC — gói video teppei-restaurant-japanese
+# QC — teppei-restaurant-japanese
 
-- **Nguồn**: Nihongo con Teppei, series "Japanese podcast for beginners" #1587『レストランでの日本語について！』(youtubeId `C2h06jqJcH0`, 561 giây).
-- **Nguồn phụ đề**: phụ đề TỰ ĐỘNG của YouTube, lấy bằng yt-dlp qua client iOS.
-- **Đã sửa lỗi ASR + gộp phụ đề cuộn**: 6 câu trọn là trọn bộ mẫu câu nhà hàng thiết yếu (được hỏi 何名様でしょうか → trả lời số người → こちらへどうぞ → 少々お待ちください → gọi món これを1つお願いします → お待たせしました) — furigana, romaji, dịch Việt + Anh, 3 từ vựng. Đây là gói video thực hành hội thoại giá trị nhất trong các gói Teppei đến nay.
-- **Mốc thời gian**: theo ranh giới đoạn phụ đề tự động, sai số khoảng ±2 giây ở vài ranh — chờ Claude rà bằng tai ở vòng kiểm duyệt cuối.
-- **Teaser**: đoạn 101.52–190.76, file .ass 2 lớp Nhật + Việt sinh tự động từ cùng dữ liệu câu.
+- **Nguồn**: kênh 「Teppei」, video 「Japanese podcast for beginners (Nihongo con Teppei)#1587「レストランでの日本語について！」」 (youtubeId `C2h06jqJcH0`, 565 giây). Kiểm tự động khi làm gói: cho nhúng, công khai, chạy từ IP ở Nhật.
+- **Clip**: 0.0–557.85 (558 giây, 104 dòng).
+- **Dây chuyền**: `scripts/video-pipeline` — Whisper (âm thanh tải tạm, đã xoá) + phụ đề tự động YouTube; Gemini sửa chính tả/dấu câu theo 2 bản nghe, bỏ câu không chắc (0 câu bị bỏ trong đoạn), dịch + giải thích 11 ngôn ngữ; furigana kuromoji; cấp từ vựng theo `data/jlpt/`. Claude duyệt mẫu tiếng Việt/Anh theo lô.
+- **Mốc thời gian**: theo Whisper.
+- **Cấp độ**: N5.

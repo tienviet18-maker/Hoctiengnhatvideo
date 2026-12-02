@@ -77,33 +77,51 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "id": "teppei-restaurant-japanese",
   "youtubeId": "C2h06jqJcH0",
   "titles": {
-   "en": "Japanese Podcast for Beginners #1587: Japanese at Restaurants",
-   "vi": "Podcast cho người mới học #1587: Tiếng Nhật ở nhà hàng"
+   "vi": "Teppei: Tiếng Nhật ở nhà hàng",
+   "en": "Teppei: Japanese at Restaurants",
+   "zh-Hans": "Teppei：在餐厅用的日语",
+   "zh-Hant": "Teppei：在餐廳用的日語",
+   "ko": "Teppei: 레스토랑에서 쓰는 일본어",
+   "tl": "Teppei: Japanese sa restawran",
+   "ne": "Teppei: रेस्टुरेन्टमा जापानी",
+   "id": "Teppei: Bahasa Jepang di restoran",
+   "pt": "Teppei: Japonês em restaurantes",
+   "my": "Teppei: စားသောက်ဆိုင်မှာ ဂျပန်စကား",
+   "th": "Teppei: ภาษาญี่ปุ่นในร้านอาหาร"
   },
   "level": "N5",
   "category": "podcast",
-  "durationSec": 561,
+  "durationSec": 565,
   "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 99,
-  "clipEnd": 268
+  "lineCount": 104,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 565
  },
  {
   "id": "teppei-supermarket-japanese",
   "youtubeId": "-rFfjeQfZkY",
   "titles": {
-   "en": "Japanese Podcast for Beginners #1586: Japanese at Supermarkets",
-   "vi": "Podcast cho người mới học #1586: Tiếng Nhật ở siêu thị"
+   "vi": "Teppei: Tiếng Nhật dùng ở siêu thị",
+   "en": "Teppei: Japanese You Use at the Supermarket",
+   "zh-Hans": "Teppei：在超市用的日语",
+   "zh-Hant": "Teppei：在超市用的日語",
+   "ko": "Teppei: 슈퍼에서 쓰는 일본어",
+   "tl": "Teppei: Japanese na ginagamit sa supermarket",
+   "ne": "Teppei: सुपरमार्केटमा प्रयोग हुने जापानी",
+   "id": "Teppei: Bahasa Jepang di supermarket",
+   "pt": "Teppei: Japonês para usar no supermercado",
+   "my": "Teppei: စူပါမားကတ်မှာ သုံးတဲ့ ဂျပန်စကား",
+   "th": "Teppei: ภาษาญี่ปุ่นที่ใช้ในซูเปอร์มาร์เก็ต"
   },
   "level": "N5",
   "category": "podcast",
-  "durationSec": 582,
+  "durationSec": 585,
   "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 118,
-  "clipEnd": 320
+  "lineCount": 99,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 585
  },
  {
   "id": "akane-cafe-order",
