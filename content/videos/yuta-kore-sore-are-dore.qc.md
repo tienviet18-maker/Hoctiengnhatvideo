@@ -1,4 +1,4 @@
-# QC — yuta-kocchi-mukou
+# QC — yuta-kore-sore-are-dore
 
 - **Nguồn**: kênh 「Nihongo-Learning」, video 「Comprehensible Japanese Beginner これ、それ、 あれ、どれ」 (youtubeId `ETeWHyYOifk`, 470 giây). Kiểm tự động khi làm gói: cho nhúng, công khai, chạy từ IP ở Nhật.
 - **Clip**: 0.3–449.91 (450 giây, 77 dòng).

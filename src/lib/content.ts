@@ -96,12 +96,6 @@ import video73 from "../../content/videos/akane-cafe-diary-order.json";
 import video74 from "../../content/videos/akane-diary-job-stories.json";
 import video81 from "../../content/videos/yuta-weather-sun-rain.json";
 import video82 from "../../content/videos/yuta-weather-snow-thunder.json";
-import video83 from "../../content/videos/yuta-clothes-wearing.json";
-import video84 from "../../content/videos/yuta-clothes-buying.json";
-import video89 from "../../content/videos/yuta-outside-river.json";
-import video90 from "../../content/videos/yuta-outside-actions.json";
-import video93 from "../../content/videos/yuta-bicycle-ride.json";
-import video94 from "../../content/videos/yuta-bicycle-parts.json";
 import video97 from "../../content/videos/akane-failure-challenge.json";
 import video98 from "../../content/videos/akane-failure-lesson.json";
 import video99 from "../../content/videos/peppa-pancake-batter.json";
@@ -151,6 +145,10 @@ import video158 from "../../content/videos/yuta-feelings-happy-sad-excited.json"
 import video159 from "../../content/videos/yuta-a-midnight-trip-to.json";
 import video160 from "../../content/videos/yuta-learn-with-a-book.json";
 import video161 from "../../content/videos/yuta-kore-sore-are-dore.json";
+import video162 from "../../content/videos/yuta-learn-with-clothes.json";
+import video163 from "../../content/videos/yuta-5-kinds-of-weather.json";
+import video164 from "../../content/videos/yuta-outside-by-the-river.json";
+import video165 from "../../content/videos/yuta-learn-with-a-bicycle.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -966,12 +964,6 @@ export const VIDEOS: VideoContent[] = [
   video74 as unknown as VideoContent,
   video81 as unknown as VideoContent,
   video82 as unknown as VideoContent,
-  video83 as unknown as VideoContent,
-  video84 as unknown as VideoContent,
-  video89 as unknown as VideoContent,
-  video90 as unknown as VideoContent,
-  video93 as unknown as VideoContent,
-  video94 as unknown as VideoContent,
   video97 as unknown as VideoContent,
   video98 as unknown as VideoContent,
   video99 as unknown as VideoContent,
@@ -1021,6 +1013,10 @@ export const VIDEOS: VideoContent[] = [
   video159 as unknown as VideoContent,
   video160 as unknown as VideoContent,
   video161 as unknown as VideoContent,
+  video162 as unknown as VideoContent,
+  video163 as unknown as VideoContent,
+  video164 as unknown as VideoContent,
+  video165 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---

@@ -81,7 +81,7 @@ def teaser(lines):
 
 
 def write_ass(pid, lines, i, j):
-    hdr = open(os.path.join(ROOT, "public/teasers/yuta-kore-are.ass"), encoding="utf-8").read().split("[Events]")[0]
+    hdr = open(os.path.join(HERE, "teaser-header.ass"), encoding="utf-8").read().split("[Events]")[0]
     t0, t1 = lines[i]["start"], lines[j]["end"]
     ts = lambda x: f"{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}"
     ev = []
@@ -159,9 +159,10 @@ def main():
                         elif surf.startswith(g["surface"]) and r and len(surf) > len(g["surface"]):
                             tail = surf[len(g["surface"]):]  # okurigana: 引き -> 引(ひ)き
                             if not KANJI.search(tail) and r.endswith(k2h(tail)): g["reading"] = r[: len(r) - len(tail)]
-                    if not g["reading"]: g["reading"] = "?"
+                    if not g["reading"] or g["reading"] == g["surface"]: g["reading"] = "?"  # kuromoji không biết chữ: bắt sửa bằng R
                 rom = romaji(f["romaji"])
                 for fa, fb in l.pop("_rfix"): rom = rom.replace(fa, fb)
+                rom = re.sub(r"\b([Yy])u uta\b", r"\1ūta", rom)  # ゆうた (tên) bị tách ゆ+うた
                 rom = re.sub(r"(^|[.!?]\s+)([a-zāīūēō])", lambda m: m.group(1) + m.group(2).upper(), rom)  # viết hoa đầu câu sau khi sửa  # sửa romaji theo ngữ cảnh (行った = itta, không phải okonatta)
                 ln = dict(start=l["start"], end=l["end"], ja=l["ja"], furigana=f["furigana"], romaji=rom,
                           translations=l["translations"], vocab=voc)
