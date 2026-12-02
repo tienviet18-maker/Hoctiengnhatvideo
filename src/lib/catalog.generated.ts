@@ -1715,31 +1715,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 307
  },
  {
-  "id": "annnews-autumn-leaves-reach-tokyo",
-  "youtubeId": "xYZ3tALPvFU",
-  "titles": {
-   "vi": "Tin tức ANN: Lá đỏ đến Tokyo, trời ấm như tháng 10",
-   "en": "ANN News: Autumn leaves reach Tokyo, October-like warmth",
-   "zh-Hans": "ANN新闻：红叶抵达东京，暖如10月",
-   "zh-Hant": "ANN新聞：紅葉抵達東京，暖如10月",
-   "ko": "ANN 뉴스: 단풍 도쿄 도착, 10월 같은 따뜻함",
-   "tl": "ANN Balita: Taglagas na dahon sa Tokyo, init ng Oktubre",
-   "ne": "ANN समाचार: टोकियोमा शरदका पात, अक्टोबरजस्तो न्यानो",
-   "id": "Berita ANN: Daun musim gugur tiba di Tokyo, hangat seperti Oktober",
-   "pt": "Notícias ANN: Folhas de outono em Tóquio, calor de outubro",
-   "my": "ANN သတင်း: တိုကျိုကို ရွက်နီရောက်၊ အောက်တိုဘာလို နွေး",
-   "th": "ข่าว ANN: ใบไม้เปลี่ยนสีถึงโตเกียว อุ่นเหมือนตุลาคม"
-  },
-  "level": "N2",
-  "category": "news",
-  "durationSec": 172,
-  "free": false,
-  "lineCount": 18,
-  "episode": true,
-  "clipStart": 0,
-  "clipEnd": 172
- },
- {
   "id": "cooking3min-meatball-soup-with-lots",
   "youtubeId": "jeNYfsjLiZY",
   "titles": {
@@ -1763,31 +1738,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 389
- },
- {
-  "id": "cooking3min-stir-fried-beef-konnyaku",
-  "youtubeId": "u8Qwq_wRlSI",
-  "titles": {
-   "vi": "3 Phút Nấu Ăn: Bò xào ngưu bàng và konnyaku",
-   "en": "3-Minute Cooking: Stir-fried Beef, Konnyaku and Burdock",
-   "zh-Hans": "3分钟料理：牛肉魔芋牛蒡炒",
-   "zh-Hant": "3分鐘料理：牛肉魔芋牛蒡炒",
-   "ko": "3분 쿠킹: 소고기 곤약 우엉볶음",
-   "tl": "3-Minute Cooking: Ginisang baka, konnyaku at burdock",
-   "ne": "३ मिनेट कुकिङ: गाईको मासु, कोन्याकु र बर्डक भुटेको",
-   "id": "3-Minute Cooking: Tumis sapi, konnyaku, dan gobo",
-   "pt": "Culinária em 3 Minutos: Refogado de carne, konnyaku e bardana",
-   "my": "၃ မိနစ် ချက်ပြုတ်နည်း- အမဲသား၊ ကွန်ညာကူနဲ့ ဂေါ်ဘိုး ကြော်",
-   "th": "ทำอาหาร 3 นาที: ผัดเนื้อ บุก และโกโบ"
-  },
-  "level": "N3",
-  "category": "cooking",
-  "durationSec": 384,
-  "free": false,
-  "lineCount": 103,
-  "episode": true,
-  "clipStart": 0,
-  "clipEnd": 384
  },
  {
   "id": "teppei-about-grammar",
@@ -2065,31 +2015,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 275
  },
  {
-  "id": "teppei-making-time-to-study",
-  "youtubeId": "o98AN6fmnug",
-  "titles": {
-   "vi": "Teppei: Tìm thời gian học khi bận rộn",
-   "en": "Teppei: Making Time to Study",
-   "zh-Hans": "Teppei：如何挤出学习时间",
-   "zh-Hant": "Teppei：如何擠出學習時間",
-   "ko": "Teppei: 공부할 시간 만들기",
-   "tl": "Teppei: Paglalaan ng oras para mag-aral",
-   "ne": "Teppei: पढ्ने समय कसरी निकाल्ने",
-   "id": "Teppei: Menyisihkan waktu belajar",
-   "pt": "Teppei: Como arranjar tempo para estudar",
-   "my": "Teppei: လေ့လာချိန် ဖန်တီးခြင်း",
-   "th": "Teppei: หาเวลาเรียนเมื่อยุ่ง"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 325,
-  "free": true,
-  "lineCount": 69,
-  "episode": true,
-  "clipStart": 0,
-  "clipEnd": 325
- },
- {
   "id": "teppei-japanese-at-hotels-and",
   "youtubeId": "JN8g7_P4IRM",
   "titles": {
@@ -2163,31 +2088,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 345
- },
- {
-  "id": "teppei-i-slept-so-well",
-  "youtubeId": "3z_NgINAyak",
-  "titles": {
-   "vi": "Teppei: Ngủ ngon thật đã! Giấc ngủ và việc học",
-   "en": "Teppei: I Slept So Well! Sleep and Studying",
-   "zh-Hans": "Teppei：睡得真好！睡眠与学习",
-   "zh-Hant": "Teppei：睡得真好！睡眠與學習",
-   "ko": "Teppei: 푹 잤다! 잠과 공부",
-   "tl": "Teppei: Ang sarap ng tulog! Tulog at pag-aaral",
-   "ne": "Teppei: राम्रो निद्रा! निद्रा र पढाइ",
-   "id": "Teppei: Tidur nyenyak! Tidur dan belajar",
-   "pt": "Teppei: Dormi muito bem! Sono e estudo",
-   "my": "Teppei: ကောင်းကောင်း အိပ်ခဲ့တယ်! အိပ်ခြင်းနဲ့ လေ့လာခြင်း",
-   "th": "Teppei: นอนหลับสบาย! การนอนกับการเรียน"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 300,
-  "free": true,
-  "lineCount": 60,
-  "episode": true,
-  "clipStart": 0,
-  "clipEnd": 300
  },
  {
   "id": "teppei-movie-theaters-in-japan",
@@ -2288,6 +2188,106 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 405
+ },
+ {
+  "id": "cooking3min-stir-fried-beef-konnyaku",
+  "youtubeId": "u8Qwq_wRlSI",
+  "titles": {
+   "vi": "3 Phút Nấu Ăn: Bò xào ngưu bàng và konnyaku",
+   "en": "3-Minute Cooking: Stir-fried Beef, Konnyaku and Burdock",
+   "zh-Hans": "3分钟料理：牛肉魔芋牛蒡炒",
+   "zh-Hant": "3分鐘料理：牛肉魔芋牛蒡炒",
+   "ko": "3분 쿠킹: 소고기 곤약 우엉볶음",
+   "tl": "3-Minute Cooking: Ginisang baka, konnyaku at burdock",
+   "ne": "३ मिनेट कुकिङ: गाईको मासु, कोन्याकु र बर्डक भुटेको",
+   "id": "3-Minute Cooking: Tumis sapi, konnyaku, dan gobo",
+   "pt": "Culinária em 3 Minutos: Refogado de carne, konnyaku e bardana",
+   "my": "၃ မိနစ် ချက်ပြုတ်နည်း- အမဲသား၊ ကွန်ညာကူနဲ့ ဂေါ်ဘိုး ကြော်",
+   "th": "ทำอาหาร 3 นาที: ผัดเนื้อ บุก และโกโบ"
+  },
+  "level": "N3",
+  "category": "cooking",
+  "durationSec": 384,
+  "free": false,
+  "lineCount": 103,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 384
+ },
+ {
+  "id": "teppei-i-slept-so-well",
+  "youtubeId": "3z_NgINAyak",
+  "titles": {
+   "vi": "Teppei: Ngủ ngon thật đã! Giấc ngủ và việc học",
+   "en": "Teppei: I Slept So Well! Sleep and Studying",
+   "zh-Hans": "Teppei：睡得真好！睡眠与学习",
+   "zh-Hant": "Teppei：睡得真好！睡眠與學習",
+   "ko": "Teppei: 푹 잤다! 잠과 공부",
+   "tl": "Teppei: Ang sarap ng tulog! Tulog at pag-aaral",
+   "ne": "Teppei: राम्रो निद्रा! निद्रा र पढाइ",
+   "id": "Teppei: Tidur nyenyak! Tidur dan belajar",
+   "pt": "Teppei: Dormi muito bem! Sono e estudo",
+   "my": "Teppei: ကောင်းကောင်း အိပ်ခဲ့တယ်! အိပ်ခြင်းနဲ့ လေ့လာခြင်း",
+   "th": "Teppei: นอนหลับสบาย! การนอนกับการเรียน"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 300,
+  "free": true,
+  "lineCount": 60,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 300
+ },
+ {
+  "id": "teppei-making-time-to-study",
+  "youtubeId": "o98AN6fmnug",
+  "titles": {
+   "vi": "Teppei: Tìm thời gian học khi bận rộn",
+   "en": "Teppei: Making Time to Study",
+   "zh-Hans": "Teppei：如何挤出学习时间",
+   "zh-Hant": "Teppei：如何擠出學習時間",
+   "ko": "Teppei: 공부할 시간 만들기",
+   "tl": "Teppei: Paglalaan ng oras para mag-aral",
+   "ne": "Teppei: पढ्ने समय कसरी निकाल्ने",
+   "id": "Teppei: Menyisihkan waktu belajar",
+   "pt": "Teppei: Como arranjar tempo para estudar",
+   "my": "Teppei: လေ့လာချိန် ဖန်တီးခြင်း",
+   "th": "Teppei: หาเวลาเรียนเมื่อยุ่ง"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 325,
+  "free": true,
+  "lineCount": 69,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 325
+ },
+ {
+  "id": "annnews-autumn-leaves-reach-tokyo",
+  "youtubeId": "xYZ3tALPvFU",
+  "titles": {
+   "vi": "Tin tức ANN: Lá đỏ đến Tokyo, trời ấm như tháng 10",
+   "en": "ANN News: Autumn leaves reach Tokyo, October-like warmth",
+   "zh-Hans": "ANN新闻：红叶抵达东京，暖如10月",
+   "zh-Hant": "ANN新聞：紅葉抵達東京，暖如10月",
+   "ko": "ANN 뉴스: 단풍 도쿄 도착, 10월 같은 따뜻함",
+   "tl": "ANN Balita: Taglagas na dahon sa Tokyo, init ng Oktubre",
+   "ne": "ANN समाचार: टोकियोमा शरदका पात, अक्टोबरजस्तो न्यानो",
+   "id": "Berita ANN: Daun musim gugur tiba di Tokyo, hangat seperti Oktober",
+   "pt": "Notícias ANN: Folhas de outono em Tóquio, calor de outubro",
+   "my": "ANN သတင်း: တိုကျိုကို ရွက်နီရောက်၊ အောက်တိုဘာလို နွေး",
+   "th": "ข่าว ANN: ใบไม้เปลี่ยนสีถึงโตเกียว อุ่นเหมือนตุลาคม"
+  },
+  "level": "N2",
+  "category": "news",
+  "durationSec": 172,
+  "free": false,
+  "lineCount": 18,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 172
  },
  {
   "id": "teppei-before-and-after-the",

@@ -388,7 +388,7 @@ def hand(vid, fixes):
     ap = os.path.join(HERE, "raw", f"{vid}.ann.json")
     A = json.load(open(ap, encoding="utf-8")); c = A["clips"]["0"]; level = raw.get("level", "N4")
     by = {l["i"]: l for l in c["lines"]}
-    gset, notes, changed = {}, {}, set()
+    gset, notes, changed, reads, rfix = {}, {}, set(), {}, {}
     for row in open(fixes, encoding="utf-8"):
         f = row.rstrip("\n").split("\t")
         if not f[0] or f[0].startswith("#"):
@@ -402,6 +402,9 @@ def hand(vid, fixes):
             gset[i] = [x for x in (f[2] if len(f) > 2 else "").split(",") if x in GB]; continue
         if f[1] == "N":
             notes[i] = dict(zip(HAND, f[2:12])); continue
+        if f[1] == "R":  # cách đọc theo ngữ cảnh: `i R 行=い ...`; romaji: `@okonatta=itta`
+            reads[i] = [dict(zip(("surface", "reading"), x.split("=", 1))) for x in f[2:] if "=" in x and not x.startswith("@")]
+            rfix[i] = [x[1:].split("=", 1) for x in f[2:] if x.startswith("@") and "=" in x]; continue
         if f[1] == "T":
             l = by.get(i)
             if not l or not l.get("keep"):
@@ -425,6 +428,10 @@ def hand(vid, fixes):
             gn = {x: (mine[x] + (" " + gn[x] if gn else "")).strip() for x in LANGS}
         if gn:
             l["grammarNote"] = gn
+        if l["i"] in rfix:
+            l["romajiFix"] = rfix[l["i"]]
+        if l["i"] in reads:
+            l["readings"] = [r for r in l.get("readings", []) if r["surface"] not in {x["surface"] for x in reads[l["i"]]}] + reads[l["i"]]
         if "日本" in l["ja"] and not any(r.get("surface") == "日本" for r in l.get("readings", [])):
             l.setdefault("readings", []).append({"surface": "日本", "reading": "にほん"})  # kuromoji hay đọc にっぽん
         miss = [x for x in LANGS if not str(l.get("translations", {}).get(x, "")).strip()]
