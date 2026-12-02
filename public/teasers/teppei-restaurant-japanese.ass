@@ -1,23 +1,26 @@
 [Script Info]
-Title: ViMai Video teaser - teppei-restaurant-japanese (101.52s-190.76s of C2h06jqJcH0)
+Title: Teaser 450.16-495.02 of teppei-restaurant-japanese
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
+WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: JP,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2,0,2,40,40,420,1
-Style: VI,Arial,34,&H00FFE9A8,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2,0,2,40,40,330,1
+Style: JP,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,60,1
+Style: VI,Arial,34,&H00FFF2B2,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,24,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:06.80,JP,,0,0,0,,「何名様でしょうか」と聞かれます。
-Dialogue: 0,0:00:00.00,0:00:06.80,VI,,0,0,0,,Bạn sẽ được hỏi: "Mấy vị ạ?"
-Dialogue: 0,0:00:06.80,0:00:15.80,JP,,0,0,0,,「二人です」と答えます。
-Dialogue: 0,0:00:06.80,0:00:15.80,VI,,0,0,0,,Hãy trả lời: "Hai người."
-Dialogue: 0,0:00:32.80,0:00:39.76,JP,,0,0,0,,「こちらへどうぞ」と言われます。
-Dialogue: 0,0:00:32.80,0:00:39.76,VI,,0,0,0,,Bạn sẽ được mời: "Mời đi lối này."
-Dialogue: 0,0:00:39.76,0:00:47.92,JP,,0,0,0,,「少々お待ちください」と言われることもあります。
-Dialogue: 0,0:00:39.76,0:00:47.92,VI,,0,0,0,,Cũng có khi được nói: "Xin chờ một chút."
-Dialogue: 0,0:01:21.56,0:01:29.24,JP,,0,0,0,,すいません。これを1つお願いします。
-Dialogue: 0,0:01:21.56,0:01:29.24,VI,,0,0,0,,"Xin lỗi. Cho tôi một phần này."
+Dialogue: 0,0:00:00.00,0:00:01.10,JP,,0,0,0,,寿司屋とか、
+Dialogue: 1,0:00:00.00,0:00:01.10,VI,,0,0,0,,quán sushi,
+Dialogue: 0,0:00:01.80,0:00:12.60,JP,,0,0,0,,ちょっと高い店ね。ちょっと高い寿司屋、そば屋、うなぎ屋、そういう所に行くと、メニューが、
+Dialogue: 1,0:00:01.80,0:00:12.60,VI,,0,0,0,,những quán hơi đắt. Đến quán sushi, soba, lươn hơi đắt thì thực đơn
+Dialogue: 0,0:00:13.52,0:00:22.78,JP,,0,0,0,,あの、字だけなんですよね。写真がない。字だけ。それはちょっと難しい。ちょっと難しいです。
+Dialogue: 1,0:00:13.52,0:00:22.78,VI,,0,0,0,,chỉ toàn chữ. Không có ảnh. Chỉ có chữ. Cái đó hơi khó.
+Dialogue: 0,0:00:27.26,0:00:33.44,JP,,0,0,0,,最近はね、寿司屋は多分、写真があるんじゃないかな。
+Dialogue: 1,0:00:27.26,0:00:33.44,VI,,0,0,0,,Dạo này quán sushi chắc có ảnh rồi.
+Dialogue: 0,0:00:34.86,0:00:39.34,JP,,0,0,0,,でも、うなぎとかそばは、写真がないことも多いですね。
+Dialogue: 1,0:00:34.86,0:00:39.34,VI,,0,0,0,,Nhưng quán lươn, soba thì nhiều khi không có ảnh.
+Dialogue: 0,0:00:39.68,0:00:44.86,JP,,0,0,0,,でも、東京、京都、大阪、
+Dialogue: 1,0:00:39.68,0:00:44.86,VI,,0,0,0,,Nhưng ở Tokyo, Kyoto, Osaka,

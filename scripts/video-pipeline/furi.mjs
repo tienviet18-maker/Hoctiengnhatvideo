@@ -50,6 +50,11 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
       // 「AとBの間」 = あいだ (kuromoji hay đọc ま)
       const aida = t.surface_form === "間" && ti >= 1 && toks[ti-1].surface_form === "の" && k2h(rd) !== "あいだ";
       if (aida) rd = "アイダ";
+      if (t.surface_form.startsWith("日本") && rd.startsWith("ニッポン")) rd = "ニホン" + rd.slice(4);  // にほんじん, にほんしき…
+      if (t.surface_form === "鶏肉" && rd === "ケイニク") rd = "トリニク";
+      if (t.surface_form === "入り口" && rd === "イリクチ") rd = "イリグチ";
+      const icchou = t.surface_form === "一" && toks[ti+1] && toks[ti+1].surface_form === "丁";
+      if (icchou) rd = "イッ";
       // màu: 緑色 = みどりいろ, 何色 = なにいろ (kuromoji hay đọc しょく/なん)
       const IRO = { 緑: "ミドリ", 黒: "クロ", 白: "シロ", 赤: "アカ", 青: "アオ", 紫: "ムラサキ", 灰: "ハイ", 黄: "キ", 茶: "チャ", 金: "キン", 銀: "ギン", 桃: "モモ", 水: "ミズ", 翡翠: "ヒスイ" };
       let iro = null;
@@ -74,6 +79,9 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
       if (t.surface_form === "後" && k2h(pron) === "のち") pron = "アト";
       if (hara && pron.startsWith("ア")) pron = "ス" + pron.slice(1);
       if (aida) pron = "アイダ";
+      if (t.surface_form === "鶏肉" && pron === "ケイニク") pron = "トリニク";
+      if (t.surface_form === "入り口" && pron === "イリクチ") pron = "イリグチ";
+      if (icchou) pron = "イッ";
       if (iro) pron = iro;
       if (nani) pron = "ナニ";
       if (furu && pron.startsWith("オ")) pron = "フ" + pron.slice(1);

@@ -107,6 +107,20 @@ def register(ids):
     open(p, "w", encoding="utf-8").write(s)
 
 
+_TSU = {"1": "hitotsu", "2": "futatsu", "3": "mittsu", "4": "yottsu", "5": "itsutsu", "6": "muttsu", "7": "nanatsu", "8": "yattsu", "9": "kokonotsu"}
+_NIN = {"1": "hitori", "2": "futari", "3": "sannin", "4": "yonin", "5": "gonin", "6": "rokunin", "7": "nananin", "8": "hachinin", "9": "kyūnin", "10": "jūnin"}
+_HON = {"1": "ippon", "2": "nihon", "3": "sanbon", "4": "yonhon", "5": "gohon", "6": "roppon", "7": "nanahon", "8": "happon", "9": "kyūhon", "10": "juppon"}
+_SATSU = {"1": "issatsu", "2": "nisatsu", "3": "sansatsu", "4": "yonsatsu", "5": "gosatsu"}
+
+
+def num_counters(rom):
+    """Số + lượng từ: romaji của kuromoji để nguyên chữ số (2nin, 1 tsu) → đọc đúng (futari, hitotsu)."""
+    for tbl, suf in ((_TSU, "tsu"), (_NIN, "nin"), (_HON, "hon"), (_SATSU, "satsu")):
+        rom = re.sub(r"(?<![0-9])(10|[1-9]) ?" + suf + r"(?![a-zō])" if suf != "tsu" else r"(?<![0-9])([1-9]) ?tsu",
+                     lambda m: tbl.get(m.group(1), m.group(0)), rom)
+    return rom
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("vid"); ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
@@ -162,6 +176,7 @@ def main():
                     if not g["reading"] or g["reading"] == g["surface"]: g["reading"] = "?"  # kuromoji không biết chữ: bắt sửa bằng R
                 rom = romaji(f["romaji"])
                 for fa, fb in l.pop("_rfix"): rom = rom.replace(fa, fb)
+                rom = num_counters(rom)
                 rom = re.sub(r"\b([Yy])u uta\b", r"\1ūta", rom)  # ゆうた (tên) bị tách ゆ+うた
                 rom = re.sub(r"(^|[.!?]\s+)([a-zāīūēō])", lambda m: m.group(1) + m.group(2).upper(), rom)  # viết hoa đầu câu sau khi sửa  # sửa romaji theo ngữ cảnh (行った = itta, không phải okonatta)
                 ln = dict(start=l["start"], end=l["end"], ja=l["ja"], furigana=f["furigana"], romaji=rom,
