@@ -74,22 +74,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 113
  },
  {
-  "id": "teppei-cinema-day",
-  "youtubeId": "wj6_PCPt7vQ",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1620: Before and After the Movies",
-   "vi": "Podcast cho người mới học #1620: Trước và sau khi đi xem phim"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 425,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 9,
-  "clipEnd": 233
- },
- {
   "id": "teppei-restaurant-japanese",
   "youtubeId": "C2h06jqJcH0",
   "titles": {
@@ -120,22 +104,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 118,
   "clipEnd": 320
- },
- {
-  "id": "teppei-speaking-styles",
-  "youtubeId": "u6vzmXvxPD0",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1597: Ways of Speaking Japanese",
-   "vi": "Podcast cho người mới học #1597: Các cách nói tiếng Nhật"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 405,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 48,
-  "clipEnd": 198
  },
  {
   "id": "akane-cafe-order",
@@ -2295,6 +2263,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 380
+ },
+ {
+  "id": "teppei-different-ways-of-speaking",
+  "youtubeId": "u6vzmXvxPD0",
+  "titles": {
+   "vi": "Teppei: Nhiều cách nói trong tiếng Nhật (thân mật, phương ngữ, nam nữ)",
+   "en": "Teppei: Different Ways of Speaking Japanese",
+   "zh-Hans": "Teppei：日语的各种说话方式",
+   "zh-Hant": "Teppei：日語的各種說話方式",
+   "ko": "Teppei: 일본어의 여러 가지 말투",
+   "tl": "Teppei: Iba't ibang paraan ng pagsasalita ng Japanese",
+   "ne": "Teppei: जापानी बोल्ने थरीथरी तरिका",
+   "id": "Teppei: Berbagai gaya bicara bahasa Jepang",
+   "pt": "Teppei: Diferentes jeitos de falar japonês",
+   "my": "Teppei: ဂျပန်စကား ပြောပုံ အမျိုးမျိုး",
+   "th": "Teppei: วิธีพูดภาษาญี่ปุ่นแบบต่างๆ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 405,
+  "free": true,
+  "lineCount": 73,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 405
+ },
+ {
+  "id": "teppei-before-and-after-the",
+  "youtubeId": "wj6_PCPt7vQ",
+  "titles": {
+   "vi": "Teppei: Trước và sau khi đi xem phim (kushiage, latte whisky)",
+   "en": "Teppei: Before and After the Movies (Kushiage and Whisky Latte)",
+   "zh-Hans": "Teppei：看电影前后（串炸和威士忌拿铁）",
+   "zh-Hant": "Teppei：看電影前後（串炸和威士忌拿鐵）",
+   "ko": "Teppei: 영화 보기 전과 후 (쿠시아게, 위스키 라테)",
+   "tl": "Teppei: Bago at pagkatapos manood ng sine",
+   "ne": "Teppei: सिनेमा हेर्नुअघि र पछि",
+   "id": "Teppei: Sebelum dan sesudah ke bioskop",
+   "pt": "Teppei: Antes e depois do cinema",
+   "my": "Teppei: ရုပ်ရှင်ကြည့်မတိုင်ခင်နဲ့ ကြည့်ပြီးနောက်",
+   "th": "Teppei: ก่อนและหลังไปดูหนัง"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 430,
+  "free": true,
+  "lineCount": 85,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 430
  }
 ];
 
@@ -19519,7 +19537,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-slept-well": "teppei-i-slept-so-well",
   "teppei-cinema-tickets": "teppei-movie-theaters-in-japan",
   "teppei-keigo-polite": "teppei-keigo-and-polite-speech",
-  "teppei-pronunciation-pitch": "teppei-pronunciation-and-pitch-accent"
+  "teppei-pronunciation-pitch": "teppei-pronunciation-and-pitch-accent",
+  "teppei-speaking-styles": "teppei-different-ways-of-speaking",
+  "teppei-cinema-day": "teppei-before-and-after-the"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
