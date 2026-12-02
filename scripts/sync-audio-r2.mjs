@@ -70,10 +70,21 @@ export function parseBucketSize(text) {
   return Number(m[1].replace(/,/g, "")) * (UNIT[unit] ?? NaN);
 }
 
-/** Dung lượng các bucket R2 khác trong tài khoản (luật 9 GB tính cả tài khoản). */
+/** Tên bucket trong kết quả `wrangler r2 bucket list`. */
+export function parseBucketNames(text) {
+  return [...String(text).matchAll(/^\s*name:\s*(\S+)/gm)].map((m) => m[1]);
+}
+
+/**
+ * Dung lượng các bucket R2 khác trong tài khoản (luật 9 GB tính cả tài khoản).
+ * Đóng chặt khi lỗi: danh sách phải có chính bucket miraigo-media (nếu không, kết quả `bucket list`
+ * bị cụt/lỗi và có thể sót bucket khác, như lần 02/12 đếm thiếu vimai-studio-media thành 0).
+ */
 async function otherBucketsBytes() {
   const { stdout } = await wrangler("r2", "bucket", "list");
-  const names = [...stdout.matchAll(/^name:\s*(\S+)/gm)].map((m) => m[1]).filter((n) => n !== BUCKET);
+  const all = parseBucketNames(stdout);
+  if (!all.includes(BUCKET)) throw new Error(`danh sách bucket không có ${BUCKET} (kết quả wrangler r2 bucket list lỗi hoặc cụt)`);
+  const names = all.filter((n) => n !== BUCKET);
   let sum = 0;
   for (const n of names) {
     const { stdout: info } = await wrangler("r2", "bucket", "info", n);
@@ -150,7 +161,7 @@ async function main() {
     }
   });
   await saveManifest(manifest);
-  console.log(`audio:sync: xong. ${BUCKET} có ${Object.keys(manifest).length} tệp, ${gb(mine)} GB; cả tài khoản ${gb(total)} GB / 9 GB.`);
+  console.log(`audio:sync: xong. ${BUCKET} có ${Object.keys(manifest).length} tệp, ${gb(mine)} GB; cả tài khoản ${gb(total)} GB / 9 GB (bucket khác ${gb(others)} GB).`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
