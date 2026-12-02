@@ -1,0 +1,34 @@
+[Script Info]
+Title: Teaser 415.76-460.76 of yuta-5-kinds-of-weather
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: JP,Arial,44,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,60,1
+Style: VI,Arial,34,&H00FFF2B2,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,2,0,2,24,24,24,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.12,JP,,0,0,0,,なので、僕は雪が好きじゃないです。
+Dialogue: 1,0:00:00.00,0:00:04.12,VI,,0,0,0,,Vì vậy mình không thích tuyết.
+Dialogue: 0,0:00:04.94,0:00:10.16,JP,,0,0,0,,皆さんは、雪が好きですか？それとも嫌いですか？
+Dialogue: 1,0:00:04.94,0:00:10.16,VI,,0,0,0,,Các bạn thích tuyết hay ghét tuyết?
+Dialogue: 0,0:00:11.14,0:00:12.46,JP,,0,0,0,,ぜひ、教えてください。
+Dialogue: 1,0:00:11.14,0:00:12.46,VI,,0,0,0,,Hãy kể cho mình nghe nhé.
+Dialogue: 0,0:00:13.14,0:00:21.48,JP,,0,0,0,,あと、「僕の住んでいる町について」という動画を前に作ったので、
+Dialogue: 1,0:00:13.14,0:00:21.48,VI,,0,0,0,,Với lại trước đây mình có làm video “Về thị trấn mình sống”,
+Dialogue: 0,0:00:21.48,0:00:24.30,JP,,0,0,0,,ぜひ、これもチェックしてください。
+Dialogue: 1,0:00:21.48,0:00:24.30,VI,,0,0,0,,các bạn xem thử nhé.
+Dialogue: 0,0:00:24.30,0:00:28.62,JP,,0,0,0,,最後の天気は、雷です。
+Dialogue: 1,0:00:24.30,0:00:28.62,VI,,0,0,0,,Thời tiết cuối cùng là sấm sét.
+Dialogue: 0,0:00:28.62,0:00:30.06,JP,,0,0,0,,雷です。
+Dialogue: 1,0:00:28.62,0:00:30.06,VI,,0,0,0,,Sấm sét.
+Dialogue: 0,0:00:30.06,0:00:36.02,JP,,0,0,0,,雷は、危ないし、大きな音がします。
+Dialogue: 1,0:00:30.06,0:00:36.02,VI,,0,0,0,,Sấm sét vừa nguy hiểm vừa có tiếng to.
+Dialogue: 0,0:00:36.02,0:00:41.32,JP,,0,0,0,,大きな音がするので、とてもうるさいです。
+Dialogue: 1,0:00:36.02,0:00:41.32,VI,,0,0,0,,Tiếng to nên rất ồn.
+Dialogue: 0,0:00:41.32,0:00:45.00,JP,,0,0,0,,雷は光ります。
+Dialogue: 1,0:00:41.32,0:00:45.00,VI,,0,0,0,,Sét lóe sáng.

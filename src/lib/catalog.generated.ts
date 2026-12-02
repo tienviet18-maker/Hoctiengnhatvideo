@@ -938,102 +938,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 518
  },
  {
-  "id": "yuta-clothes-wearing",
-  "youtubeId": "aRS80OfBJ9o",
-  "titles": {
-   "en": "Yuta's Clothes: Names and Colors",
-   "vi": "Quần áo của Yuta: tên gọi và màu sắc"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 490,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 15,
-  "clipEnd": 123
- },
- {
-  "id": "yuta-clothes-buying",
-  "youtubeId": "aRS80OfBJ9o",
-  "titles": {
-   "en": "Getting Dressed and Buying Clothes with Yuta",
-   "vi": "Mặc đồ và mua quần áo cùng Yuta"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 490,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 293,
-  "clipEnd": 403
- },
- {
-  "id": "yuta-outside-river",
-  "youtubeId": "PFJZdvrghgI",
-  "titles": {
-   "en": "Outside with Yuta: The River on a Hot Day",
-   "vi": "Ra ngoài cùng Yuta: bờ sông ngày nóng"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 421,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 32,
-  "clipEnd": 126
- },
- {
-  "id": "yuta-outside-actions",
-  "youtubeId": "PFJZdvrghgI",
-  "titles": {
-   "en": "Walking, Skipping, Running with Yuta",
-   "vi": "Đi bộ, nhảy, chạy cùng Yuta"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 421,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 126,
-  "clipEnd": 357
- },
- {
-  "id": "yuta-bicycle-ride",
-  "youtubeId": "3rq06zHahws",
-  "titles": {
-   "en": "Yuta's Bicycle: Riding Everywhere",
-   "vi": "Xe đạp của Yuta: lên xe, xuống xe, đi khắp nơi"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 481,
-  "free": true,
-  "lineCount": 2,
-  "episode": false,
-  "clipStart": 24,
-  "clipEnd": 168
- },
- {
-  "id": "yuta-bicycle-parts",
-  "youtubeId": "3rq06zHahws",
-  "titles": {
-   "en": "Turning, Parking, and Bicycle Parts",
-   "vi": "Rẽ, đỗ xe và các bộ phận xe đạp"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 481,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 172,
-  "clipEnd": 399
- },
- {
   "id": "akane-failure-challenge",
   "youtubeId": "q97cN05msjg",
   "titles": {
@@ -2239,6 +2143,106 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 470
+ },
+ {
+  "id": "yuta-learn-with-clothes",
+  "youtubeId": "aRS80OfBJ9o",
+  "titles": {
+   "vi": "Yuta: Học tiếng Nhật với quần áo",
+   "en": "Yuta: Learn Japanese with Clothes",
+   "zh-Hans": "Yuta：用衣服学日语",
+   "zh-Hant": "Yuta：用衣服學日語",
+   "ko": "Yuta: 옷으로 일본어 공부하기",
+   "tl": "Yuta: Mag-aral ng Japanese gamit ang damit",
+   "ne": "Yuta: लुगाबाट जापानी सिकौं",
+   "id": "Yuta: Belajar bahasa Jepang dengan pakaian",
+   "pt": "Yuta: Aprenda japonês com roupas",
+   "my": "Yuta: အဝတ်အစားနဲ့ ဂျပန်စာ လေ့လာကြမယ်",
+   "th": "Yuta: เรียนภาษาญี่ปุ่นกับเสื้อผ้า"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 490,
+  "free": true,
+  "lineCount": 75,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 490
+ },
+ {
+  "id": "yuta-5-kinds-of-weather",
+  "youtubeId": "J62Y_9kuP_k",
+  "titles": {
+   "vi": "Yuta: 5 kiểu thời tiết trong tiếng Nhật",
+   "en": "Yuta: 5 Kinds of Weather in Japanese",
+   "zh-Hans": "Yuta：用日语说5种天气",
+   "zh-Hant": "Yuta：用日語說5種天氣",
+   "ko": "Yuta: 일본어로 날씨 5가지",
+   "tl": "Yuta: 5 uri ng panahon sa Japanese",
+   "ne": "Yuta: जापानीमा ५ किसिमका मौसम",
+   "id": "Yuta: 5 jenis cuaca dalam bahasa Jepang",
+   "pt": "Yuta: 5 tipos de clima em japonês",
+   "my": "Yuta: ဂျပန်လို ရာသီဥတု ၅ မျိုး",
+   "th": "Yuta: สภาพอากาศ 5 แบบในภาษาญี่ปุ่น"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 558,
+  "free": false,
+  "lineCount": 115,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 558
+ },
+ {
+  "id": "yuta-outside-by-the-river",
+  "youtubeId": "PFJZdvrghgI",
+  "titles": {
+   "vi": "Yuta: Ra ngoài chơi bên bờ sông",
+   "en": "Yuta: Outside by the River",
+   "zh-Hans": "Yuta：在河边户外学日语",
+   "zh-Hant": "Yuta：在河邊戶外學日語",
+   "ko": "Yuta: 강가에서 밖으로 나가 공부해요",
+   "tl": "Yuta: Sa labas, sa tabi ng ilog",
+   "ne": "Yuta: बाहिर खोलाको छेउमा",
+   "id": "Yuta: Di luar, di tepi sungai",
+   "pt": "Yuta: Lá fora, à beira do rio",
+   "my": "Yuta: အပြင်မှာ မြစ်ကမ်းနား",
+   "th": "Yuta: ออกไปข้างนอกริมแม่น้ำ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 420,
+  "free": true,
+  "lineCount": 84,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 420
+ },
+ {
+  "id": "yuta-learn-with-a-bicycle",
+  "youtubeId": "3rq06zHahws",
+  "titles": {
+   "vi": "Yuta: Học tiếng Nhật với xe đạp",
+   "en": "Yuta: Learn Japanese with a Bicycle",
+   "zh-Hans": "Yuta：用自行车学日语",
+   "zh-Hant": "Yuta：用自行車學日語",
+   "ko": "Yuta: 자전거로 일본어 공부하기",
+   "tl": "Yuta: Mag-aral ng Japanese gamit ang bisikleta",
+   "ne": "Yuta: साइकलबाट जापानी सिकौं",
+   "id": "Yuta: Belajar bahasa Jepang dengan sepeda",
+   "pt": "Yuta: Aprenda japonês com uma bicicleta",
+   "my": "Yuta: စက်ဘီးနဲ့ ဂျပန်စာ လေ့လာကြမယ်",
+   "th": "Yuta: เรียนภาษาญี่ปุ่นกับจักรยาน"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 481,
+  "free": true,
+  "lineCount": 75,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 481
  }
 ];
 
@@ -19479,7 +19483,13 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "yuta-books-library": "yuta-learn-with-a-book",
   "yuta-books-reading": "yuta-learn-with-a-book",
   "yuta-kocchi-mukou": "yuta-kore-sore-are-dore",
-  "yuta-kore-are": "yuta-kore-sore-are-dore"
+  "yuta-kore-are": "yuta-kore-sore-are-dore",
+  "yuta-clothes-buying": "yuta-learn-with-clothes",
+  "yuta-clothes-wearing": "yuta-learn-with-clothes",
+  "yuta-outside-actions": "yuta-outside-by-the-river",
+  "yuta-outside-river": "yuta-outside-by-the-river",
+  "yuta-bicycle-parts": "yuta-learn-with-a-bicycle",
+  "yuta-bicycle-ride": "yuta-learn-with-a-bicycle"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
