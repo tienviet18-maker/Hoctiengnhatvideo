@@ -74,38 +74,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 113
  },
  {
-  "id": "teppei-slept-well",
-  "youtubeId": "3z_NgINAyak",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1616: I Slept So Well",
-   "vi": "Podcast cho người mới học #1616: Ngủ thật ngon"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 301,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 8,
-  "clipEnd": 72
- },
- {
-  "id": "teppei-cinema-tickets",
-  "youtubeId": "XFdz1FaFTDE",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1619: Movie Theaters in Japan",
-   "vi": "Podcast cho người mới học #1619: Rạp chiếu phim ở Nhật"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 404,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 19,
-  "clipEnd": 140
- },
- {
   "id": "teppei-cinema-day",
   "youtubeId": "wj6_PCPt7vQ",
   "titles": {
@@ -2259,6 +2227,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 345
+ },
+ {
+  "id": "teppei-i-slept-so-well",
+  "youtubeId": "3z_NgINAyak",
+  "titles": {
+   "vi": "Teppei: Ngủ ngon thật đã! Giấc ngủ và việc học",
+   "en": "Teppei: I Slept So Well! Sleep and Studying",
+   "zh-Hans": "Teppei：睡得真好！睡眠与学习",
+   "zh-Hant": "Teppei：睡得真好！睡眠與學習",
+   "ko": "Teppei: 푹 잤다! 잠과 공부",
+   "tl": "Teppei: Ang sarap ng tulog! Tulog at pag-aaral",
+   "ne": "Teppei: राम्रो निद्रा! निद्रा र पढाइ",
+   "id": "Teppei: Tidur nyenyak! Tidur dan belajar",
+   "pt": "Teppei: Dormi muito bem! Sono e estudo",
+   "my": "Teppei: ကောင်းကောင်း အိပ်ခဲ့တယ်! အိပ်ခြင်းနဲ့ လေ့လာခြင်း",
+   "th": "Teppei: นอนหลับสบาย! การนอนกับการเรียน"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 300,
+  "free": true,
+  "lineCount": 60,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 300
+ },
+ {
+  "id": "teppei-movie-theaters-in-japan",
+  "youtubeId": "XFdz1FaFTDE",
+  "titles": {
+   "vi": "Teppei: Đi rạp chiếu phim ở Nhật (giá vé, bỏng ngô)",
+   "en": "Teppei: Movie Theaters in Japan (Tickets and Popcorn)",
+   "zh-Hans": "Teppei：日本的电影院（票价和爆米花）",
+   "zh-Hant": "Teppei：日本的電影院（票價和爆米花）",
+   "ko": "Teppei: 일본의 영화관 (티켓값과 팝콘)",
+   "tl": "Teppei: Sinehan sa Japan (tiket at popcorn)",
+   "ne": "Teppei: जापानका सिनेमा हल (टिकट र पपकर्न)",
+   "id": "Teppei: Bioskop di Jepang (tiket dan popcorn)",
+   "pt": "Teppei: Cinemas no Japão (ingressos e pipoca)",
+   "my": "Teppei: ဂျပန်က ရုပ်ရှင်ရုံ (လက်မှတ်နဲ့ ပေါက်ပေါက်)",
+   "th": "Teppei: โรงหนังในญี่ปุ่น (ตั๋วและป๊อปคอร์น)"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 410,
+  "free": true,
+  "lineCount": 74,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 410
  }
 ];
 
@@ -19479,7 +19497,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-making-study-time": "teppei-making-time-to-study",
   "teppei-hotel-japanese": "teppei-japanese-at-hotels-and",
   "teppei-no-progress-feeling": "teppei-when-you-dont-feel",
-  "teppei-vocabulary-memory": "teppei-remembering-vocabulary-and-tokyo"
+  "teppei-vocabulary-memory": "teppei-remembering-vocabulary-and-tokyo",
+  "teppei-slept-well": "teppei-i-slept-so-well",
+  "teppei-cinema-tickets": "teppei-movie-theaters-in-japan"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */

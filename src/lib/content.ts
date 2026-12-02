@@ -42,8 +42,6 @@ import bcMukashiKasajizo from "../../content/stories/mukashi-kasajizo.json";
 // --- hết kệ B/C: import ---
 import video3 from "../../content/videos/akane-directions.json";
 import video5 from "../../content/videos/akane-self-intro.json";
-import video7 from "../../content/videos/teppei-slept-well.json";
-import video8 from "../../content/videos/teppei-cinema-tickets.json";
 import video9 from "../../content/videos/teppei-cinema-day.json";
 import video12 from "../../content/videos/teppei-restaurant-japanese.json";
 import video13 from "../../content/videos/teppei-supermarket-japanese.json";
@@ -159,6 +157,8 @@ import video141 from "../../content/videos/teppei-making-time-to-study.json";
 import video142 from "../../content/videos/teppei-japanese-at-hotels-and.json";
 import video143 from "../../content/videos/teppei-when-you-dont-feel.json";
 import video144 from "../../content/videos/teppei-remembering-vocabulary-and-tokyo.json";
+import video145 from "../../content/videos/teppei-i-slept-so-well.json";
+import video146 from "../../content/videos/teppei-movie-theaters-in-japan.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -920,8 +920,6 @@ import v2LifeToho4 from "../../content/stories/life-toho-4.json";
 export const VIDEOS: VideoContent[] = [
   video3 as unknown as VideoContent,
   video5 as unknown as VideoContent,
-  video7 as unknown as VideoContent,
-  video8 as unknown as VideoContent,
   video9 as unknown as VideoContent,
   video12 as unknown as VideoContent,
   video13 as unknown as VideoContent,
@@ -1037,6 +1035,8 @@ export const VIDEOS: VideoContent[] = [
   video142 as unknown as VideoContent,
   video143 as unknown as VideoContent,
   video144 as unknown as VideoContent,
+  video145 as unknown as VideoContent,
+  video146 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
