@@ -906,102 +906,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 245
  },
  {
-  "id": "yuta-morning-alarm",
-  "youtubeId": "Jh2C7JlWGKU",
-  "titles": {
-   "en": "Yuta's Morning: Alarms and Sunlight",
-   "vi": "Buổi sáng của Yuta: báo thức và ánh nắng"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 37,
-  "clipEnd": 131
- },
- {
-  "id": "yuta-morning-breakfast",
-  "youtubeId": "Jh2C7JlWGKU",
-  "titles": {
-   "en": "Yuta's Morning: Miso Soup and Water",
-   "vi": "Buổi sáng của Yuta: súp miso và cốc nước"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 130,
-  "clipEnd": 243
- },
- {
-  "id": "yuta-morning-teeth-face",
-  "youtubeId": "Jh2C7JlWGKU",
-  "titles": {
-   "en": "Yuta's Morning: Teeth and Face",
-   "vi": "Buổi sáng của Yuta: đánh răng và rửa mặt"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 241,
-  "clipEnd": 304
- },
- {
-  "id": "yuta-morning-get-dressed",
-  "youtubeId": "Jh2C7JlWGKU",
-  "titles": {
-   "en": "Yuta's Morning: Getting Dressed",
-   "vi": "Buổi sáng của Yuta: thay đồ và tổng kết"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 307,
-  "clipEnd": 381
- },
- {
-  "id": "yuta-konbini-night",
-  "youtubeId": "cNDzCgsTeyg",
-  "titles": {
-   "en": "Midnight Konbini: A Plum Rice Ball",
-   "vi": "Combini nửa đêm: cơm nắm mơ muối"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 415,
-  "free": true,
-  "lineCount": 5,
-  "episode": false,
-  "clipStart": 2,
-  "clipEnd": 139
- },
- {
-  "id": "yuta-konbini-24h",
-  "youtubeId": "cNDzCgsTeyg",
-  "titles": {
-   "en": "Konbini Open 24 Hours: Handy, But Hard on Staff",
-   "vi": "Combini mở 24 giờ: tiện cho ai, vất cho ai"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 415,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 249,
-  "clipEnd": 306
- },
- {
   "id": "yuta-weather-sun-rain",
   "youtubeId": "J62Y_9kuP_k",
   "titles": {
@@ -1066,70 +970,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 403
  },
  {
-  "id": "yuta-books-reading",
-  "youtubeId": "9cgLgYbpdS8",
-  "titles": {
-   "en": "Learning with Books with Yuta: Pages, Thick and Thin",
-   "vi": "Học cùng sách với Yuta: trang, dày và mỏng"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 427,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 18,
-  "clipEnd": 128
- },
- {
-  "id": "yuta-books-library",
-  "youtubeId": "9cgLgYbpdS8",
-  "titles": {
-   "en": "Bookstores, Libraries, and Counting Books",
-   "vi": "Hiệu sách, thư viện và cách đếm sách"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 427,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 186,
-  "clipEnd": 394
- },
- {
-  "id": "yuta-cup-water",
-  "youtubeId": "bRecoD9OsaM",
-  "titles": {
-   "en": "Yuta's Cup: Water and Spilling",
-   "vi": "Chiếc cốc của Yuta: nước và làm đổ"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 357,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 16,
-  "clipEnd": 117
- },
- {
-  "id": "yuta-cup-washing",
-  "youtubeId": "bRecoD9OsaM",
-  "titles": {
-   "en": "Washing a Cup with Yuta: Wash, Wipe, Put Away",
-   "vi": "Rửa cốc cùng Yuta: rửa, lau, cất"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 357,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 227,
-  "clipEnd": 322
- },
- {
   "id": "yuta-outside-river",
   "youtubeId": "PFJZdvrghgI",
   "titles": {
@@ -1162,38 +1002,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 357
  },
  {
-  "id": "yuta-kore-are",
-  "youtubeId": "ETeWHyYOifk",
-  "titles": {
-   "en": "This, That, Which with Yuta: Kore, Sore, Are, Dore",
-   "vi": "Đây, đó, kia cùng Yuta: kore, sore, are, dore"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 470,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 17,
-  "clipEnd": 185
- },
- {
-  "id": "yuta-kocchi-mukou",
-  "youtubeId": "ETeWHyYOifk",
-  "titles": {
-   "en": "This Way, That Way: The Bridge and the Cars",
-   "vi": "Phía này, phía kia: cầu vượt và xe cộ"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 470,
-  "free": true,
-  "lineCount": 3,
-  "episode": false,
-  "clipStart": 250,
-  "clipEnd": 410
- },
- {
   "id": "yuta-bicycle-ride",
   "youtubeId": "3rq06zHahws",
   "titles": {
@@ -1224,38 +1032,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": false,
   "clipStart": 172,
   "clipEnd": 399
- },
- {
-  "id": "yuta-feelings-happy-sad",
-  "youtubeId": "nmmj3N3RnqY",
-  "titles": {
-   "en": "Feelings with Yuta: Happy and Sad",
-   "vi": "Cảm xúc cùng Yuta: vui và buồn"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 2,
-  "episode": false,
-  "clipStart": 55,
-  "clipEnd": 200
- },
- {
-  "id": "yuta-feelings-excited-scared",
-  "youtubeId": "nmmj3N3RnqY",
-  "titles": {
-   "en": "Feelings with Yuta: Excited and Scared",
-   "vi": "Cảm xúc cùng Yuta: mong chờ và sợ"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 402,
-  "free": true,
-  "lineCount": 2,
-  "episode": false,
-  "clipStart": 215,
-  "clipEnd": 355
  },
  {
   "id": "akane-failure-challenge",
@@ -2313,6 +2089,156 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 430
+ },
+ {
+  "id": "yuta-my-morning-routine",
+  "youtubeId": "Jh2C7JlWGKU",
+  "titles": {
+   "vi": "Yuta: Thói quen buổi sáng của mình",
+   "en": "Yuta: My Morning Routine",
+   "zh-Hans": "Yuta：我的早晨日常",
+   "zh-Hant": "Yuta：我的早晨日常",
+   "ko": "Yuta: 나의 모닝 루틴",
+   "tl": "Yuta: Ang aking gawain sa umaga",
+   "ne": "Yuta: मेरो बिहानको दिनचर्या",
+   "id": "Yuta: Rutinitas pagi saya",
+   "pt": "Yuta: Minha rotina matinal",
+   "my": "Yuta: ကျွန်တော့် မနက်ခင်း လုပ်ရိုး",
+   "th": "Yuta: กิจวัตรตอนเช้าของผม"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 401,
+  "free": true,
+  "lineCount": 77,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 401
+ },
+ {
+  "id": "yuta-learn-with-a-cup",
+  "youtubeId": "bRecoD9OsaM",
+  "titles": {
+   "vi": "Yuta: Học tiếng Nhật với cái cốc",
+   "en": "Yuta: Learn Japanese with a Cup",
+   "zh-Hans": "Yuta：用杯子学日语",
+   "zh-Hant": "Yuta：用杯子學日語",
+   "ko": "Yuta: 컵으로 일본어 공부하기",
+   "tl": "Yuta: Mag-aral ng Japanese gamit ang baso",
+   "ne": "Yuta: गिलासबाट जापानी सिकौं",
+   "id": "Yuta: Belajar bahasa Jepang dengan gelas",
+   "pt": "Yuta: Aprenda japonês com um copo",
+   "my": "Yuta: ခွက်နဲ့ ဂျပန်စာ လေ့လာကြမယ်",
+   "th": "Yuta: เรียนภาษาญี่ปุ่นกับแก้วน้ำ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 357,
+  "free": true,
+  "lineCount": 38,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 357
+ },
+ {
+  "id": "yuta-feelings-happy-sad-excited",
+  "youtubeId": "nmmj3N3RnqY",
+  "titles": {
+   "vi": "Yuta: Cảm xúc – vui, buồn, háo hức, sợ",
+   "en": "Yuta: Feelings – happy, sad, excited, scared",
+   "zh-Hans": "Yuta：心情——开心、难过、期待、害怕",
+   "zh-Hant": "Yuta：心情——開心、難過、期待、害怕",
+   "ko": "Yuta: 감정 – 기쁨, 슬픔, 기대, 무서움",
+   "tl": "Yuta: Damdamin – masaya, malungkot, excited, takot",
+   "ne": "Yuta: भावना – खुसी, दुःख, उत्सुकता, डर",
+   "id": "Yuta: Perasaan – senang, sedih, tak sabar, takut",
+   "pt": "Yuta: Sentimentos – feliz, triste, animado, com medo",
+   "my": "Yuta: ခံစားချက် – ပျော်၊ ဝမ်းနည်း၊ မျှော်လင့်၊ ကြောက်",
+   "th": "Yuta: ความรู้สึก – ดีใจ เศร้า ตั้งตารอ กลัว"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 402,
+  "free": true,
+  "lineCount": 72,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 402
+ },
+ {
+  "id": "yuta-a-midnight-trip-to",
+  "youtubeId": "cNDzCgsTeyg",
+  "titles": {
+   "vi": "Yuta: Đi konbini lúc nửa đêm",
+   "en": "Yuta: A Midnight Trip to the Konbini",
+   "zh-Hans": "Yuta：深夜去便利店",
+   "zh-Hant": "Yuta：深夜去便利店",
+   "ko": "Yuta: 한밤중의 편의점",
+   "tl": "Yuta: Konbini sa hatinggabi",
+   "ne": "Yuta: मध्यरातमा कन्बिनी",
+   "id": "Yuta: Ke konbini tengah malam",
+   "pt": "Yuta: Konbini à meia-noite",
+   "my": "Yuta: ညသန်းခေါင် ကွန်ဘီနီ",
+   "th": "Yuta: ร้านสะดวกซื้อตอนดึก"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 415,
+  "free": true,
+  "lineCount": 54,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 415
+ },
+ {
+  "id": "yuta-learn-with-a-book",
+  "youtubeId": "9cgLgYbpdS8",
+  "titles": {
+   "vi": "Yuta: Học tiếng Nhật với cuốn sách",
+   "en": "Yuta: Learn Japanese with a Book",
+   "zh-Hans": "Yuta：用书学日语",
+   "zh-Hant": "Yuta：用書學日語",
+   "ko": "Yuta: 책으로 일본어 공부하기",
+   "tl": "Yuta: Mag-aral ng Japanese gamit ang libro",
+   "ne": "Yuta: किताबबाट जापानी सिकौं",
+   "id": "Yuta: Belajar bahasa Jepang dengan buku",
+   "pt": "Yuta: Aprenda japonês com um livro",
+   "my": "Yuta: စာအုပ်နဲ့ ဂျပန်စာ လေ့လာကြမယ်",
+   "th": "Yuta: เรียนภาษาญี่ปุ่นกับหนังสือ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 426,
+  "free": true,
+  "lineCount": 67,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 426
+ },
+ {
+  "id": "yuta-kore-sore-are-dore",
+  "youtubeId": "ETeWHyYOifk",
+  "titles": {
+   "vi": "Yuta: Kore, sore, are, dore – đi dạo học từ chỉ định",
+   "en": "Yuta: Kore, Sore, Are, Dore on a Walk",
+   "zh-Hans": "Yuta：散步学「这、那、那、哪」",
+   "zh-Hant": "Yuta：散步學「這、那、那、哪」",
+   "ko": "Yuta: 산책하며 배우는 これ・それ・あれ・どれ",
+   "tl": "Yuta: Kore, sore, are, dore habang naglalakad",
+   "ne": "Yuta: हिँड्दै これ・それ・あれ・どれ",
+   "id": "Yuta: Kore, sore, are, dore sambil jalan-jalan",
+   "pt": "Yuta: Kore, sore, are, dore num passeio",
+   "my": "Yuta: လမ်းလျှောက်ရင်း これ・それ・あれ・どれ",
+   "th": "Yuta: เดินเล่นเรียน これ・それ・あれ・どれ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 470,
+  "free": true,
+  "lineCount": 77,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 470
  }
 ];
 
@@ -19539,7 +19465,21 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-keigo-polite": "teppei-keigo-and-polite-speech",
   "teppei-pronunciation-pitch": "teppei-pronunciation-and-pitch-accent",
   "teppei-speaking-styles": "teppei-different-ways-of-speaking",
-  "teppei-cinema-day": "teppei-before-and-after-the"
+  "teppei-cinema-day": "teppei-before-and-after-the",
+  "yuta-morning-alarm": "yuta-my-morning-routine",
+  "yuta-morning-breakfast": "yuta-my-morning-routine",
+  "yuta-morning-get-dressed": "yuta-my-morning-routine",
+  "yuta-morning-teeth-face": "yuta-my-morning-routine",
+  "yuta-cup-washing": "yuta-learn-with-a-cup",
+  "yuta-cup-water": "yuta-learn-with-a-cup",
+  "yuta-feelings-excited-scared": "yuta-feelings-happy-sad-excited",
+  "yuta-feelings-happy-sad": "yuta-feelings-happy-sad-excited",
+  "yuta-konbini-24h": "yuta-a-midnight-trip-to",
+  "yuta-konbini-night": "yuta-a-midnight-trip-to",
+  "yuta-books-library": "yuta-learn-with-a-book",
+  "yuta-books-reading": "yuta-learn-with-a-book",
+  "yuta-kocchi-mukou": "yuta-kore-sore-are-dore",
+  "yuta-kore-are": "yuta-kore-sore-are-dore"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
