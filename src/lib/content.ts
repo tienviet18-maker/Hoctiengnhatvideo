@@ -94,8 +94,6 @@ import video71 from "../../content/videos/akane-goals-concrete.json";
 import video72 from "../../content/videos/akane-goals-keep-going.json";
 import video73 from "../../content/videos/akane-cafe-diary-order.json";
 import video74 from "../../content/videos/akane-diary-job-stories.json";
-import video81 from "../../content/videos/yuta-weather-sun-rain.json";
-import video82 from "../../content/videos/yuta-weather-snow-thunder.json";
 import video97 from "../../content/videos/akane-failure-challenge.json";
 import video98 from "../../content/videos/akane-failure-lesson.json";
 import video99 from "../../content/videos/peppa-pancake-batter.json";
@@ -962,8 +960,6 @@ export const VIDEOS: VideoContent[] = [
   video72 as unknown as VideoContent,
   video73 as unknown as VideoContent,
   video74 as unknown as VideoContent,
-  video81 as unknown as VideoContent,
-  video82 as unknown as VideoContent,
   video97 as unknown as VideoContent,
   video98 as unknown as VideoContent,
   video99 as unknown as VideoContent,
