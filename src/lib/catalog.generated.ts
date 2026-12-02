@@ -122,38 +122,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 320
  },
  {
-  "id": "teppei-keigo-polite",
-  "youtubeId": "-eF7RvHi7ug",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1593: Keigo and Polite Language",
-   "vi": "Podcast cho người mới học #1593: Kính ngữ và thể lịch sự"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 281,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 26,
-  "clipEnd": 245
- },
- {
-  "id": "teppei-pronunciation-pitch",
-  "youtubeId": "4ArA-N6DSxs",
-  "titles": {
-   "en": "Japanese Podcast for Beginners #1592: Pronunciation and Pitch",
-   "vi": "Podcast cho người mới học #1592: Phát âm và cao độ"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 379,
-  "free": true,
-  "lineCount": 6,
-  "episode": false,
-  "clipStart": 66,
-  "clipEnd": 229
- },
- {
   "id": "teppei-speaking-styles",
   "youtubeId": "u6vzmXvxPD0",
   "titles": {
@@ -2277,6 +2245,56 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "episode": true,
   "clipStart": 0,
   "clipEnd": 410
+ },
+ {
+  "id": "teppei-keigo-and-polite-speech",
+  "youtubeId": "-eF7RvHi7ug",
+  "titles": {
+   "vi": "Teppei: Kính ngữ và thể lịch sự です・ます",
+   "en": "Teppei: Keigo and Polite です・ます Speech",
+   "zh-Hans": "Teppei：敬语和礼貌语です・ます",
+   "zh-Hant": "Teppei：敬語和禮貌語です・ます",
+   "ko": "Teppei: 경어와 정중어 です・ます",
+   "tl": "Teppei: Keigo at magalang na です・ます",
+   "ne": "Teppei: केइगो र विनम्र です・ます",
+   "id": "Teppei: Keigo dan bahasa sopan です・ます",
+   "pt": "Teppei: Keigo e a forma educada です・ます",
+   "my": "Teppei: ကေးဂို နဲ့ ယဉ်ကျေးတဲ့ です・ます",
+   "th": "Teppei: เคโกะ กับภาษาสุภาพ です・ます"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 285,
+  "free": true,
+  "lineCount": 52,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 285
+ },
+ {
+  "id": "teppei-pronunciation-and-pitch-accent",
+  "youtubeId": "4ArA-N6DSxs",
+  "titles": {
+   "vi": "Teppei: Phát âm và trọng âm cao độ",
+   "en": "Teppei: Pronunciation and Pitch Accent",
+   "zh-Hans": "Teppei：发音和音调",
+   "zh-Hant": "Teppei：發音和音調",
+   "ko": "Teppei: 발음과 피치 악센트",
+   "tl": "Teppei: Pagbigkas at pitch accent",
+   "ne": "Teppei: उच्चारण र पिच एक्सेन्ट",
+   "id": "Teppei: Pelafalan dan aksen nada",
+   "pt": "Teppei: Pronúncia e acento tonal",
+   "my": "Teppei: အသံထွက်နဲ့ အသံအနိမ့်အမြင့်",
+   "th": "Teppei: การออกเสียงและเสียงสูงต่ำ"
+  },
+  "level": "N5",
+  "category": "podcast",
+  "durationSec": 380,
+  "free": true,
+  "lineCount": 68,
+  "episode": true,
+  "clipStart": 0,
+  "clipEnd": 380
  }
 ];
 
@@ -19499,7 +19517,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "teppei-no-progress-feeling": "teppei-when-you-dont-feel",
   "teppei-vocabulary-memory": "teppei-remembering-vocabulary-and-tokyo",
   "teppei-slept-well": "teppei-i-slept-so-well",
-  "teppei-cinema-tickets": "teppei-movie-theaters-in-japan"
+  "teppei-cinema-tickets": "teppei-movie-theaters-in-japan",
+  "teppei-keigo-polite": "teppei-keigo-and-polite-speech",
+  "teppei-pronunciation-pitch": "teppei-pronunciation-and-pitch-accent"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
