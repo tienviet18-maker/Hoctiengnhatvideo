@@ -135,9 +135,7 @@ import video119 from "../../content/videos/takanotsume-footprints-ep-8.json";
 import video120 from "../../content/videos/cooking3min-chawanmushi-with-ginkgo-sauce.json";
 import video121 from "../../content/videos/teded-why-its-so-hard.json";
 import video122 from "../../content/videos/peppa-shopping-full-episode.json";
-import video123 from "../../content/videos/annnews-autumn-leaves-reach-tokyo.json";
 import video124 from "../../content/videos/cooking3min-meatball-soup-with-lots.json";
-import video126 from "../../content/videos/cooking3min-stir-fried-beef-konnyaku.json";
 import video127 from "../../content/videos/teppei-about-grammar.json";
 import video131 from "../../content/videos/teppei-coming-to-japan-dont.json";
 import video132 from "../../content/videos/teppei-how-are-you-names.json";
@@ -149,16 +147,18 @@ import video137 from "../../content/videos/teppei-listening-and-the-jlpt.json";
 import video138 from "../../content/videos/teppei-cold-day-gym-and.json";
 import video139 from "../../content/videos/teppei-not-confident-speaking-japanese.json";
 import video140 from "../../content/videos/teppei-how-to-stay-motivated.json";
-import video141 from "../../content/videos/teppei-making-time-to-study.json";
 import video142 from "../../content/videos/teppei-japanese-at-hotels-and.json";
 import video143 from "../../content/videos/teppei-when-you-dont-feel.json";
 import video144 from "../../content/videos/teppei-remembering-vocabulary-and-tokyo.json";
-import video145 from "../../content/videos/teppei-i-slept-so-well.json";
 import video146 from "../../content/videos/teppei-movie-theaters-in-japan.json";
 import video147 from "../../content/videos/teppei-keigo-and-polite-speech.json";
 import video148 from "../../content/videos/teppei-pronunciation-and-pitch-accent.json";
 import video149 from "../../content/videos/teppei-different-ways-of-speaking.json";
-import video150 from "../../content/videos/teppei-before-and-after-the.json";
+import video151 from "../../content/videos/cooking3min-stir-fried-beef-konnyaku.json";
+import video152 from "../../content/videos/teppei-i-slept-so-well.json";
+import video153 from "../../content/videos/teppei-making-time-to-study.json";
+import video154 from "../../content/videos/annnews-autumn-leaves-reach-tokyo.json";
+import video155 from "../../content/videos/teppei-before-and-after-the.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -1013,9 +1013,7 @@ export const VIDEOS: VideoContent[] = [
   video120 as unknown as VideoContent,
   video121 as unknown as VideoContent,
   video122 as unknown as VideoContent,
-  video123 as unknown as VideoContent,
   video124 as unknown as VideoContent,
-  video126 as unknown as VideoContent,
   video127 as unknown as VideoContent,
   video131 as unknown as VideoContent,
   video132 as unknown as VideoContent,
@@ -1027,16 +1025,18 @@ export const VIDEOS: VideoContent[] = [
   video138 as unknown as VideoContent,
   video139 as unknown as VideoContent,
   video140 as unknown as VideoContent,
-  video141 as unknown as VideoContent,
   video142 as unknown as VideoContent,
   video143 as unknown as VideoContent,
   video144 as unknown as VideoContent,
-  video145 as unknown as VideoContent,
   video146 as unknown as VideoContent,
   video147 as unknown as VideoContent,
   video148 as unknown as VideoContent,
   video149 as unknown as VideoContent,
-  video150 as unknown as VideoContent,
+  video151 as unknown as VideoContent,
+  video152 as unknown as VideoContent,
+  video153 as unknown as VideoContent,
+  video154 as unknown as VideoContent,
+  video155 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---

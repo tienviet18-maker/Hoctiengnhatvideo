@@ -44,7 +44,7 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
     let segs = [], words = [];
     for (const t of toks) {
       const rd = t.reading && t.reading !== "*" ? t.reading : t.surface_form;
-      for (const s of furiOf(t.surface_form, rd)) {
+      for (const s of furiOf(t.surface_form, t.surface_form === "後" && k2h(rd) === "のち" ? "あと" : rd)) {  // 後 trong văn nói gần như luôn là あと
         const last = segs[segs.length - 1];
         if (!s.reading && last && !last.reading) last.surface += s.surface; else segs.push({ ...s });
       }
@@ -52,6 +52,7 @@ kuromoji.builder({ dicPath }).build((e, tk) => {
       if (p) { words.push({ p, open: t.surface_form === "「" }); continue; }
       let pron = t.pronunciation && t.pronunciation !== "*" ? t.pronunciation : rd;
       if (/[A-Za-z0-9]/.test(t.surface_form)) pron = t.surface_form;
+      if (t.surface_form === "後" && k2h(pron) === "のち") pron = "アト";
       const prevPos = words.length && !words[words.length-1].p ? words[words.length-1].pos : null;
       const joinPrev = (t.pos === "助動詞" && ["動詞","助動詞","形容詞"].includes(prevPos)) || (t.pos === "動詞" && t.pos_detail_1 === "非自立") || t.pos_detail_1 === "接尾" || (t.pos==="助詞" && t.pos_detail_1==="接続助詞" && ["て","で"].includes(t.surface_form));
       words.push({ r: /[A-Za-z0-9]/.test(pron) ? pron : romaji(k2h(pron)), j: joinPrev, pos: t.pos });
