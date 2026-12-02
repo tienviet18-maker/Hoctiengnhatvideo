@@ -42,10 +42,8 @@ import bcMukashiKasajizo from "../../content/stories/mukashi-kasajizo.json";
 // --- hết kệ B/C: import ---
 import video3 from "../../content/videos/akane-directions.json";
 import video5 from "../../content/videos/akane-self-intro.json";
-import video9 from "../../content/videos/teppei-cinema-day.json";
 import video12 from "../../content/videos/teppei-restaurant-japanese.json";
 import video13 from "../../content/videos/teppei-supermarket-japanese.json";
-import video24 from "../../content/videos/teppei-speaking-styles.json";
 import video25 from "../../content/videos/akane-cafe-order.json";
 import video26 from "../../content/videos/akane-yakiniku-order.json";
 import video27 from "../../content/videos/akane-hotel-checkin.json";
@@ -159,6 +157,8 @@ import video145 from "../../content/videos/teppei-i-slept-so-well.json";
 import video146 from "../../content/videos/teppei-movie-theaters-in-japan.json";
 import video147 from "../../content/videos/teppei-keigo-and-polite-speech.json";
 import video148 from "../../content/videos/teppei-pronunciation-and-pitch-accent.json";
+import video149 from "../../content/videos/teppei-different-ways-of-speaking.json";
+import video150 from "../../content/videos/teppei-before-and-after-the.json";
 import story1 from "../../content/stories/baito-first-morning.json";
 import story2 from "../../content/stories/supermarket-first.json";
 import story3 from "../../content/stories/at-the-clinic.json";
@@ -920,10 +920,8 @@ import v2LifeToho4 from "../../content/stories/life-toho-4.json";
 export const VIDEOS: VideoContent[] = [
   video3 as unknown as VideoContent,
   video5 as unknown as VideoContent,
-  video9 as unknown as VideoContent,
   video12 as unknown as VideoContent,
   video13 as unknown as VideoContent,
-  video24 as unknown as VideoContent,
   video25 as unknown as VideoContent,
   video26 as unknown as VideoContent,
   video27 as unknown as VideoContent,
@@ -1037,6 +1035,8 @@ export const VIDEOS: VideoContent[] = [
   video146 as unknown as VideoContent,
   video147 as unknown as VideoContent,
   video148 as unknown as VideoContent,
+  video149 as unknown as VideoContent,
+  video150 as unknown as VideoContent,
 ];
 export const STORIES: StoryContent[] = [
   // --- kệ B/C Rakugo + cổ tích (chuẩn v2) ---
