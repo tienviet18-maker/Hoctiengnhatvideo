@@ -1898,3 +1898,8 @@ Còn mở (cần nội dung, không phải lỗi code):
 ## 2026-12-01 — Claude: tự tải lại trang khi gặp file JS cũ sau deploy
 
 - Tab đang mở lúc deploy chuyển trang thì báo "This page couldn't load" (ChunkLoadError: file JS bản cũ đã bị xoá). `src/lib/chunk-reload.ts` + `src/app/error.tsx` + `ChunkReload` trong layout: gặp lỗi đó thì tải lại trang một lần (chặn lặp 30 giây). Lỗi khác hiện "Trang chưa tải được" + nút Tải lại (12 ngôn ngữ).
+
+## 2026-12-02 — Claude: chốt 9 GB của audio:sync đóng chặt khi lỗi
+
+- Lần deploy PR #189, `audio:sync` in "cả tài khoản 1.03 GB / 9 GB": bỏ sót bucket `vimai-studio-media` (1,09 GB) vì kết quả `wrangler r2 bucket list` lần đó không có tên bucket nào, nên bucket khác bị tính 0. Chạy lại `--dry` thì ra đúng 2,20 GB.
+- Sửa `scripts/sync-audio-r2.mjs`: danh sách bucket phải có chính `miraigo-media`; nếu không, dừng, không tải gì (luật dưới 9 GB của Việt). Dòng cuối in kèm dung lượng bucket khác. Thêm `parseBucketNames()` + test.
