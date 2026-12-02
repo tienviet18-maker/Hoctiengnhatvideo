@@ -906,38 +906,6 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "clipEnd": 245
  },
  {
-  "id": "yuta-weather-sun-rain",
-  "youtubeId": "J62Y_9kuP_k",
-  "titles": {
-   "en": "Yuta's Weather: Sun, Rain, and Tsuyu",
-   "vi": "Thời tiết của Yuta: nắng, mưa và mùa mưa"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 559,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 33,
-  "clipEnd": 219
- },
- {
-  "id": "yuta-weather-snow-thunder",
-  "youtubeId": "J62Y_9kuP_k",
-  "titles": {
-   "en": "Yuta's Weather: Snow and Thunder",
-   "vi": "Thời tiết của Yuta: tuyết và sấm sét"
-  },
-  "level": "N5",
-  "category": "podcast",
-  "durationSec": 559,
-  "free": true,
-  "lineCount": 4,
-  "episode": false,
-  "clipStart": 330,
-  "clipEnd": 518
- },
- {
   "id": "akane-failure-challenge",
   "youtubeId": "q97cN05msjg",
   "titles": {
@@ -2188,7 +2156,7 @@ export const VIDEO_INDEX: VideoIndexItem[] = [
   "level": "N5",
   "category": "podcast",
   "durationSec": 558,
-  "free": false,
+  "free": true,
   "lineCount": 115,
   "episode": true,
   "clipStart": 0,
@@ -19489,7 +19457,9 @@ export const RETIRED_VIDEOS: Record<string, string> = {
   "yuta-outside-actions": "yuta-outside-by-the-river",
   "yuta-outside-river": "yuta-outside-by-the-river",
   "yuta-bicycle-parts": "yuta-learn-with-a-bicycle",
-  "yuta-bicycle-ride": "yuta-learn-with-a-bicycle"
+  "yuta-bicycle-ride": "yuta-learn-with-a-bicycle",
+  "yuta-weather-snow-thunder": "yuta-5-kinds-of-weather",
+  "yuta-weather-sun-rain": "yuta-5-kinds-of-weather"
 };
 
 /** Truyện hiện trong kệ và danh sách (bỏ gói cũ đã có bản v2 thay thế). Tra theo id thì dùng STORY_INDEX. */
